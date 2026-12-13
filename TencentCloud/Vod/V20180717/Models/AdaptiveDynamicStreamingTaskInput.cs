@@ -70,6 +70,13 @@ namespace TencentCloud.Vod.V20180717.Models
         [Newtonsoft.Json.JsonProperty("DrmInfo")]
         public ThirdPartyDrmInfo DrmInfo{ get; set; }
 
+        /// <summary>
+        /// <p>The save path of the output file.</p>
+        /// <p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
+        public string OutputObjectPath{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +91,7 @@ namespace TencentCloud.Vod.V20180717.Models
             this.SetParamArraySimple(map, prefix + "SubtitleSet.", this.SubtitleSet);
             this.SetParamArrayObj(map, prefix + "SubtitleInfoSet.", this.SubtitleInfoSet);
             this.SetParamObj(map, prefix + "DrmInfo.", this.DrmInfo);
+            this.SetParamSimple(map, prefix + "OutputObjectPath", this.OutputObjectPath);
         }
     }
 }

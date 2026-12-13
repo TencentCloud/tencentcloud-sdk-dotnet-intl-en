@@ -23,7 +23,7 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Specifies the EXTERNAL CMK for which to delete the key material.
+        /// <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }

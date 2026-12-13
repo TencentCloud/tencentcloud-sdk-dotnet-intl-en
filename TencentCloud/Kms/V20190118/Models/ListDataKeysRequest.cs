@@ -23,25 +23,25 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Meaning matches the Offset in SQL queries, indicates the retrieval starts from the Offset-th element in a sequentially arranged array, defaults to 0.
+        /// <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// Specifies the maximum number of elements to retrieve, same as the Limit in SQL queries. default value is 10. maximum value is 200.
+        /// <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// Filter criteria based on the creator role. default 0 means data key created by oneself, 1 means data key automatically created by other cloud services.
+        /// <p>Filter by creator role. The default value 0 indicates data keys created by the user, and 1 indicates data keys automatically created by other authorized cloud products.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Role")]
         public ulong? Role{ get; set; }
 
         /// <summary>
-        /// HSM cluster ID corresponding to KMS advanced edition (only applicable to KMS exclusive/managed service instance).
+        /// <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }

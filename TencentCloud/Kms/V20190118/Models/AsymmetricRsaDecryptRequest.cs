@@ -23,19 +23,19 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Unique CMK ID
+        /// <p>Unique identifier of the CMK</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// Base64-encoded ciphertext encrypted with `PublicKey`
+        /// <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ciphertext")]
         public string Ciphertext{ get; set; }
 
         /// <summary>
-        /// Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+        /// <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }

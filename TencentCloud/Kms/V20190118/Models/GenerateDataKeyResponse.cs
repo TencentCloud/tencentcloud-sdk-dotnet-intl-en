@@ -23,38 +23,37 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Globally unique CMK ID
+        /// <p>Globally unique identifier of the CMK</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-        /// If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+        /// <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Plaintext")]
         public string Plaintext{ get; set; }
 
         /// <summary>
-        /// Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+        /// <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
-        /// Globally unique id of the data key, returned when KMS hosting is enabled.
+        /// <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
-        /// Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+        /// <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
-        /// Response of the Tag operation.
+        /// <p>Return message of the tag operation</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }

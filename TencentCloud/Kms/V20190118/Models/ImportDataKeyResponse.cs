@@ -23,25 +23,25 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Globally unique CMK id.
+        /// <p>Globally unique identifier of the CMK</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// Globally unique id of DataKey. no. show on portal/domestic and international sites.
+        /// <p>Globally unique identifier of DataKey</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
-        /// Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+        /// <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
-        /// Response of the Tag operation.
+        /// <p>Return message of the tag operation</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }

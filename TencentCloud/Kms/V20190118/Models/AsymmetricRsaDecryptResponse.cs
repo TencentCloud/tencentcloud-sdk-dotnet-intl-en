@@ -23,13 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Unique CMK ID
+        /// <p>Unique identifier of the CMK</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// Base64-encoded plaintext after decryption
+        /// <p>Decrypted plaintext, Base64-encoded</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Plaintext")]
         public string Plaintext{ get; set; }

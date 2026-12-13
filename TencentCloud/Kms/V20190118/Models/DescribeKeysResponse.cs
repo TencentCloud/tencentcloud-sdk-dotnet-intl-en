@@ -23,7 +23,7 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// The attribute information list returned.
+        /// <p>List of returned attribute information</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyMetadatas")]
         public KeyMetadata[] KeyMetadatas{ get; set; }

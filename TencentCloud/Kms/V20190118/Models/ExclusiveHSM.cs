@@ -23,16 +23,28 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Dedicated cluster Id.
+        /// <p>Dedicated cluster Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
         /// <summary>
-        /// Dedicated cluster name.
+        /// <p>Dedicated cluster name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HsmClusterName")]
         public string HsmClusterName{ get; set; }
+
+        /// <summary>
+        /// <p>Usage of the root key</p><p>Unit: count</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CmkUserCount")]
+        public ulong? CmkUserCount{ get; set; }
+
+        /// <summary>
+        /// <p>Quota of root keys</p><p>Unit: count</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CmkLimit")]
+        public ulong? CmkLimit{ get; set; }
 
 
         /// <summary>
@@ -42,6 +54,8 @@ namespace TencentCloud.Kms.V20190118.Models
         {
             this.SetParamSimple(map, prefix + "HsmClusterId", this.HsmClusterId);
             this.SetParamSimple(map, prefix + "HsmClusterName", this.HsmClusterName);
+            this.SetParamSimple(map, prefix + "CmkUserCount", this.CmkUserCount);
+            this.SetParamSimple(map, prefix + "CmkLimit", this.CmkLimit);
         }
     }
 }

@@ -23,13 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Specifies the list array of data key ids.
+        /// <p>Array of data key Id lists</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataKeys")]
         public DataKey[] DataKeys{ get; set; }
 
         /// <summary>
-        /// Total number of data keys.
+        /// <p>Total number of data keys</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

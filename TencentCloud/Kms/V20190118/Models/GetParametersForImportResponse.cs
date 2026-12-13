@@ -23,25 +23,25 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Unique ID of a CMK, which is used to specify the CMK into which to import key material.
+        /// <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
+        /// <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImportToken")]
         public string ImportToken{ get; set; }
 
         /// <summary>
-        /// The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
+        /// <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
-        /// Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
+        /// <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ParametersValidTo")]
         public ulong? ParametersValidTo{ get; set; }

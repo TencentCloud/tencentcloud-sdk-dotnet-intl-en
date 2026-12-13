@@ -23,13 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+        /// <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Identity")]
         public string Identity{ get; set; }
 
         /// <summary>
-        /// Description information, such as IP and device name, with a maximum of 1024 bytes.
+        /// <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }

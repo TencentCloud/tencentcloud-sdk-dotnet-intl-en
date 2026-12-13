@@ -23,19 +23,19 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
+        /// <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
+        /// <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WrappingAlgorithm")]
         public string WrappingAlgorithm{ get; set; }
 
         /// <summary>
-        /// Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+        /// <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WrappingKeySpec")]
         public string WrappingKeySpec{ get; set; }

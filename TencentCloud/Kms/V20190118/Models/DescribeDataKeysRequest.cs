@@ -23,13 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+        /// <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataKeyIds")]
         public string[] DataKeyIds{ get; set; }
 
         /// <summary>
-        /// Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+        /// <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }

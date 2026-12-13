@@ -23,7 +23,7 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+        /// <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }

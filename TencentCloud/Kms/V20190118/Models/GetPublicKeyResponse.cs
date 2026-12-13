@@ -23,19 +23,19 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Unique CMK ID.
+        /// <p>Unique identifier of the CMK.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// Base64-encoded public key content.
+        /// <p>Base64-encoded public key content.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
-        /// Public key content in PEM format.
+        /// <p>Public key content in PEM format.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicKeyPem")]
         public string PublicKeyPem{ get; set; }

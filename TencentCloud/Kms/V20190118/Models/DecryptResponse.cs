@@ -23,14 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Globally unique CMK ID
+        /// <p>Globally unique identifier of the CMK</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-        /// If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+        /// <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Plaintext")]
         public string Plaintext{ get; set; }

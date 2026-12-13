@@ -23,13 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Tag key
+        /// <p>Tag key.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
-        /// Tag value
+        /// <p>Tag value.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagValue")]
         public string[] TagValue{ get; set; }

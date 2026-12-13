@@ -23,7 +23,7 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Base64-encoded white-box decryption key
+        /// <p>White-box decryption key, Base64-encoded</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DecryptKey")]
         public string DecryptKey{ get; set; }

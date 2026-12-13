@@ -23,13 +23,13 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// CMK list array.
+        /// <p>Array of CMK list</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Keys")]
         public Key[] Keys{ get; set; }
 
         /// <summary>
-        /// Total number of CMKs
+        /// <p>Total number of CMKs</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

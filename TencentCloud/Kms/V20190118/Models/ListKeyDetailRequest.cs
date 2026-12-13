@@ -77,7 +77,7 @@ namespace TencentCloud.Kms.V20190118.Models
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
-        /// <p>HSM Cluster ID corresponding to the KMS advanced edition (only applicable to KMS exclusive/managed service instances). When specifying a cluster ID, query the key list within the specified cluster. When specifying default, query the key list of the public cloud shared version. If empty, query all key lists by default, including cluster and non-cluster.</p>
+        /// <p>HSM cluster ID corresponding to KMS Advanced Edition (only valid for KMS Exclusive Edition/Managed Edition service instances). If a cluster ID is specified, the key list of the cluster is queried. If "default" is specified, the key list of the public cloud shared edition is queried. If it is empty, all key lists including cluster and non-cluster are queried by default. You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }

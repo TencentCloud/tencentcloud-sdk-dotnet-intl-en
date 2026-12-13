@@ -23,7 +23,7 @@ namespace TencentCloud.Kms.V20190118.Models
     {
         
         /// <summary>
-        /// Response data key attribute information list.
+        /// <p>Returns a list of data key attribute information</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataKeyMetadatas")]
         public DataKeyMetadata[] DataKeyMetadatas{ get; set; }
