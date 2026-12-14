@@ -23,43 +23,43 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+        /// Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
-        /// Container type, such as m4a, mp4.
+        /// Container type, such as m4a and mp4.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
-        /// Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+        /// Sum of the average video bitrate and average audio bitrate, in bps.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
-        /// Maximum value of the video stream height in px.
+        /// Maximum video height, in px.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
-        /// Maximum value of the video stream width in px.
+        /// Maximum video width, in px.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
-        /// Video duration, unit: seconds.
+        /// Video duration, in seconds.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
-        /// Selection angle during video shooting. Unit: degree.
+        /// Angle selected when shooting the video, in degrees.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Rotate")]
         public long? Rotate{ get; set; }
@@ -77,7 +77,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public MediaAudioStreamItem[] AudioStreamSet{ get; set; }
 
         /// <summary>
-        /// Video duration, unit: seconds.
+        /// Video duration, in seconds.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoDuration")]
         public float? VideoDuration{ get; set; }
@@ -90,7 +90,7 @@ namespace TencentCloud.Vod.V20180717.Models
 
         /// <summary>
         /// Md5 value of the media file.
-        /// <li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+        /// <li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }

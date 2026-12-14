@@ -23,51 +23,51 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Filename, up to 64 characters.
+        /// File name, up to 64 characters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
-        /// Description. The maximum length is 128 characters.
+        /// Description, up to 128 characters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-        /// <li>Default value: 0, indicate other categories.</li>
+        /// Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+        /// <li>Default value: 0, indicating other categories.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
         /// <summary>
-        /// Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+        /// Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
-        /// Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+        /// Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
-        /// Output video information.
+        /// Information about the output video.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoStream")]
         public OutputVideoStream VideoStream{ get; set; }
 
         /// <summary>
-        /// Output audio content.
+        /// Information about the output audio.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AudioStream")]
         public OutputAudioStream AudioStream{ get; set; }
 
         /// <summary>
-        /// Indicates whether to remove video data. Available values:
-        /// <li>`0`: reserved</li>
+        /// Indicates whether to remove video data. Valid values:
+        /// <li>0: Keep</li>
         /// <li>1: Remove</li>
         /// Default value: 0.
         /// </summary>
@@ -75,8 +75,8 @@ namespace TencentCloud.Vod.V20180717.Models
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
-        /// Indicates whether to remove audio data. Available values:
-        /// <li>`0`: reserved</li>
+        /// Indicates whether to remove audio data. Valid values:
+        /// <li>0: Keep</li>
         /// <li>1: Remove</li>
         /// Default value: 0.
         /// </summary>

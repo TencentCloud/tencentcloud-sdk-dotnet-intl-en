@@ -23,27 +23,27 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Unique identification ID of a person.
+        /// Unique ID of the person.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
-        /// Library type, which indicates the figure library that the recognized figure comes from:
-        /// <li>Default: default figure library;</li>
+        /// Type of the person library, indicating which person library the recognized person comes from:
+        /// <li>Default: default person library;</li>
         /// <li>UserDefine: user-defined character library.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// Figure name.
+        /// Character name.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// Result set of segments where the person appears.
+        /// Result set of segments where the character appears.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public AiRecognitionTaskFaceSegmentItem[] SegmentSet{ get; set; }

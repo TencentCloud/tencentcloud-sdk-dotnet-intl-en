@@ -23,25 +23,25 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+        /// CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// CKafka topic name (required for subscription)
+        /// CKafka topic name (required when subscribing)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
-        /// Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+        /// Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
-        /// Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+        /// Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }

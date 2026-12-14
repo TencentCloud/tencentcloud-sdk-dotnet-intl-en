@@ -23,17 +23,23 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// AI video generation scenario type. Optional values:
+        /// AI video generation scenario type. Valid values:
         /// - product_showcase: 360-degree product showcase.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// Product display parameters
+        /// Product showcase parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProductShowcaseConfig")]
         public ProductShowcaseConfig ProductShowcaseConfig{ get; set; }
+
+        /// <summary>
+        /// <p>Character scenario parameter configuration.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CharacterSceneConfig")]
+        public CharacterSceneConfig CharacterSceneConfig{ get; set; }
 
 
         /// <summary>
@@ -43,6 +49,7 @@ namespace TencentCloud.Vod.V20180717.Models
         {
             this.SetParamSimple(map, prefix + "Type", this.Type);
             this.SetParamObj(map, prefix + "ProductShowcaseConfig.", this.ProductShowcaseConfig);
+            this.SetParamObj(map, prefix + "CharacterSceneConfig.", this.CharacterSceneConfig);
         }
     }
 }

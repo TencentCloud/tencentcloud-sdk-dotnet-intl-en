@@ -41,19 +41,19 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string TagValue{ get; set; }
 
         /// <summary>
-        /// Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+        /// Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
-        /// UIN of the Tencent Cloud sub-account that created the tag value.
+        /// UIN of the Tencent Cloud sub-account that created the tag.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
-        /// UIN of the Tencent Cloud sub-account that last modified the tag value.
+        /// UIN of the Tencent Cloud sub-account that last modified the tag.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }

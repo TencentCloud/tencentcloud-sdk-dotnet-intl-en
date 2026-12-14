@@ -23,34 +23,40 @@ namespace TencentCloud.Cam.V20190116.Models
     {
         
         /// <summary>
-        /// IdP URL.
+        /// <p>Identity provider URL</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
-        /// Public key for signature, which must be Base64-encoded.
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("IdentityKey")]
-        public string IdentityKey{ get; set; }
-
-        /// <summary>
-        /// Client ID.
+        /// <p>Client ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClientId")]
         public string[] ClientId{ get; set; }
 
         /// <summary>
-        /// Name.
+        /// <p>Name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// Description.
+        /// <p>Signature public key, base64 required</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
+        public string IdentityKey{ get; set; }
+
+        /// <summary>
+        /// <p>Description.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
+
+        /// <summary>
+        /// <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AutoRotateKey")]
+        public ulong? AutoRotateKey{ get; set; }
 
 
         /// <summary>
@@ -59,10 +65,11 @@ namespace TencentCloud.Cam.V20190116.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "IdentityUrl", this.IdentityUrl);
-            this.SetParamSimple(map, prefix + "IdentityKey", this.IdentityKey);
             this.SetParamArraySimple(map, prefix + "ClientId.", this.ClientId);
             this.SetParamSimple(map, prefix + "Name", this.Name);
+            this.SetParamSimple(map, prefix + "IdentityKey", this.IdentityKey);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "AutoRotateKey", this.AutoRotateKey);
         }
     }
 }

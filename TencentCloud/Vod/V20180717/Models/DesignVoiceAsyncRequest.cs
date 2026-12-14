@@ -35,6 +35,12 @@ namespace TencentCloud.Vod.V20180717.Models
         public string SubAppId{ get; set; }
 
         /// <summary>
+        /// <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelName")]
+        public string ModelName{ get; set; }
+
+        /// <summary>
         /// <p>Voice settings</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoiceSettings")]
@@ -72,6 +78,7 @@ namespace TencentCloud.Vod.V20180717.Models
         {
             this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
             this.SetParamSimple(map, prefix + "SubAppId", this.SubAppId);
+            this.SetParamSimple(map, prefix + "ModelName", this.ModelName);
             this.SetParamObj(map, prefix + "VoiceSettings.", this.VoiceSettings);
             this.SetParamSimple(map, prefix + "PreviewText", this.PreviewText);
             this.SetParamSimple(map, prefix + "ExtParam", this.ExtParam);

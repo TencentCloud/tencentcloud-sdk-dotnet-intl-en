@@ -23,10 +23,16 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Prompt input to the model.
+        /// <p>Prompt for the input model.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Prompts")]
         public string[] Prompts{ get; set; }
+
+        /// <summary>
+        /// <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MaskInfo")]
+        public ImageMaskInfo MaskInfo{ get; set; }
 
 
         /// <summary>
@@ -35,6 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArraySimple(map, prefix + "Prompts.", this.Prompts);
+            this.SetParamObj(map, prefix + "MaskInfo.", this.MaskInfo);
         }
     }
 }

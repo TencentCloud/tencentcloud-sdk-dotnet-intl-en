@@ -31,8 +31,8 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// Live streaming transcoding template ID.
-        /// <b>Required when Type is "Transcoding".</b>
+        /// Live transcoding template ID.
+        /// <b>Required when `Type` is `Transcoding`.</b>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// Creator. Note: This field may return null, indicating that no valid values can be obtained.
+        /// Creator. Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
@@ -35,13 +35,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string CreatedAt{ get; set; }
 
         /// <summary>
-        /// Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+        /// Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LastModifier")]
         public string LastModifier{ get; set; }
 
         /// <summary>
-        /// Last modification timestamp
+        /// Last modified timestamp.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LastModifiedAt")]
         public string LastModifiedAt{ get; set; }
@@ -53,7 +53,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string CreatorName{ get; set; }
 
         /// <summary>
-        /// Name of the last modifier
+        /// Last modified by name.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LastModifierName")]
         public string LastModifierName{ get; set; }

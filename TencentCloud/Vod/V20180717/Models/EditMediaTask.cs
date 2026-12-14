@@ -30,23 +30,23 @@ namespace TencentCloud.Vod.V20180717.Models
 
         /// <summary>
         /// Task flow status. Valid values:
-        /// <li>PROCESSING: Processing;</li>
+        /// <li>PROCESSING: in progress;</li>
         /// <li>FINISH: completed</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Error code. 0 indicates success. Other values indicate failure:
-        /// <li>40000: invalid parameters. Check the input parameters;</li>
-        /// <li>60000: Source file error (for example, video data corruption). Confirm whether the source file is normal;</li>
-        /// <li>70000: internal service error. Retry is recommended.</li>
+        /// Error code. 0 indicates success, and other values indicate failure:
+        /// <li>40000: Invalid input parameter. Check the input parameter;</li>
+        /// <li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal;</li>
+        /// <li>70000: Internal service error. Retry is recommended.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
-        /// Error code. An empty string indicates that the task is successful, and other values indicate that the task has failed. For specific values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+        /// Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrCodeExt")]
         public string ErrCodeExt{ get; set; }
@@ -58,13 +58,13 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Message{ get; set; }
 
         /// <summary>
-        /// Video editing task progress, in the range of [0,100].
+        /// Editing video task progress. Value range: [0-100].
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
-        /// Input for a video editing task.
+        /// Input of the video editing task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Input")]
         public EditMediaTaskInput Input{ get; set; }
@@ -82,19 +82,19 @@ namespace TencentCloud.Vod.V20180717.Models
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
-        /// Task ID of the task type Procedure. If a task flow template (ProcedureName) is specified when initiating a video editing (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.
+        /// Task ID of a task whose task type is `Procedure`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies one or more of `MediaProcessTask`, `AiAnalysisTask`, and `AiRecognitionTask`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProcedureTaskId")]
         public string ProcedureTaskId{ get; set; }
 
         /// <summary>
-        /// Task ID of the `ReviewAudioVideo` task type. If a task flow template (`ProcedureName`) is specified when initiating a video editing task (https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1), the task is initiated when the task flow template specifies `ReviewAudioVideoTask`.
+        /// Task ID of a task whose task type is `ReviewAudioVideo`. This task is initiated if a task flow template (`ProcedureName`) is specified when initiating the [EditVideo](https://www.tencentcloud.com/document/api/266/34783?from_cn_redirect=1) task, and the task flow template specifies `ReviewAudioVideoTask`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReviewAudioVideoTaskId")]
         public string ReviewAudioVideoTaskId{ get; set; }
 
         /// <summary>
-        /// An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+        /// Deduplication identifier. If a request with the same identifier was made within the last seven days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }

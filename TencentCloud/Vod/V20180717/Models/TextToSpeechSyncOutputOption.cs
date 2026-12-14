@@ -23,7 +23,7 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+        /// <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }

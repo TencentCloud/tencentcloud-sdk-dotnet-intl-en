@@ -35,19 +35,19 @@ namespace TencentCloud.Vod.V20180717.Models
         public VideoFrameInterpolationInfo VideoFrameInterpolationInfo{ get; set; }
 
         /// <summary>
-        /// Image super-resolution control parameters.
+        /// Frame super-resolution control parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SuperResolutionInfo")]
         public SuperResolutionInfo SuperResolutionInfo{ get; set; }
 
         /// <summary>
-        /// High dynamic range type control parameter.
+        /// HDR type control parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HDRInfo")]
         public HDRInfo HDRInfo{ get; set; }
 
         /// <summary>
-        /// Video noise reduction control parameters.
+        /// Video denoising control parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoDenoiseInfo")]
         public VideoDenoiseInfo VideoDenoiseInfo{ get; set; }
@@ -71,19 +71,19 @@ namespace TencentCloud.Vod.V20180717.Models
         public FaceEnhanceInfo FaceInfo{ get; set; }
 
         /// <summary>
-        /// Low-light control parameters.
+        /// Low-light enhancement control parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LowLightInfo")]
         public LowLightEnhanceInfo LowLightInfo{ get; set; }
 
         /// <summary>
-        /// Scratch removal control parameter.
+        /// Scratch removal control parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScratchRepairInfo")]
         public ScratchRepairInfo ScratchRepairInfo{ get; set; }
 
         /// <summary>
-        /// Artifact removal control parameter.
+        /// Artifact removal control parameters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ArtifactRepairInfo")]
         public ArtifactRepairInfo ArtifactRepairInfo{ get; set; }

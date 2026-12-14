@@ -23,28 +23,28 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Media processing task ID.
+        /// Audio/video processing task ID.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task flow status. Valid values:
-        /// <li>PROCESSING: Processing;</li>
+        /// <li>PROCESSING: processing;</li>
         /// <li>FINISH: completed</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Deprecated. Please use the ErrCode of each specific task.
+        /// Deprecated. Use ErrCode of each specific task instead.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrCode")]
         [System.Obsolete]
         public long? ErrCode{ get; set; }
 
         /// <summary>
-        /// Deprecated. Please use the Message of each specific task.
+        /// Deprecated. Use Message of each specific task instead.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Message")]
         [System.Obsolete]
@@ -52,24 +52,24 @@ namespace TencentCloud.Vod.V20180717.Models
 
         /// <summary>
         /// Media file ID
-        /// <li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-        /// <li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+        /// <li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+        /// <li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Media file name
-        /// <li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-        /// <li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+        /// <li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+        /// <li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
-        /// Media file address
-        /// <li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-        /// <li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+        /// Media file URL
+        /// <li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+        /// <li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
@@ -81,25 +81,25 @@ namespace TencentCloud.Vod.V20180717.Models
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
-        /// Execution status and results of the audio/video processing task.
+        /// Execution status and result of the audio/video processing task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MediaProcessResultSet")]
         public MediaProcessTaskResult[] MediaProcessResultSet{ get; set; }
 
         /// <summary>
-        /// Execution status and results of a video moderation task.
+        /// Execution status and result of the audio/video moderation task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AiContentReviewResultSet")]
         public AiContentReviewResult[] AiContentReviewResultSet{ get; set; }
 
         /// <summary>
-        /// Execution status and results of an audio/video content analysis task.
+        /// Execution status and result of the audio/video content analysis task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AiAnalysisResultSet")]
         public AiAnalysisResult[] AiAnalysisResultSet{ get; set; }
 
         /// <summary>
-        /// Execution status and results of an audio/video content recognition task.
+        /// Execution status and result of the audio/video content recognition task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AiRecognitionResultSet")]
         public AiRecognitionResult[] AiRecognitionResultSet{ get; set; }
@@ -111,10 +111,10 @@ namespace TencentCloud.Vod.V20180717.Models
         public long? TasksPriority{ get; set; }
 
         /// <summary>
-        /// Task flow status change notification mode.
-        /// <li>Finish: Initiate an event notification only when all task flows are completed;</li>
-        /// <li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-        /// <li>None: non-acceptance of the task flow callback.</li>
+        /// Notification mode for task flow status changes.
+        /// <li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+        /// <li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+        /// <li>None: Do not accept callbacks for this task flow.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TasksNotifyMode")]
         public string TasksNotifyMode{ get; set; }
@@ -126,21 +126,21 @@ namespace TencentCloud.Vod.V20180717.Models
         public string SessionContext{ get; set; }
 
         /// <summary>
-        /// An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+        /// Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
-        /// Operator. Value range:
-        /// <li>System: indicates a system trigger.</li>
+        /// Operator. Valid values:
+        /// <li>System: Indicates that the task is triggered by the system.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Operation type. Valid values:
-        /// <li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+        /// <li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }

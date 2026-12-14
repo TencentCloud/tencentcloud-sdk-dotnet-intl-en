@@ -29,7 +29,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string ModelName{ get; set; }
 
         /// <summary>
-        /// <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+        /// <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public ulong? QuotaLimit{ get; set; }

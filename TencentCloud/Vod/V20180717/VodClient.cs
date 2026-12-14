@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20180717
 
        private const string endpoint = "vod.intl.tencentcloudapi.com";
        private const string version = "2018-07-17";
-       private const string sdkVersion = "SDK_NET_3.0.1445";
+       private const string sdkVersion = "SDK_NET_3.0.1446";
 
         /// <summary>
         /// Client constructor.
@@ -530,7 +530,7 @@ namespace TencentCloud.Vod.V20180717
         }
 
         /// <summary>
-        /// This API is used to generate AIGC videos. API calls incur actual fees. Refer to the VOD AIGC video generation billing documentation. The feature uses postpaid settlement. For daily billing customers, usage on the day is billed on the second day. For monthly billing customers, the previous month's usage fees are billed on the 1st of the next month.
+        /// This API is used to [generate AIGC videos](https://www.tencentcloud.com/document/product/266/124474?from_cn_redirect=1). API calls incur actual fees. For details, see [AIGC Video Generation Billing](https://www.tencentcloud.com/document/product/266/95125?from_cn_redirect=1#96b3b59a-f9e1-49e9-966a-bedb70a4bf12). This feature uses the [postpaid](https://www.tencentcloud.com/document/product/266/2838?from_cn_redirect=1) billing mode. Daily settlement customers are billed the next day for usage on the current day, while monthly settlement customers are billed on the 1st of the following month for the previous month's usage.
         /// </summary>
         /// <param name="req"><see cref="CreateAigcVideoRedrawTaskRequest"/></param>
         /// <returns><see cref="CreateAigcVideoRedrawTaskResponse"/></returns>
@@ -540,7 +540,7 @@ namespace TencentCloud.Vod.V20180717
         }
 
         /// <summary>
-        /// This API is used to generate AIGC videos. API calls incur actual fees. Refer to the VOD AIGC video generation billing documentation. The feature uses postpaid settlement. For daily billing customers, usage on the day is billed on the second day. For monthly billing customers, the previous month's usage fees are billed on the 1st of the next month.
+        /// This API is used to [generate AIGC videos](https://www.tencentcloud.com/document/product/266/124474?from_cn_redirect=1). API calls incur actual fees. For details, see [AIGC Video Generation Billing](https://www.tencentcloud.com/document/product/266/95125?from_cn_redirect=1#96b3b59a-f9e1-49e9-966a-bedb70a4bf12). This feature uses the [postpaid](https://www.tencentcloud.com/document/product/266/2838?from_cn_redirect=1) billing mode. Daily settlement customers are billed the next day for usage on the current day, while monthly settlement customers are billed on the 1st of the following month for the previous month's usage.
         /// </summary>
         /// <param name="req"><see cref="CreateAigcVideoRedrawTaskRequest"/></param>
         /// <returns><see cref="CreateAigcVideoRedrawTaskResponse"/></returns>
@@ -900,7 +900,7 @@ namespace TencentCloud.Vod.V20180717
         }
 
         /// <summary>
-        /// Create a knowledge base. This API is used to create a new knowledge base for Intelligent Media Assets. Each user can create up to 20 knowledge bases.
+        /// This API is used to create a knowledge base for the smart media asset feature. Each user can create up to 20 knowledge bases.
         /// </summary>
         /// <param name="req"><see cref="CreateKnowledgeBaseRequest"/></param>
         /// <returns><see cref="CreateKnowledgeBaseResponse"/></returns>
@@ -910,7 +910,7 @@ namespace TencentCloud.Vod.V20180717
         }
 
         /// <summary>
-        /// Create a knowledge base. This API is used to create a new knowledge base for Intelligent Media Assets. Each user can create up to 20 knowledge bases.
+        /// This API is used to create a knowledge base for the smart media asset feature. Each user can create up to 20 knowledge bases.
         /// </summary>
         /// <param name="req"><see cref="CreateKnowledgeBaseRequest"/></param>
         /// <returns><see cref="CreateKnowledgeBaseResponse"/></returns>

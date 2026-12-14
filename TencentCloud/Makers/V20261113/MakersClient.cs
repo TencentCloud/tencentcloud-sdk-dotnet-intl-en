@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.intl.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1446";
 
         /// <summary>
         /// Client constructor.
@@ -156,6 +156,48 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+        /// </summary>
+        /// <param name="req"><see cref="CreateEnvironmentRequest"/></param>
+        /// <returns><see cref="CreateEnvironmentResponse"/></returns>
+        public Task<CreateEnvironmentResponse> CreateEnvironment(CreateEnvironmentRequest req)
+        {
+            return InternalRequestAsync<CreateEnvironmentResponse>(req, "CreateEnvironment");
+        }
+
+        /// <summary>
+        /// This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+        /// </summary>
+        /// <param name="req"><see cref="CreateEnvironmentRequest"/></param>
+        /// <returns><see cref="CreateEnvironmentResponse"/></returns>
+        public CreateEnvironmentResponse CreateEnvironmentSync(CreateEnvironmentRequest req)
+        {
+            return InternalRequestAsync<CreateEnvironmentResponse>(req, "CreateEnvironment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+        /// </summary>
+        /// <param name="req"><see cref="CreateEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="CreateEventSubscriptionsResponse"/></returns>
+        public Task<CreateEventSubscriptionsResponse> CreateEventSubscriptions(CreateEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<CreateEventSubscriptionsResponse>(req, "CreateEventSubscriptions");
+        }
+
+        /// <summary>
+        /// This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+        /// </summary>
+        /// <param name="req"><see cref="CreateEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="CreateEventSubscriptionsResponse"/></returns>
+        public CreateEventSubscriptionsResponse CreateEventSubscriptionsSync(CreateEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<CreateEventSubscriptionsResponse>(req, "CreateEventSubscriptions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
         /// </summary>
         /// <param name="req"><see cref="CreateProjectRequest"/></param>
@@ -236,6 +278,48 @@ namespace TencentCloud.Makers.V20261113
         public DeleteDatabaseResponse DeleteDatabaseSync(DeleteDatabaseRequest req)
         {
             return InternalRequestAsync<DeleteDatabaseResponse>(req, "DeleteDatabase")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEnvironmentRequest"/></param>
+        /// <returns><see cref="DeleteEnvironmentResponse"/></returns>
+        public Task<DeleteEnvironmentResponse> DeleteEnvironment(DeleteEnvironmentRequest req)
+        {
+            return InternalRequestAsync<DeleteEnvironmentResponse>(req, "DeleteEnvironment");
+        }
+
+        /// <summary>
+        /// This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEnvironmentRequest"/></param>
+        /// <returns><see cref="DeleteEnvironmentResponse"/></returns>
+        public DeleteEnvironmentResponse DeleteEnvironmentSync(DeleteEnvironmentRequest req)
+        {
+            return InternalRequestAsync<DeleteEnvironmentResponse>(req, "DeleteEnvironment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DeleteEventSubscriptionsResponse"/></returns>
+        public Task<DeleteEventSubscriptionsResponse> DeleteEventSubscriptions(DeleteEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DeleteEventSubscriptionsResponse>(req, "DeleteEventSubscriptions");
+        }
+
+        /// <summary>
+        /// This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DeleteEventSubscriptionsResponse"/></returns>
+        public DeleteEventSubscriptionsResponse DeleteEventSubscriptionsSync(DeleteEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DeleteEventSubscriptionsResponse>(req, "DeleteEventSubscriptions")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -597,6 +681,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DescribeEventSubscriptionsResponse"/></returns>
+        public Task<DescribeEventSubscriptionsResponse> DescribeEventSubscriptions(DescribeEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DescribeEventSubscriptionsResponse>(req, "DescribeEventSubscriptions");
+        }
+
+        /// <summary>
+        /// This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DescribeEventSubscriptionsResponse"/></returns>
+        public DescribeEventSubscriptionsResponse DescribeEventSubscriptionsSync(DescribeEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DescribeEventSubscriptionsResponse>(req, "DescribeEventSubscriptions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
@@ -803,6 +908,48 @@ namespace TencentCloud.Makers.V20261113
         public ModifyDatabaseBindingResponse ModifyDatabaseBindingSync(ModifyDatabaseBindingRequest req)
         {
             return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnvironmentRequest"/></param>
+        /// <returns><see cref="ModifyEnvironmentResponse"/></returns>
+        public Task<ModifyEnvironmentResponse> ModifyEnvironment(ModifyEnvironmentRequest req)
+        {
+            return InternalRequestAsync<ModifyEnvironmentResponse>(req, "ModifyEnvironment");
+        }
+
+        /// <summary>
+        /// This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnvironmentRequest"/></param>
+        /// <returns><see cref="ModifyEnvironmentResponse"/></returns>
+        public ModifyEnvironmentResponse ModifyEnvironmentSync(ModifyEnvironmentRequest req)
+        {
+            return InternalRequestAsync<ModifyEnvironmentResponse>(req, "ModifyEnvironment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="ModifyEventSubscriptionsResponse"/></returns>
+        public Task<ModifyEventSubscriptionsResponse> ModifyEventSubscriptions(ModifyEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<ModifyEventSubscriptionsResponse>(req, "ModifyEventSubscriptions");
+        }
+
+        /// <summary>
+        /// This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="ModifyEventSubscriptionsResponse"/></returns>
+        public ModifyEventSubscriptionsResponse ModifyEventSubscriptionsSync(ModifyEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<ModifyEventSubscriptionsResponse>(req, "ModifyEventSubscriptions")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

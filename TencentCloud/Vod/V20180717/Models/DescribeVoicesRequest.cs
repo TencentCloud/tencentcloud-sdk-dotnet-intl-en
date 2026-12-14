@@ -29,6 +29,12 @@ namespace TencentCloud.Vod.V20180717.Models
         public string SubAppId{ get; set; }
 
         /// <summary>
+        /// <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelName")]
+        public string ModelName{ get; set; }
+
+        /// <summary>
         /// <p>Voice ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoiceId")]
@@ -96,6 +102,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "SubAppId", this.SubAppId);
+            this.SetParamSimple(map, prefix + "ModelName", this.ModelName);
             this.SetParamSimple(map, prefix + "VoiceId", this.VoiceId);
             this.SetParamSimple(map, prefix + "VoiceType", this.VoiceType);
             this.SetParamSimple(map, prefix + "VoiceName", this.VoiceName);

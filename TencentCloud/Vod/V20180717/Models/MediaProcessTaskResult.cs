@@ -24,55 +24,55 @@ namespace TencentCloud.Vod.V20180717.Models
         
         /// <summary>
         /// Task type. Valid values:
-        /// <li>Transcode: transcode</li>
+        /// <li>Transcode: transcoding</li>
         /// <li>AnimatedGraphics: animated image</li>
-        /// <li>SnapshotByTimeOffset: time point screenshot.</li>
-        /// <li>SampleSnapshot: sampled screenshot.</li>
-        /// <li>ImageSprites: sprite sheet</li>
-        /// <li>CoverBySnapshot: screencapturing for cover image</li>
+        /// <li>SnapshotByTimeOffset: time point screenshot</li>
+        /// <li>SampleSnapshot: sampled screenshot</li>
+        /// <li>ImageSprites: image sprite</li>
+        /// <li>CoverBySnapshot: cover by screenshot</li>
         /// <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// Query result of a video transcoding task. Valid when the task type is Transcode.
+        /// Query result of a video transcoding task. This parameter is valid only when the task type is `Transcode`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TranscodeTask")]
         public MediaProcessTaskTranscodeResult TranscodeTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+        /// Query result of an animated image task. This parameter is valid only when the task type is `AnimatedGraphics`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AnimatedGraphicTask")]
         public MediaProcessTaskAnimatedGraphicResult AnimatedGraphicTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+        /// Query result of a time point screenshot task. This parameter is valid only when the task type is `SnapshotByTimeOffset`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTask")]
         public MediaProcessTaskSnapshotByTimeOffsetResult SnapshotByTimeOffsetTask{ get; set; }
 
         /// <summary>
-        /// Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+        /// Query result of a sampled screenshot task. This parameter is valid only when the task type is `SampleSnapshot`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SampleSnapshotTask")]
         public MediaProcessTaskSampleSnapshotResult SampleSnapshotTask{ get; set; }
 
         /// <summary>
-        /// Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+        /// Query result of an image sprite task. This parameter is valid only when the task type is `ImageSprite`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageSpriteTask")]
         public MediaProcessTaskImageSpriteResult ImageSpriteTask{ get; set; }
 
         /// <summary>
-        /// Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+        /// Query result of a cover by snapshot task. This parameter is valid only when the task type is `CoverBySnapshot`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CoverBySnapshotTask")]
         public MediaProcessTaskCoverBySnapshotResult CoverBySnapshotTask{ get; set; }
 
         /// <summary>
-        /// Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
+        /// Query result of an adaptive bitrate streaming task. This parameter is valid only when the task type is `AdaptiveDynamicStreaming`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTask")]
         public MediaProcessTaskAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask{ get; set; }

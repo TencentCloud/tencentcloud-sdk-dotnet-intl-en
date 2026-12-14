@@ -23,21 +23,21 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// HDR type control switch. Available values:
-        /// <li>ON: enable high dynamic range type conversion;</li>
-        /// <li>OFF: Disable high dynamic range type switch.</li>
+        /// HDR type control switch. Valid values:
+        /// <li>ON: enables HDR type conversion;</li>
+        /// <li>OFF: disables HDR type conversion.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
-        /// High dynamic range type. Valid values:
-        /// <li>hdr10: refers to the hdr10 standard;</li>
-        /// <li>hlg: refers to the hlg standard.</li>
+        /// HDR type. Valid values:
+        /// <li>hdr10: hdr10 standard;</li>
+        /// <li>hlg: hlg standard.</li>
         /// 
         /// Note:
-        /// <li> Valid only when the high dynamic range type control switch is ON;</li>
-        /// <li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+        /// <li> Valid only when the HDR type control switch is ON;</li>
+        /// <li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }

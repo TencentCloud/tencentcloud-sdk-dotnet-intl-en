@@ -23,7 +23,7 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// <p>ID of the knowledge base after successful creation.</p>
+        /// <p>ID of the created knowledge base.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KnowledgeBaseId")]
         public string KnowledgeBaseId{ get; set; }

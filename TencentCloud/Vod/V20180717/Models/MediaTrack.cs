@@ -25,16 +25,16 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <summary>
         /// Track type. Valid values:
         /// <ul>
-        /// <li>Video: video track. A video track consists of the following items: <ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
-        /// <li>Audio: Audio track. An audio track consists of the following items: <ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
-        /// <li>Sticker: Texture track. The texture track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
+        /// <li>Video: video track. A video track consists of the following items:<ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
+        /// <li>Audio: audio track. An audio track consists of the following items:<ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
+        /// <li>Sticker: sticker track. A sticker track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
         /// </ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// List of media segments on track.
+        /// List of media segments on the track.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrackItems")]
         public MediaTrackItem[] TrackItems{ get; set; }

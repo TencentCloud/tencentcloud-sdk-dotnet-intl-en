@@ -23,19 +23,19 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Whether to mute. Value range: 0 or 1.
-        /// <li>0 means unmuted.</li>
-        /// <li>1 means mute.</li>
+        /// Whether to mute. Valid values: 0 and 1.
+        /// <li>0: Not muted.</li>
+        /// <li>1: Muted.</li>
         /// Default value: 0.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Mute")]
         public long? Mute{ get; set; }
 
         /// <summary>
-        /// Audio gain. Value range: 0-10.
-        /// <li>A value greater than 1 means volume increase.</li>
-        /// <li>Less than 1 means low volume.</li>
-        /// <li>0 and 1: means do not change.</li>
+        /// Audio gain. Valid range: 0–10.
+        /// <li>Greater than 1: Increase the volume.</li>
+        /// <li>Less than 1: Decrease the volume.</li>
+        /// <li>0 and 1: No change.</li>
         /// Default value: 0.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Gain")]

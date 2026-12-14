@@ -31,16 +31,16 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+        /// Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RotateAngle")]
         public float? RotateAngle{ get; set; }
 
         /// <summary>
         /// Image flipping action. Valid values:
-        /// <li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-        /// <li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-        /// Valid when Type is set to Flip.
+        /// <li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+        /// <li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+        /// This parameter is valid only when Type = Flip.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Flip")]
         public string Flip{ get; set; }

@@ -23,40 +23,46 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// <p>Input file type. Valid values: <li>File: on-demand media file;</li> <li>Url: accessible URL;</li> <li>Base64: Base64 string of an image or video for transcoding;</li></p>
+        /// <p>Type of the input file. Valid values: <li>File: VOD media file.</li> <li>Url: Accessible Url.</li> <li>Base64: Base64 string converted from an image or video.</li></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Media file ID of the image file, which is the globally unique identifier of the file on VOD, assigned by the VOD backend after successful upload. You can obtain this field in the <a href="https://www.tencentcloud.com/document/product/266/7830?from_cn_redirect=1">video upload completion event notification</a> or the <a href="https://console.cloud.tencent.com/vod/media">VOD console</a>. This parameter is valid when Type is File.<br>Description:</p><ol><li>Images less than 7M are recommended.</li><li>Image format values: jpeg, jpg, png, webp.</li></ol>
+        /// <p>Media file ID of the image file, which is the globally unique identifier of the file in VOD and is assigned by the VOD backend after successful upload. You can obtain this field from the <a href="https://www.tencentcloud.com/document/product/266/7830?from_cn_redirect=1">video upload completion event notification</a> or the <a href="https://console.cloud.tencent.com/vod/media">VOD console</a>. This parameter is valid only when Type is File.<br>Note:</p><ol><li>Images smaller than 7 MB are recommended.</li><li>Valid image formats: jpeg, jpg, png, and webp.</li></ol>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
-        /// <p>Accessible file URL. This parameter is valid when Type is Url.<br>Description:</p><ol><li>An image less than 7M is recommended.</li><li>Image format values: jpeg, jpg, png, webp.</li></ol>
+        /// <p>Accessible file URL. This parameter is valid only when Type is Url. Note: 1. Images smaller than 7 MB are recommended. 2. Valid image formats: jpeg, jpg, png, and webp.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
-        /// <p>Accessible file Base64. This parameter is valid when Type is Base64. Details:</p><ol><li>The total size of all files must not exceed 7 MB to avoid exceeding the 10 MB upper limit of message size for cloud APIs after conversion to Base64;</li><li>Image format should be: jpeg, jpg, png, webp;</li><li>Do not include prefixes such as data:image/jpeg;base64,.</li></ol>
+        /// <p>Accessible file Base64. This parameter is valid only when Type is Base64. Note:</p><ol><li>The total size of all files cannot exceed 7 MB to avoid exceeding the 10 MB packet size limit of cloud APIs after conversion to Base64.</li><li>Valid image formats: jpeg, jpg, png, and webp.</li><li>Do not include prefixes such as data:image/jpeg;base64,.</li></ol>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Base64")]
         public string Base64{ get; set; }
 
         /// <summary>
-        /// <p>Description of the input image, used to help the model understand the image. Only valid for GEM 2.5 and GEM 3.0.</p>
+        /// <p>Description of the input image, which helps the model understand the image. This parameter is valid only for GEM 2.5 and GEM 3.0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
-        /// <p><strong>Valid only when ModelName is OG</strong>. Image type.</p><p>Enumeration values:</p><ul><li>mask: Image mask.</li></ul>
+        /// <p><strong>Valid only when ModelName is OG</strong>. Image type.</p><p>Valid values:</p><ul><li>mask: Image mask.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
+
+        /// <summary>
+        /// <p>Custom Id, generally used to reference a reference image in the Prompt.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public string Id{ get; set; }
 
 
         /// <summary>
@@ -70,6 +76,7 @@ namespace TencentCloud.Vod.V20180717.Models
             this.SetParamSimple(map, prefix + "Base64", this.Base64);
             this.SetParamSimple(map, prefix + "Text", this.Text);
             this.SetParamSimple(map, prefix + "ReferenceType", this.ReferenceType);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
         }
     }
 }

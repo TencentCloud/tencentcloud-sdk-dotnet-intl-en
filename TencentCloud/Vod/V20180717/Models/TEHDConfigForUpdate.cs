@@ -29,7 +29,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// Maximum video bitrate. If this parameter is not specified, no modification is made.
+        /// <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public ulong? MaxVideoBitrate{ get; set; }

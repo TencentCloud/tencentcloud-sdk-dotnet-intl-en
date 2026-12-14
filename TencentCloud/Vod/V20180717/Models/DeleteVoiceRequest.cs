@@ -29,6 +29,12 @@ namespace TencentCloud.Vod.V20180717.Models
         public string VoiceId{ get; set; }
 
         /// <summary>
+        /// <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelName")]
+        public string ModelName{ get; set; }
+
+        /// <summary>
         /// <p>VOD application ID. For customers who activate VOD services on or after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be filled with the app ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubAppId")]
@@ -41,6 +47,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "VoiceId", this.VoiceId);
+            this.SetParamSimple(map, prefix + "ModelName", this.ModelName);
             this.SetParamSimple(map, prefix + "SubAppId", this.SubAppId);
         }
     }

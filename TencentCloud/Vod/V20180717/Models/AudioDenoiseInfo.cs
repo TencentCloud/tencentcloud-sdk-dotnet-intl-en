@@ -23,16 +23,16 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Audio noise reduction control switch. Available values:
-        /// <li>ON: turn on audio noise reduction;</li>
-        /// <li>OFF: disable audio noise reduction.</li>
+        /// Switch for audio noise reduction control. Valid values:
+        /// <li>ON: Enables audio noise reduction.</li>
+        /// <li>OFF: Disables audio noise reduction.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
-        /// Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-        /// <li>normal: Normal audio noise reduction;</li>
+        /// Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+        /// <li>normal: Normal audio noise reduction.</li>
         /// Default value: normal.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]

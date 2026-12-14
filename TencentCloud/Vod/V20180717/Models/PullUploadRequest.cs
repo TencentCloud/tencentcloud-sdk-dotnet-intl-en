@@ -112,6 +112,12 @@ namespace TencentCloud.Vod.V20180717.Models
         [Newtonsoft.Json.JsonProperty("MediaStoragePath")]
         public string MediaStoragePath{ get; set; }
 
+        /// <summary>
+        /// <p>Tag.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public string[] Tags{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -133,6 +139,7 @@ namespace TencentCloud.Vod.V20180717.Models
             this.SetParamSimple(map, prefix + "ExtInfo", this.ExtInfo);
             this.SetParamSimple(map, prefix + "SourceContext", this.SourceContext);
             this.SetParamSimple(map, prefix + "MediaStoragePath", this.MediaStoragePath);
+            this.SetParamArraySimple(map, prefix + "Tags.", this.Tags);
         }
     }
 }

@@ -25,7 +25,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.intl.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1446";
 
         /// <summary>
         /// Client constructor.
@@ -271,6 +271,29 @@ namespace TencentCloud.Databuddy.V20260715
         public CreateFolderResponse CreateFolderSync(CreateFolderRequest req)
         {
             return InternalRequestAsync<CreateFolderResponse>(req, "CreateFolder")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a storage location.
+        /// Use case: This API is used to create a new storage location in a data lake warehouse.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocationRequest"/></param>
+        /// <returns><see cref="CreateLocationResponse"/></returns>
+        public Task<CreateLocationResponse> CreateLocation(CreateLocationRequest req)
+        {
+            return InternalRequestAsync<CreateLocationResponse>(req, "CreateLocation");
+        }
+
+        /// <summary>
+        /// This API is used to create a storage location.
+        /// Use case: This API is used to create a new storage location in a data lake warehouse.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocationRequest"/></param>
+        /// <returns><see cref="CreateLocationResponse"/></returns>
+        public CreateLocationResponse CreateLocationSync(CreateLocationRequest req)
+        {
+            return InternalRequestAsync<CreateLocationResponse>(req, "CreateLocation")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1456,6 +1479,27 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// This API is used to query the list of analysis spaces with page-based pagination. Enterprise sharing: visible to all members in the same workspace of the enterprise. The list is sorted by creation time in descending order.
+        /// </summary>
+        /// <param name="req"><see cref="ListAnalysisSpacesRequest"/></param>
+        /// <returns><see cref="ListAnalysisSpacesResponse"/></returns>
+        public Task<ListAnalysisSpacesResponse> ListAnalysisSpaces(ListAnalysisSpacesRequest req)
+        {
+            return InternalRequestAsync<ListAnalysisSpacesResponse>(req, "ListAnalysisSpaces");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of analysis spaces with page-based pagination. Enterprise sharing: visible to all members in the same workspace of the enterprise. The list is sorted by creation time in descending order.
+        /// </summary>
+        /// <param name="req"><see cref="ListAnalysisSpacesRequest"/></param>
+        /// <returns><see cref="ListAnalysisSpacesResponse"/></returns>
+        public ListAnalysisSpacesResponse ListAnalysisSpacesSync(ListAnalysisSpacesRequest req)
+        {
+            return InternalRequestAsync<ListAnalysisSpacesResponse>(req, "ListAnalysisSpaces")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the data catalog name list by page.
         /// </summary>
         /// <param name="req"><see cref="ListCatalogNamesRequest"/></param>
@@ -2611,6 +2655,33 @@ namespace TencentCloud.Databuddy.V20260715
         public UpdateFolderResponse UpdateFolderSync(UpdateFolderRequest req)
         {
             return InternalRequestAsync<UpdateFolderResponse>(req, "UpdateFolder")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Modify the storage location
+        /// Use case: Modify the name, description, or attribute information of a storage location
+        /// Prerequisite: The storage location name must exist
+        /// Error code: MetaLakeNotFound - The storage location does not exist.
+        /// </summary>
+        /// <param name="req"><see cref="UpdateLocationRequest"/></param>
+        /// <returns><see cref="UpdateLocationResponse"/></returns>
+        public Task<UpdateLocationResponse> UpdateLocation(UpdateLocationRequest req)
+        {
+            return InternalRequestAsync<UpdateLocationResponse>(req, "UpdateLocation");
+        }
+
+        /// <summary>
+        /// Modify the storage location
+        /// Use case: Modify the name, description, or attribute information of a storage location
+        /// Prerequisite: The storage location name must exist
+        /// Error code: MetaLakeNotFound - The storage location does not exist.
+        /// </summary>
+        /// <param name="req"><see cref="UpdateLocationRequest"/></param>
+        /// <returns><see cref="UpdateLocationResponse"/></returns>
+        public UpdateLocationResponse UpdateLocationSync(UpdateLocationRequest req)
+        {
+            return InternalRequestAsync<UpdateLocationResponse>(req, "UpdateLocation")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

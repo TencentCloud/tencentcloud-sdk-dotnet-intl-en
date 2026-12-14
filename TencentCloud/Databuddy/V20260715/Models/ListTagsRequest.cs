@@ -29,7 +29,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+        /// <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
@@ -47,25 +47,25 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public long? Control{ get; set; }
 
         /// <summary>
-        /// <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+        /// <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Types")]
         public long?[] Types{ get; set; }
 
         /// <summary>
-        /// <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
+        /// <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
-        /// <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+        /// <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string[] OrderBy{ get; set; }
 
         /// <summary>
-        /// <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+        /// <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceTypes")]
         public long?[] SourceTypes{ get; set; }
@@ -83,22 +83,28 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public long? PolicyBindStatus{ get; set; }
 
         /// <summary>
-        /// <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+        /// <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Shared")]
         public bool? Shared{ get; set; }
 
         /// <summary>
-        /// <p>Page number (optional), starting from 1, defaults to 1</p>
+        /// <p>Page number (optional), starting from 1. Default value: 1</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+        /// <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
+
+        /// <summary>
+        /// <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Keyword")]
+        public string Keyword{ get; set; }
 
 
         /// <summary>
@@ -119,6 +125,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "Shared", this.Shared);
             this.SetParamSimple(map, prefix + "PageNumber", this.PageNumber);
             this.SetParamSimple(map, prefix + "PageSize", this.PageSize);
+            this.SetParamSimple(map, prefix + "Keyword", this.Keyword);
         }
     }
 }

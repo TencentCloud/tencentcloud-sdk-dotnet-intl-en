@@ -23,19 +23,19 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Video clipping task ID.
+        /// Video editing task ID.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// Video editing task source file ID.
+        /// Source file ID of the video editing task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SrcFileId")]
         public string SrcFileId{ get; set; }
 
         /// <summary>
-        /// Video editing output file information.
+        /// File information of the video editing output.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileInfo")]
         public ClipFileInfo2017 FileInfo{ get; set; }

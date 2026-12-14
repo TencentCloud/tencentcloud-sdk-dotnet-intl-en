@@ -25,7 +25,7 @@ namespace TencentCloud.Cam.V20190116
 
        private const string endpoint = "cam.intl.tencentcloudapi.com";
        private const string version = "2019-01-16";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1446";
 
         /// <summary>
         /// Client constructor.
@@ -1649,7 +1649,7 @@ namespace TencentCloud.Cam.V20190116
         }
 
         /// <summary>
-        /// This API is used to modify role OIDC configurations.
+        /// This API is used to modify the OIDC configuration of a role.
         /// </summary>
         /// <param name="req"><see cref="UpdateOIDCConfigRequest"/></param>
         /// <returns><see cref="UpdateOIDCConfigResponse"/></returns>
@@ -1659,7 +1659,7 @@ namespace TencentCloud.Cam.V20190116
         }
 
         /// <summary>
-        /// This API is used to modify role OIDC configurations.
+        /// This API is used to modify the OIDC configuration of a role.
         /// </summary>
         /// <param name="req"><see cref="UpdateOIDCConfigRequest"/></param>
         /// <returns><see cref="UpdateOIDCConfigResponse"/></returns>

@@ -23,17 +23,17 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Video noise reduction control switch. Available values:
-        /// <li>ON: enable video noise reduction;</li>
-        /// <li>OFF: disable video noise reduction.</li>
+        /// Video denoising control switch. Valid values:
+        /// <li>ON: enable video denoising;</li>
+        /// <li>OFF: disable video denoising.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
-        /// Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-        /// <li>weak: light video noise reduction;</li>
-        /// <li>strong: strong video noise reduction.</li>
+        /// Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+        /// <li>weak: light video denoising;</li>
+        /// <li>strong: strong video denoising.</li>
         /// Default value: weak.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]

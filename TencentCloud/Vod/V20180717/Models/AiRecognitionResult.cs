@@ -24,76 +24,76 @@ namespace TencentCloud.Vod.V20180717.Models
         
         /// <summary>
         /// Task type. Valid values:
-        /// <li>FaceRecognition: face recognition.</li>
-        /// <li>AsrWordsRecognition: speech keyword recognition.</li>
-        /// <li>OcrWordsRecognition: text keyword recognition.</li>
-        /// <li>AsrFullTextRecognition: full speech recognition.</li>
-        /// <li>AsrTranslateRecognition: voice translation recognition,</li>
-        /// <li>OcrFullTextRecognition: full text recognition,</li>
-        /// <li>HeadTailRecognition: video start and end recognition,</li>
+        /// <li>FaceRecognition: face recognition,</li>
+        /// <li>AsrWordsRecognition: ASR keyword recognition,</li>
+        /// <li>OcrWordsRecognition: text keyword recognition,</li>
+        /// <li>AsrFullTextRecognition: ASR full-text recognition,</li>
+        /// <li>AsrTranslateRecognition: ASR translation recognition,</li>
+        /// <li>OcrFullTextRecognition: text full-text recognition,</li>
+        /// <li>HeadTailRecognition: video opening and ending recognition,</li>
         /// <li>ObjectRecognition: object recognition.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// Video start and end recognition result when Type is
-        /// Valid when HeadTailRecognition is used.
+        /// Video opening and ending recognition result, when Type is
+        ///  Valid when Type is HeadTailRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HeadTailTask")]
         public AiRecognitionTaskHeadTailResult HeadTailTask{ get; set; }
 
         /// <summary>
-        /// Video splitting recognition result, which is valid when Type is
-        /// Valid when set to SegmentRecognition.
+        /// Video splitting recognition result, when Type is
+        ///  Valid when Type is SegmentRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SegmentTask")]
         public AiRecognitionTaskSegmentResult SegmentTask{ get; set; }
 
         /// <summary>
-        /// Face recognition result, which is valid when Type is 
-        /// Valid for FaceRecognition.
+        /// Face recognition result, when Type is 
+        ///  Valid when Type is FaceRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FaceTask")]
         public AiRecognitionTaskFaceResult FaceTask{ get; set; }
 
         /// <summary>
-        /// Speech keyword recognition result. When Type is
-        /// Valid when set to AsrWordsRecognition.
+        /// Speech keyword recognition result, when Type is
+        ///  Valid when Type is AsrWordsRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AsrWordsTask")]
         public AiRecognitionTaskAsrWordsResult AsrWordsTask{ get; set; }
 
         /// <summary>
-        /// Full speech recognition result. When Type is
-        /// Valid when set to AsrFullTextRecognition.
+        /// Full speech recognition result, when Type is
+        ///  Valid when Type is AsrFullTextRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AsrFullTextTask")]
         public AiRecognitionTaskAsrFullTextResult AsrFullTextTask{ get; set; }
 
         /// <summary>
-        /// Voice translation result. Valid when Type is AsrTranslateRecognition.
+        /// Speech translation result, valid when Type is AsrTranslateRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AsrTranslateTask")]
         public AiRecognitionTaskAsrTranslateResult AsrTranslateTask{ get; set; }
 
         /// <summary>
-        /// Text keyword recognition result. When Type is
-        /// Valid when set to OcrWordsRecognition.
+        /// Text keyword recognition result, when Type is
+        ///  Valid when Type is OcrWordsRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OcrWordsTask")]
         public AiRecognitionTaskOcrWordsResult OcrWordsTask{ get; set; }
 
         /// <summary>
-        /// Full text recognition result. When Type is
-        /// Valid when set to OcrFullTextRecognition.
+        /// Full text recognition result, when Type is
+        ///  Valid when Type is OcrFullTextRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OcrFullTextTask")]
         public AiRecognitionTaskOcrFullTextResult OcrFullTextTask{ get; set; }
 
         /// <summary>
-        /// Object recognition result, which is valid when Type is
-        /// Valid when set to ObjectRecognition.
+        /// Object recognition result, when Type is
+        ///  Valid when Type is ObjectRecognition.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ObjectTask")]
         public AiRecognitionTaskObjectResult ObjectTask{ get; set; }

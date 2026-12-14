@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9B45246C-1D28-3EEF-A426-BDA0B1AED916}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1444</VersionPrefix>
+    <VersionPrefix>3.0.1446</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -59,6 +59,8 @@
     <Compile Include="V20260715\Models\AdvancedParameter.cs" />
     <Compile Include="V20260715\Models\AlarmBrief.cs" />
     <Compile Include="V20260715\Models\AlarmGroup.cs" />
+    <Compile Include="V20260715\Models\AnalysisAgentHealth.cs" />
+    <Compile Include="V20260715\Models\AnalysisSpaceListItem.cs" />
     <Compile Include="V20260715\Models\AnalysisSpacePermissionInfo.cs" />
     <Compile Include="V20260715\Models\AnalysisSpaceResourceItem.cs" />
     <Compile Include="V20260715\Models\AssetFieldTagInfo.cs" />
@@ -107,6 +109,8 @@
     <Compile Include="V20260715\Models\CreateFolderRequest.cs" />
     <Compile Include="V20260715\Models\CreateFolderResponse.cs" />
     <Compile Include="V20260715\Models\CreateFolderRsp.cs" />
+    <Compile Include="V20260715\Models\CreateLocationRequest.cs" />
+    <Compile Include="V20260715\Models\CreateLocationResponse.cs" />
     <Compile Include="V20260715\Models\CreateModelRequest.cs" />
     <Compile Include="V20260715\Models\CreateModelResponse.cs" />
     <Compile Include="V20260715\Models\CreateModelRsp.cs" />
@@ -305,6 +309,9 @@
     <Compile Include="V20260715\Models\KillWorkflowRunResponse.cs" />
     <Compile Include="V20260715\Models\Label.cs" />
     <Compile Include="V20260715\Models\LabelBrief.cs" />
+    <Compile Include="V20260715\Models\ListAnalysisSpacesRequest.cs" />
+    <Compile Include="V20260715\Models\ListAnalysisSpacesResponse.cs" />
+    <Compile Include="V20260715\Models\ListAnalysisSpacesRsp.cs" />
     <Compile Include="V20260715\Models\ListCatalogNamesRequest.cs" />
     <Compile Include="V20260715\Models\ListCatalogNamesResponse.cs" />
     <Compile Include="V20260715\Models\ListCatalogNamesRsp.cs" />
@@ -414,6 +421,7 @@
     <Compile Include="V20260715\Models\ListWorkspacesRsp.cs" />
     <Compile Include="V20260715\Models\Literal.cs" />
     <Compile Include="V20260715\Models\LocationInfo.cs" />
+    <Compile Include="V20260715\Models\LocationUpdate.cs" />
     <Compile Include="V20260715\Models\MetaCollectTriggerConfig.cs" />
     <Compile Include="V20260715\Models\MetaOwner.cs" />
     <Compile Include="V20260715\Models\ModelInfo.cs" />
@@ -535,6 +543,9 @@
     <Compile Include="V20260715\Models\UpdateFolderRequest.cs" />
     <Compile Include="V20260715\Models\UpdateFolderResponse.cs" />
     <Compile Include="V20260715\Models\UpdateFolderRsp.cs" />
+    <Compile Include="V20260715\Models\UpdateLocationRequest.cs" />
+    <Compile Include="V20260715\Models\UpdateLocationResponse.cs" />
+    <Compile Include="V20260715\Models\UpdateLocationRsp.cs" />
     <Compile Include="V20260715\Models\UpdateModelVersionRequest.cs" />
     <Compile Include="V20260715\Models\UpdateModelVersionResponse.cs" />
     <Compile Include="V20260715\Models\UpdateModelVersionRsp.cs" />

@@ -23,13 +23,13 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Image async processing template ID.
+        /// <p>ID of the asynchronous image processing template.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
-        /// Extended parameters for asynchronous image processing.
+        /// <p>Extended parameters for asynchronous image processing.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExtendedParameter")]
         public ProcessImageAsyncInputExtendedParameter ExtendedParameter{ get; set; }

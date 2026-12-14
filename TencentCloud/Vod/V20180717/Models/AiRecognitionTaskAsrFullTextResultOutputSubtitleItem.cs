@@ -23,15 +23,15 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-        /// <font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+        /// Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+        /// <font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
-        /// Media asset subtitle name for player display. Valid only when Format is vtt.
-        /// <font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+        /// Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+        /// <font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
@@ -45,7 +45,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <summary>
         /// Subtitle file format. Valid values:
         /// <li>vtt: WebVTT subtitle file;</li>
-        /// <li>srt: SRT Subtitle File.</li>
+        /// <li>srt: SRT subtitle file.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }

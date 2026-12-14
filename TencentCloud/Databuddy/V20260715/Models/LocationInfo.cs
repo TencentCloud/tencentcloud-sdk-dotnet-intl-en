@@ -23,31 +23,31 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// Storage location name
+        /// Storage location name.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LocationName")]
         public string LocationName{ get; set; }
 
         /// <summary>
-        /// Storage location URI
+        /// Storage location URI.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LocationUri")]
         public string LocationUri{ get; set; }
 
         /// <summary>
-        /// Storage location description
+        /// Storage location description.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
-        /// Storage location properties
+        /// Storage location attributes.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
-        /// Audit information
+        /// Audit information.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }

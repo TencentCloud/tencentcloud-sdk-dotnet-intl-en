@@ -23,20 +23,20 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// By frame tag name.
+        /// Frame-by-frame label name.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
-        /// Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-        /// For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+        /// List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+        /// For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CategorySet")]
         public string[] CategorySet{ get; set; }
 
         /// <summary>
-        /// Confidence of the frame tagging, with a value range from 0 to 100.
+        /// Confidence score of the frame-by-frame label. Valid values: 0–100.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }

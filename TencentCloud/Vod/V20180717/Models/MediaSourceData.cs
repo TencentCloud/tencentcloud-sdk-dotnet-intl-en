@@ -23,37 +23,37 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Media file source category:
-        /// <li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-        /// <li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-        /// <li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-        /// <li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-        /// <li>WebPageRecord: comes from panoramic recording.</li>
+        /// Source type of the media file:
+        /// <li>Record: From recording, such as live recording and live time-shift recording.</li>
+        /// <li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+        /// <li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+        /// <li>TrtcRecord: From TRTC companion recording.</li>
+        /// <li>WebPageRecord: From panoramic recording.</li>
         /// <li>Unknown: Unknown source.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
-        /// Field passed through when the user creates a file.
+        /// Field passed through when the user creates the file.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceContext")]
         public string SourceContext{ get; set; }
 
         /// <summary>
-        /// Live recording information is valid when the file source is Record.
+        /// Live recording information. This parameter is valid only when the file source is Record.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LiveRecordInfo")]
         public LiveRecordInfo LiveRecordInfo{ get; set; }
 
         /// <summary>
-        /// TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+        /// TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrtcRecordInfo")]
         public TrtcRecordInfo TrtcRecordInfo{ get; set; }
 
         /// <summary>
-        /// Panoramic recording information. Valid when the file source is WebPageRecord.
+        /// Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WebPageRecordInfo")]
         public WebPageRecordInfo WebPageRecordInfo{ get; set; }

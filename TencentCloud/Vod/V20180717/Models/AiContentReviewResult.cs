@@ -24,76 +24,76 @@ namespace TencentCloud.Vod.V20180717.Models
         
         /// <summary>
         /// Task type. Valid values:
-        /// <li>Porn: whether image recognition involves offensive content</li>
-        /// <li>Terrorism: image recognition for unsafe information</li>
-        /// <li>Political: Whether image recognition involves inappropriate information</li>
-        /// <li>Porn.Asr: ASR text (text in audio) authentication for whether it involves offensive content</li>
-        /// <li>Porn.Ocr: whether Ocr text identification involves offensive content</li>
-        /// <li>Political.Asr: ASR text (text in audio) authentication whether it involves inappropriate information</li>
-        /// <li>Political.Ocr: whether Ocr text identification involves inappropriate information</li>
-        /// <li>Terrorism.Ocr: whether Ocr text identification involves unsafe information</li>
-        /// <li>Prohibited.Asr: Prohibited information recognition for ASR text (text in audio)</li>
-        /// <li>Prohibited.Ocr: OCR text prohibited information recognition</li>
+        /// <li>Porn: Detects whether the image contains offensive information.</li>
+        /// <li>Terrorism: Detects whether the image contains unsafe information.</li>
+        /// <li>Political: Detects whether the image contains inappropriate information.</li>
+        /// <li>Porn.Asr: Detects whether the Asr text (text in the audio) contains offensive information.</li>
+        /// <li>Porn.Ocr: Detects whether the Ocr text contains offensive information.</li>
+        /// <li>Political.Asr: Detects whether the Asr text (text in the audio) contains inappropriate information.</li>
+        /// <li>Political.Ocr: Detects whether the Ocr text contains inappropriate information.</li>
+        /// <li>Terrorism.Ocr: Detects whether the Ocr text contains unsafe information.</li>
+        /// <li>Prohibited.Asr: Detects prohibited content in the Asr text (text in the audio).</li>
+        /// <li>Prohibited.Ocr: Detects prohibited content in the Ocr text.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// Query result of a video audio/video moderation task (visual contains offensive content). Valid when the task type is Porn.
+        /// Query result of the video and audio moderation task (frames containing offensive information). This parameter is valid only when the task type is Porn.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PornTask")]
         public AiReviewTaskPornResult PornTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video audio/video moderation task (frames involving unsafe information). Valid when the task type is Terrorism.
+        /// Query result of the video and audio moderation task (frames containing unsafe information). This parameter is valid only when the task type is Terrorism.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TerrorismTask")]
         public AiReviewTaskTerrorismResult TerrorismTask{ get; set; }
 
         /// <summary>
-        /// Query result of the video audio/video moderation task (visuals involving inappropriate information). Valid when the task type is Political.
+        /// Query result of the video and audio moderation task (frames containing inappropriate information). This parameter is valid only when the task type is Political.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PoliticalTask")]
         public AiReviewTaskPoliticalResult PoliticalTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video audio/video moderation task (ASR text involves offensive content). Valid when the task type is Porn.Asr.
+        /// Query result of the video and audio moderation task (Asr text containing offensive information). This parameter is valid only when the task type is Porn.Asr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PornAsrTask")]
         public AiReviewTaskPornAsrResult PornAsrTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video audio/video moderation task (OCR text contains offensive content). Valid when the task type is Porn.Ocr.
+        /// Query result of the video and audio moderation task (Ocr text containing offensive information). This parameter is valid only when the task type is Porn.Ocr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PornOcrTask")]
         public AiReviewTaskPornOcrResult PornOcrTask{ get; set; }
 
         /// <summary>
-        /// Query result of the video audio/video moderation task (ASR text involving inappropriate information). Valid when the task type is Political.Asr.
+        /// Query result of the video and audio moderation task (Asr text containing inappropriate information). This parameter is valid only when the task type is Political.Asr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PoliticalAsrTask")]
         public AiReviewTaskPoliticalAsrResult PoliticalAsrTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video/audio moderation task (OCR text involving inappropriate information). Valid when the task type is Political.Ocr.
+        /// Query result of the video and audio moderation task (Ocr text containing inappropriate information). This parameter is valid only when the task type is Political.Ocr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PoliticalOcrTask")]
         public AiReviewTaskPoliticalOcrResult PoliticalOcrTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video/audio moderation task (OCR text involving unsafe information). Valid when the task type is Terrorism.Ocr.
+        /// Query result of the video and audio moderation task (Ocr text containing unsafe information). This parameter is valid only when the task type is Terrorism.Ocr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TerrorismOcrTask")]
         public AiReviewTaskTerrorismOcrResult TerrorismOcrTask{ get; set; }
 
         /// <summary>
-        /// Query result of a video audio/video moderation OCR text prohibited task. Valid when the task type is Prohibited.Ocr.
+        /// Query result of the video and audio moderation task for detecting prohibited content in Ocr text. This parameter is valid only when the task type is Prohibited.Ocr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProhibitedOcrTask")]
         public AiReviewTaskProhibitedOcrResult ProhibitedOcrTask{ get; set; }
 
         /// <summary>
-        /// Query result of the ASR text prohibited task in video moderation. Valid when the task type is Prohibited.Asr.
+        /// Query result of the video and audio moderation task for detecting prohibited content in Asr text. This parameter is valid only when the task type is Prohibited.Asr.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProhibitedAsrTask")]
         public AiReviewTaskProhibitedAsrResult ProhibitedAsrTask{ get; set; }

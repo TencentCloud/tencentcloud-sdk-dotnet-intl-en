@@ -47,7 +47,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+        /// Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Control")]
         public long? Control{ get; set; }
@@ -77,19 +77,19 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string ModifyTime{ get; set; }
 
         /// <summary>
-        /// List of tag values. It can be empty when TagType=4 (desensitized tag).
+        /// List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagValues")]
         public TagValueItem[] TagValues{ get; set; }
 
         /// <summary>
-        /// Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+        /// Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
-        /// Tag source type. Valid values: 1-System; 2-Custom.
+        /// Tag source type. Valid values: 1 - system; 2 - custom.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }

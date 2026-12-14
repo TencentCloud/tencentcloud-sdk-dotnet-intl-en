@@ -30,14 +30,14 @@ namespace TencentCloud.Vod.V20180717.Models
 
         /// <summary>
         /// Task status. Valid values:
-        /// <li>PROCESSING: Processing;</li>
+        /// <li>PROCESSING: processing</li>
         /// <li>FINISH: completed</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+        /// Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrCodeExt")]
         public string ErrCodeExt{ get; set; }
@@ -49,7 +49,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Message{ get; set; }
 
         /// <summary>
-        /// Input of an audio/video moderation task.
+        /// Input of the audio/video moderation task.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Input")]
         public ReviewAudioVideoTaskInput Input{ get; set; }
@@ -61,13 +61,13 @@ namespace TencentCloud.Vod.V20180717.Models
         public ReviewAudioVideoTaskOutput Output{ get; set; }
 
         /// <summary>
-        /// An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+        /// Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
-        /// Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+        /// Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }

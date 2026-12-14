@@ -29,9 +29,9 @@ namespace TencentCloud.Vod.V20180717.Models
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// Error code.
-        /// <li>0: success;</li>
-        /// <li>Other value: failure.</li>
+        /// Error code
+        /// <li>0: Success;</li>
+        /// <li>Other values: Failure.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
@@ -43,7 +43,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Message{ get; set; }
 
         /// <summary>
-        /// Transcoded file ID.
+        /// ID of the transcoded file.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
@@ -61,7 +61,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public ulong? Duration{ get; set; }
 
         /// <summary>
-        /// Address of a cover.
+        /// Cover URL.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }

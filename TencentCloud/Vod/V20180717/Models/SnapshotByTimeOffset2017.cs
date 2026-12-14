@@ -23,15 +23,15 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Error code.
-        /// <li>0: success;</li>
-        /// <li>Other value: failure.</li>
+        /// Error code
+        /// <li>0: Success;</li>
+        /// <li>Other values: Failure.</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
-        /// Screenshot time, in ms.
+        /// The specific time point of the screenshot, in milliseconds.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public ulong? TimeOffset{ get; set; }

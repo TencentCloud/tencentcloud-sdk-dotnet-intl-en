@@ -23,7 +23,7 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// <p>For description of the style. Limited to 50 characters.</p>
+        /// <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Style")]
         public string Style{ get; set; }

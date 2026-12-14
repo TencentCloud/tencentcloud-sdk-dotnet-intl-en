@@ -23,13 +23,13 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Ocr text involving inappropriate information and rule violation score. The score ranges from 0 to 100.
+        /// Ocr text contains inappropriate information. Violation score, ranging from 0 to 100.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
-        /// Ocr text involving inappropriate information and violation result recommendations. Value ranges from...to...
+        /// Ocr text contains inappropriate information. Recommended violation handling result. Valid values:
         /// <li>pass.</li>
         /// <li>review.</li>
         /// <li>block.</li>
@@ -38,20 +38,20 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Suggestion{ get; set; }
 
         /// <summary>
-        /// List of video segments whose Ocr text involves inappropriate information or is suspected of rule violations.
-        /// <font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+        /// List of video segments suspected of containing inappropriate information in Ocr text.
+        /// <font color=red>Note</font>: This list displays only the first 100 elements. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public MediaContentReviewOcrTextSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
-        /// URL of the segment list file for videos where the Ocr text involves inappropriate information or suspected rule violations. The content of the file is in JSON format, and the data structure is consistent with the fields of SegmentSet. (The file will not be retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+        /// URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SegmentSetFileUrl")]
         public string SegmentSetFileUrl{ get; set; }
 
         /// <summary>
-        /// Expiration time of the Segment List File URL for video segments with Ocr text involving inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+        /// Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SegmentSetFileUrlExpireTime")]
         public string SegmentSetFileUrlExpireTime{ get; set; }

@@ -29,7 +29,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// Source file information for video splicing.
+        /// Video splicing source file information.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileInfoSet")]
         public ConcatFileInfo2017[] FileInfoSet{ get; set; }

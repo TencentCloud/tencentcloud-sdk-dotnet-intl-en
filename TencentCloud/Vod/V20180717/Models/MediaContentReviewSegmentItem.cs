@@ -23,31 +23,31 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// Start time offset of a suspected segment, in seconds.
+        /// Offset time of the start of the suspected segment, in seconds.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
-        /// End time offset of a suspected segment, in seconds.
+        /// Offset time of the end of the suspected segment, in seconds.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
-        /// Score of offensive information involved in suspected clips.
+        /// Score of the suspected segment involving objectionable information.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
-        /// Tag of the result that the suspected segment involves offensive content.
+        /// Result label of the suspected segment involving objectionable information.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
-        /// Result suggestions for identifying offensive content in suspected segments. Value range:
+        /// Suggestion for the suspected segment identified as involving objectionable information. Valid values:
         /// <li>pass.</li>
         /// <li>review.</li>
         /// <li>block.</li>
@@ -56,21 +56,21 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Suggestion{ get; set; }
 
         /// <summary>
-        /// Suspected image URL (images are not retained permanently and will reach
-        /// Images will be deleted after the PicUrlExpireTime time point).
+        /// URL of the suspected image (the image will not be stored permanently. It will be deleted at
+        ///  The image will be deleted after PicUrlExpireTime).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
-        /// Deprecated. Please use PicUrlExpireTime.
+        /// This field is deprecated. Use PicUrlExpireTime instead.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PicUrlExpireTimeStamp")]
         [System.Obsolete]
         public long? PicUrlExpireTimeStamp{ get; set; }
 
         /// <summary>
-        /// Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+        /// Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PicUrlExpireTime")]
         public string PicUrlExpireTime{ get; set; }

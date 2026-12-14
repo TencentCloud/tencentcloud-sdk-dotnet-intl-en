@@ -23,7 +23,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// Masking policy ID (used by the frontend to navigate to the masking policy details page)
+        /// Masking policy ID (used by the frontend to redirect to the masking policy details page).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
@@ -35,7 +35,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string PolicyName{ get; set; }
 
         /// <summary>
-        /// Time when the association was established (13-digit timestamp).
+        /// Time when the association was established (a 13-digit timestamp).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindTime")]
         public string BindTime{ get; set; }

@@ -35,25 +35,25 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public TagItem[] Items{ get; set; }
 
         /// <summary>
-        /// Total number of data entries that meet the query criteria.
+        /// Total number of entries that meet the query conditions.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// Number of data pages in the current request.
+        /// Page number of the current request.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// Number of data entries per page in the current request.
+        /// Number of entries per page in the current request.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// Total number of data pages that meet the query criteria.
+        /// Total number of pages that meet the query conditions.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
