@@ -23,7 +23,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Process ID for initiation
+        /// <p>Enablement process ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }

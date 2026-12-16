@@ -23,22 +23,28 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Authorized user
+        /// <p>Authorized user.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DbUserName")]
         public string DbUserName{ get; set; }
 
         /// <summary>
-        /// Client IP
+        /// <p>Client ip.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DbHost")]
         public string DbHost{ get; set; }
 
         /// <summary>
-        /// User permission
+        /// <p>User permission.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DbPrivilege")]
         public string DbPrivilege{ get; set; }
+
+        /// <summary>
+        /// <p>List of permission details.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrivilegeList")]
+        public string[] PrivilegeList{ get; set; }
 
 
         /// <summary>
@@ -49,6 +55,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamSimple(map, prefix + "DbUserName", this.DbUserName);
             this.SetParamSimple(map, prefix + "DbHost", this.DbHost);
             this.SetParamSimple(map, prefix + "DbPrivilege", this.DbPrivilege);
+            this.SetParamArraySimple(map, prefix + "PrivilegeList.", this.PrivilegeList);
         }
     }
 }

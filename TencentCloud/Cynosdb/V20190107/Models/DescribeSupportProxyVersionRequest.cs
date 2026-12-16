@@ -23,16 +23,40 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Cluster ID
+        /// <p>Cluster ID. Either this parameter or Zone/DbVersion/CynosVersion is required: It is required when querying proxy versions supported by existing clusters; If not passed, it indicates a pre-creation query scenario, in which case Zone, DbVersion, and CynosVersion must be passed at the same time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// Database Proxy Group ID
+        /// <p>Database proxy group ID. It is valid only when ClusterId is passed. If passed, the current proxy version is returned.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
+
+        /// <summary>
+        /// <p>AZ, such as ap-guangzhou-3. It is required in the pre-creation query scenario (when ClusterId is not passed).</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Zone")]
+        public string Zone{ get; set; }
+
+        /// <summary>
+        /// <p>Database engine version, such as 5.7 and 8.0. It is required in the pre-creation query scenario (when ClusterId is not passed).</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
+        public string DbVersion{ get; set; }
+
+        /// <summary>
+        /// <p>Target kernel version, such as 3.1.20.001. It is required in the pre-creation query scenario (when ClusterId is not passed).</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CynosVersion")]
+        public string CynosVersion{ get; set; }
+
+        /// <summary>
+        /// <p>Storage version. Valid values: 1.0 and 2.0. This parameter is optional and valid only in the pre-creation query scenario.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StorageVersion")]
+        public string StorageVersion{ get; set; }
 
 
         /// <summary>
@@ -42,6 +66,10 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         {
             this.SetParamSimple(map, prefix + "ClusterId", this.ClusterId);
             this.SetParamSimple(map, prefix + "ProxyGroupId", this.ProxyGroupId);
+            this.SetParamSimple(map, prefix + "Zone", this.Zone);
+            this.SetParamSimple(map, prefix + "DbVersion", this.DbVersion);
+            this.SetParamSimple(map, prefix + "CynosVersion", this.CynosVersion);
+            this.SetParamSimple(map, prefix + "StorageVersion", this.StorageVersion);
         }
     }
 }

@@ -23,40 +23,46 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Cluster ID
+        /// <p>Cluster ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+        /// <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
-        /// This parameter has been deprecated.
+        /// <p>This parameter is deprecated.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
-        /// Refund reason type of the instance
+        /// <p>Reason type for instance return</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsolateReasonTypes")]
         public long?[] IsolateReasonTypes{ get; set; }
 
         /// <summary>
-        /// Supplementary reason for instance return
+        /// <p>Additional information about the instance return reason</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsolateReason")]
         public string IsolateReason{ get; set; }
 
         /// <summary>
-        /// Retain backups
+        /// <p>Retain backups</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SaveBackup")]
         public bool? SaveBackup{ get; set; }
+
+        /// <summary>
+        /// <p>Immediately and permanently delete the read-only instance</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImmediateRecycleRo")]
+        public bool? ImmediateRecycleRo{ get; set; }
 
 
         /// <summary>
@@ -70,6 +76,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamArraySimple(map, prefix + "IsolateReasonTypes.", this.IsolateReasonTypes);
             this.SetParamSimple(map, prefix + "IsolateReason", this.IsolateReason);
             this.SetParamSimple(map, prefix + "SaveBackup", this.SaveBackup);
+            this.SetParamSimple(map, prefix + "ImmediateRecycleRo", this.ImmediateRecycleRo);
         }
     }
 }

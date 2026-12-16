@@ -388,6 +388,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         [Newtonsoft.Json.JsonProperty("StorageAutoExpand")]
         public string StorageAutoExpand{ get; set; }
 
+        /// <summary>
+        /// <p>Indicates whether the instance is in the second-level rollback link.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsInInstantRollbackChain")]
+        public bool? IsInInstantRollbackChain{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -455,6 +461,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamSimple(map, prefix + "RealZone", this.RealZone);
             this.SetParamSimple(map, prefix + "StorageOverUse", this.StorageOverUse);
             this.SetParamSimple(map, prefix + "StorageAutoExpand", this.StorageAutoExpand);
+            this.SetParamSimple(map, prefix + "IsInInstantRollbackChain", this.IsInInstantRollbackChain);
         }
     }
 }

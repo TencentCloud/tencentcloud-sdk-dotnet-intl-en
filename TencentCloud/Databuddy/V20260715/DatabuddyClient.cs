@@ -25,7 +25,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.intl.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1446";
+       private const string sdkVersion = "SDK_NET_3.0.1447";
 
         /// <summary>
         /// Client constructor.
@@ -51,7 +51,7 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
-        /// This API is used to add a console user. This is a console-level API and can only be called in the central region: for the China site, pass in `ap-guangzhou`; for the international site, pass in `ap-singapore`. Calling this API in other regions will return `UnsupportedRegion`.
+        /// This API is used to add a console user. It is a console-level API and can only be called in the central region: pass in ap-guangzhou for the China site and ap-singapore for the international site. If it is called in other regions, UnsupportedRegion will be returned.
         /// </summary>
         /// <param name="req"><see cref="AddConsoleUsersRequest"/></param>
         /// <returns><see cref="AddConsoleUsersResponse"/></returns>
@@ -61,7 +61,7 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
-        /// This API is used to add a console user. This is a console-level API and can only be called in the central region: for the China site, pass in `ap-guangzhou`; for the international site, pass in `ap-singapore`. Calling this API in other regions will return `UnsupportedRegion`.
+        /// This API is used to add a console user. It is a console-level API and can only be called in the central region: pass in ap-guangzhou for the China site and ap-singapore for the international site. If it is called in other regions, UnsupportedRegion will be returned.
         /// </summary>
         /// <param name="req"><see cref="AddConsoleUsersRequest"/></param>
         /// <returns><see cref="AddConsoleUsersResponse"/></returns>

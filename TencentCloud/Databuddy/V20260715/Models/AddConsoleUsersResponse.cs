@@ -23,7 +23,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// <p>Returned result.</p>
+        /// <p>Response result</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public AddConsoleUsersRsp Data{ get; set; }

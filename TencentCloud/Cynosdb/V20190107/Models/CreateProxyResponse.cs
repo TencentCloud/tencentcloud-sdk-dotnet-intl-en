@@ -23,19 +23,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Async process ID
+        /// <p>Async process ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
-        /// Asynchronous Task ID
+        /// <p>Async task ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
-        /// Database Proxy Group ID
+        /// <p>Database proxy group ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }

@@ -23,19 +23,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Collection of supported database proxy versions
+        /// <p>Supported database proxy versions</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SupportProxyVersions")]
         public string[] SupportProxyVersions{ get; set; }
 
         /// <summary>
-        /// Current proxy version number
+        /// <p>Current proxy version</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentProxyVersion")]
         public string CurrentProxyVersion{ get; set; }
 
         /// <summary>
-        /// Proxy version details
+        /// <p>Proxy version details</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SupportProxyVersionDetail")]
         public ProxyVersionInfo[] SupportProxyVersionDetail{ get; set; }

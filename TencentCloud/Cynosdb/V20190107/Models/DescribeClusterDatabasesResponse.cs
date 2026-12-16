@@ -23,25 +23,25 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Total number of entries.
+        /// <p>Total quantity.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// Pagination Offset
+        /// <p>Pagination offset.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// Database list.
+        /// <p>Database list.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Databases")]
         public string[] Databases{ get; set; }
 
         /// <summary>
-        /// Pagination limit
+        /// <p>Pagination limit.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }

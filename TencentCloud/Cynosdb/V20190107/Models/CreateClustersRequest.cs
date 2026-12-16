@@ -293,6 +293,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public long? AutoArchiveDelayHours{ get; set; }
 
         /// <summary>
+        /// <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StorageVersion")]
+        public string StorageVersion{ get; set; }
+
+        /// <summary>
         /// <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterLevel")]
@@ -315,6 +321,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SemiSyncTimeout")]
         public long? SemiSyncTimeout{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless elastic configuration of the cluster instance.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessQuotaConfigs")]
+        public ServerlessQuotaConfig[] ServerlessQuotaConfigs{ get; set; }
 
 
         /// <summary>
@@ -367,10 +379,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamObj(map, prefix + "ProxyConfig.", this.ProxyConfig);
             this.SetParamSimple(map, prefix + "AutoArchive", this.AutoArchive);
             this.SetParamSimple(map, prefix + "AutoArchiveDelayHours", this.AutoArchiveDelayHours);
+            this.SetParamSimple(map, prefix + "StorageVersion", this.StorageVersion);
             this.SetParamSimple(map, prefix + "ClusterLevel", this.ClusterLevel);
             this.SetParamSimple(map, prefix + "CynosVersion", this.CynosVersion);
             this.SetParamSimple(map, prefix + "SyncWay", this.SyncWay);
             this.SetParamSimple(map, prefix + "SemiSyncTimeout", this.SemiSyncTimeout);
+            this.SetParamArrayObj(map, prefix + "ServerlessQuotaConfigs.", this.ServerlessQuotaConfigs);
         }
     }
 }

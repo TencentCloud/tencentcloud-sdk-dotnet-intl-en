@@ -382,6 +382,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         [Newtonsoft.Json.JsonProperty("RealZone")]
         public string RealZone{ get; set; }
 
+        /// <summary>
+        /// <p>Serverless elastic information of the instance.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessQuotaInfo")]
+        public InstanceServerlessQuotaInfo ServerlessQuotaInfo{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -448,6 +454,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamArraySimple(map, prefix + "NodeList.", this.NodeList);
             this.SetParamSimple(map, prefix + "GdnId", this.GdnId);
             this.SetParamSimple(map, prefix + "RealZone", this.RealZone);
+            this.SetParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
         }
     }
 }

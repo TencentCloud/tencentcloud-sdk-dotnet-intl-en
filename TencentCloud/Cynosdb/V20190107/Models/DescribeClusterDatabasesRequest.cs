@@ -23,19 +23,25 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Cluster ID.
+        /// <p>Cluster ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// Pagination Offset
+        /// <p>DB name (fuzzy match supported).</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FuzzyDBNames")]
+        public string[] FuzzyDBNames{ get; set; }
+
+        /// <summary>
+        /// <p>Pagination offset.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// Page limit
+        /// <p>Pagination limit.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
@@ -47,6 +53,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ClusterId", this.ClusterId);
+            this.SetParamArraySimple(map, prefix + "FuzzyDBNames.", this.FuzzyDBNames);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
         }

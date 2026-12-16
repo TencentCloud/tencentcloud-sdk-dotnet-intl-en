@@ -23,13 +23,13 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Task flow id.
+        /// <p>Task flow id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
-        /// Order ID of the isolated instance (prepaid instance)
+        /// <p>Order id of the isolated instance (prepaid instance).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }

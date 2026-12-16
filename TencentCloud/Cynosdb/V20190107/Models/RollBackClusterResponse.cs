@@ -23,7 +23,13 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Task flow ID.
+        /// <p>Task ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TaskId")]
+        public long? TaskId{ get; set; }
+
+        /// <summary>
+        /// <p>Async task flow ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
@@ -40,6 +46,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "TaskId", this.TaskId);
             this.SetParamSimple(map, prefix + "FlowId", this.FlowId);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }

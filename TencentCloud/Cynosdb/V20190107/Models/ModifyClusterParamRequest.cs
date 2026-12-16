@@ -23,19 +23,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Cluster ID
+        /// <p>Cluster ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
+        /// <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamItem[] ParamList{ get; set; }
 
         /// <summary>
-        /// Execute during the maintenance period - yes, immediate execution - no
+        /// <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }

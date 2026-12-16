@@ -23,31 +23,31 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// Cluster ID
+        /// <p>Cluster ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// Instance ID.
+        /// <p>Instance ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
-        /// Cluster parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
+        /// <p>List of cluster parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}].</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterParamList")]
         public ModifyParamItem[] ClusterParamList{ get; set; }
 
         /// <summary>
-        /// Instance parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
+        /// <p>List of instance parameters, for example, [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}].</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceParamList")]
         public ModifyParamItem[] InstanceParamList{ get; set; }
 
         /// <summary>
-        /// yes: modify within the Ops time window. no: immediately execute (default value).
+        /// <p>yes: modify within the maintenance window. no: execute immediately (default value).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }

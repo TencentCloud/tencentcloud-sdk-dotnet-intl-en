@@ -202,6 +202,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public string ServerlessStatus{ get; set; }
 
         /// <summary>
+        /// <p>Serverless elastic configuration information of the instance.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessQuotaInfo")]
+        public InstanceServerlessQuotaInfo ServerlessQuotaInfo{ get; set; }
+
+        /// <summary>
         /// <p>AI optimizer status</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AIOptimizerStatus")]
@@ -440,6 +446,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamSimple(map, prefix + "DbMode", this.DbMode);
             this.SetParamArraySimple(map, prefix + "NodeList.", this.NodeList);
             this.SetParamSimple(map, prefix + "ServerlessStatus", this.ServerlessStatus);
+            this.SetParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
             this.SetParamObj(map, prefix + "AIOptimizerStatus.", this.AIOptimizerStatus);
             this.SetParamSimple(map, prefix + "ProjectId", this.ProjectId);
             this.SetParamSimple(map, prefix + "Region", this.Region);

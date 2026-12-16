@@ -120,7 +120,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public string Output{ get; set; }
 
         /// <summary>
-        /// <p>Task status.</p>
+        /// <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }

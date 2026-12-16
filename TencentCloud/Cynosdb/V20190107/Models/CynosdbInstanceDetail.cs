@@ -256,6 +256,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         [Newtonsoft.Json.JsonProperty("StorageVersion")]
         public string StorageVersion{ get; set; }
 
+        /// <summary>
+        /// <p>Serverless elastic information of the instance.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessQuotaInfo")]
+        public InstanceServerlessQuotaInfo ServerlessQuotaInfo{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -301,6 +307,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamSimple(map, prefix + "RealZone", this.RealZone);
             this.SetParamArraySimple(map, prefix + "SlaveZones.", this.SlaveZones);
             this.SetParamSimple(map, prefix + "StorageVersion", this.StorageVersion);
+            this.SetParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
         }
     }
 }

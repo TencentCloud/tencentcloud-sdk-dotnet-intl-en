@@ -25,7 +25,7 @@ namespace TencentCloud.Cynosdb.V20190107
 
        private const string endpoint = "cynosdb.intl.tencentcloudapi.com";
        private const string version = "2019-01-07";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1447";
 
         /// <summary>
         /// Client constructor.
@@ -408,7 +408,7 @@ namespace TencentCloud.Cynosdb.V20190107
         }
 
         /// <summary>
-        /// Disable SSL encryption
+        /// This API is used to disable SSL encryption.
         /// </summary>
         /// <param name="req"><see cref="CloseSSLRequest"/></param>
         /// <returns><see cref="CloseSSLResponse"/></returns>
@@ -418,7 +418,7 @@ namespace TencentCloud.Cynosdb.V20190107
         }
 
         /// <summary>
-        /// Disable SSL encryption
+        /// This API is used to disable SSL encryption.
         /// </summary>
         /// <param name="req"><see cref="CloseSSLRequest"/></param>
         /// <returns><see cref="CloseSSLResponse"/></returns>
@@ -740,6 +740,27 @@ namespace TencentCloud.Cynosdb.V20190107
         public CreateProxyEndPointResponse CreateProxyEndPointSync(CreateProxyEndPointRequest req)
         {
             return InternalRequestAsync<CreateProxyEndPointResponse>(req, "CreateProxyEndPoint")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create database proxy connection points in batches.
+        /// </summary>
+        /// <param name="req"><see cref="CreateProxyEndPointsRequest"/></param>
+        /// <returns><see cref="CreateProxyEndPointsResponse"/></returns>
+        public Task<CreateProxyEndPointsResponse> CreateProxyEndPoints(CreateProxyEndPointsRequest req)
+        {
+            return InternalRequestAsync<CreateProxyEndPointsResponse>(req, "CreateProxyEndPoints");
+        }
+
+        /// <summary>
+        /// This API is used to create database proxy connection points in batches.
+        /// </summary>
+        /// <param name="req"><see cref="CreateProxyEndPointsRequest"/></param>
+        /// <returns><see cref="CreateProxyEndPointsResponse"/></returns>
+        public CreateProxyEndPointsResponse CreateProxyEndPointsSync(CreateProxyEndPointsRequest req)
+        {
+            return InternalRequestAsync<CreateProxyEndPointsResponse>(req, "CreateProxyEndPoints")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1794,6 +1815,27 @@ namespace TencentCloud.Cynosdb.V20190107
         }
 
         /// <summary>
+        /// This API is used to query the serverless elastic configuration of a cluster.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeInstanceServerlessQuotaRequest"/></param>
+        /// <returns><see cref="DescribeInstanceServerlessQuotaResponse"/></returns>
+        public Task<DescribeInstanceServerlessQuotaResponse> DescribeInstanceServerlessQuota(DescribeInstanceServerlessQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeInstanceServerlessQuotaResponse>(req, "DescribeInstanceServerlessQuota");
+        }
+
+        /// <summary>
+        /// This API is used to query the serverless elastic configuration of a cluster.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeInstanceServerlessQuotaRequest"/></param>
+        /// <returns><see cref="DescribeInstanceServerlessQuotaResponse"/></returns>
+        public DescribeInstanceServerlessQuotaResponse DescribeInstanceServerlessQuotaSync(DescribeInstanceServerlessQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeInstanceServerlessQuotaResponse>(req, "DescribeInstanceServerlessQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the slow log details of an instance. Subject to platform return size limits, return results may be truncated if they are too large.
         /// </summary>
         /// <param name="req"><see cref="DescribeInstanceSlowQueriesRequest"/></param>
@@ -2546,6 +2588,27 @@ namespace TencentCloud.Cynosdb.V20190107
         public DescribeSQLExecutionPlanResponse DescribeSQLExecutionPlanSync(DescribeSQLExecutionPlanRequest req)
         {
             return InternalRequestAsync<DescribeSQLExecutionPlanResponse>(req, "DescribeSQLExecutionPlan")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the SSL status of an instance.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSSLStatusRequest"/></param>
+        /// <returns><see cref="DescribeSSLStatusResponse"/></returns>
+        public Task<DescribeSSLStatusResponse> DescribeSSLStatus(DescribeSSLStatusRequest req)
+        {
+            return InternalRequestAsync<DescribeSSLStatusResponse>(req, "DescribeSSLStatus");
+        }
+
+        /// <summary>
+        /// This API is used to query the SSL status of an instance.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSSLStatusRequest"/></param>
+        /// <returns><see cref="DescribeSSLStatusResponse"/></returns>
+        public DescribeSSLStatusResponse DescribeSSLStatusSync(DescribeSSLStatusRequest req)
+        {
+            return InternalRequestAsync<DescribeSSLStatusResponse>(req, "DescribeSSLStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3852,6 +3915,27 @@ namespace TencentCloud.Cynosdb.V20190107
         }
 
         /// <summary>
+        /// This API is used to replace an SSL certificate.
+        /// </summary>
+        /// <param name="req"><see cref="ModifySSLRequest"/></param>
+        /// <returns><see cref="ModifySSLResponse"/></returns>
+        public Task<ModifySSLResponse> ModifySSL(ModifySSLRequest req)
+        {
+            return InternalRequestAsync<ModifySSLResponse>(req, "ModifySSL");
+        }
+
+        /// <summary>
+        /// This API is used to replace an SSL certificate.
+        /// </summary>
+        /// <param name="req"><see cref="ModifySSLRequest"/></param>
+        /// <returns><see cref="ModifySSLResponse"/></returns>
+        public ModifySSLResponse ModifySSLSync(ModifySSLRequest req)
+        {
+            return InternalRequestAsync<ModifySSLResponse>(req, "ModifySSL")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Modify a serverless policy
         /// </summary>
         /// <param name="req"><see cref="ModifyServerlessStrategyRequest"/></param>
@@ -4142,6 +4226,27 @@ namespace TencentCloud.Cynosdb.V20190107
         public OpenReadOnlyInstanceExclusiveAccessResponse OpenReadOnlyInstanceExclusiveAccessSync(OpenReadOnlyInstanceExclusiveAccessRequest req)
         {
             return InternalRequestAsync<OpenReadOnlyInstanceExclusiveAccessResponse>(req, "OpenReadOnlyInstanceExclusiveAccess")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to enable SSL encryption.
+        /// </summary>
+        /// <param name="req"><see cref="OpenSSLRequest"/></param>
+        /// <returns><see cref="OpenSSLResponse"/></returns>
+        public Task<OpenSSLResponse> OpenSSL(OpenSSLRequest req)
+        {
+            return InternalRequestAsync<OpenSSLResponse>(req, "OpenSSL");
+        }
+
+        /// <summary>
+        /// This API is used to enable SSL encryption.
+        /// </summary>
+        /// <param name="req"><see cref="OpenSSLRequest"/></param>
+        /// <returns><see cref="OpenSSLResponse"/></returns>
+        public OpenSSLResponse OpenSSLSync(OpenSSLRequest req)
+        {
+            return InternalRequestAsync<OpenSSLResponse>(req, "OpenSSL")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -4499,6 +4604,27 @@ namespace TencentCloud.Cynosdb.V20190107
         public SearchClusterTablesResponse SearchClusterTablesSync(SearchClusterTablesRequest req)
         {
             return InternalRequestAsync<SearchClusterTablesResponse>(req, "SearchClusterTables")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to convert a standard cluster into a Serverless cluster.
+        /// </summary>
+        /// <param name="req"><see cref="SetInstanceServerlessQuotaRequest"/></param>
+        /// <returns><see cref="SetInstanceServerlessQuotaResponse"/></returns>
+        public Task<SetInstanceServerlessQuotaResponse> SetInstanceServerlessQuota(SetInstanceServerlessQuotaRequest req)
+        {
+            return InternalRequestAsync<SetInstanceServerlessQuotaResponse>(req, "SetInstanceServerlessQuota");
+        }
+
+        /// <summary>
+        /// This API is used to convert a standard cluster into a Serverless cluster.
+        /// </summary>
+        /// <param name="req"><see cref="SetInstanceServerlessQuotaRequest"/></param>
+        /// <returns><see cref="SetInstanceServerlessQuotaResponse"/></returns>
+        public SetInstanceServerlessQuotaResponse SetInstanceServerlessQuotaSync(SetInstanceServerlessQuotaRequest req)
+        {
+            return InternalRequestAsync<SetInstanceServerlessQuotaResponse>(req, "SetInstanceServerlessQuota")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
