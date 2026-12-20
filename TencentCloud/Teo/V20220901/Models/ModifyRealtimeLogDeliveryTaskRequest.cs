@@ -23,85 +23,85 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// <p>Site ID.</p>
+        /// <p>Zone ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the real-time log delivery task.</p>
+        /// <p>ID of the real-time log shipping task.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// <p>Name of the real-time log delivery task. It can contain digits, letters, hyphens (-), and underscores (_), with a maximum of 200 characters. If left empty, the original configuration applies.</p>
+        /// <p>Name of the real-time log shipping task. It can contain up to 200 characters, including digits, letters, hyphens (-), and underscores (_). If this parameter is not specified, the original configuration is retained.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
-        /// <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled.</li></ul>If left empty, the original configuration applies.
+        /// <p>Status of the real-time log shipping task. Valid values:</p><li>enabled: enabled;</li><li>disabled: disabled.</li>If this parameter is not specified, the original configuration is retained.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeliveryStatus")]
         public string DeliveryStatus{ get; set; }
 
         /// <summary>
-        /// <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>If left empty, the original configuration applies. For valid values, see <a href="https://www.tencentcloud.com/document/product/1145/59024">DescribeL4Proxy</a>.
+        /// <p>List of entities (L7 domain names or L4 proxy instances) corresponding to a real-time log shipping task. Valid value examples:</p><li>L7 domain name: domain.example.com;</li><li>L4 proxy instance: sid-2s69eb5wcms7.</li>If this parameter is not specified, the original configuration is retained.<p>For valid values, see <a href="https://www.tencentcloud.com/document/api/1552/80690?from_cn_redirect=1">DescribeApplicationProxies</a></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EntityList")]
         public string[] EntityList{ get; set; }
 
         /// <summary>
-        /// <p>List of preset fields to deliver. If left empty, the original configuration applies. For valid values, see `DescribeLogFields`.</p>
+        /// <p>List of preset fields to ship. If this parameter is not specified, the original configuration is retained.</p><p>For valid values, see DescribeLogFields</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Fields")]
         public string[] Fields{ get; set; }
 
         /// <summary>
-        /// <p>List of custom fields to deliver. You can extract specified content from HTTP request headers, response headers, cookies, and request bodies.</p><p>Custom field names must be unique. Custom fields can be added only for Layer 7 access logs (`LogType` = `l7-access-logs` or `domain`).</p><p>The number of custom fields you can configure is subject to a quota. If the quota is insufficient, <a href="https://www.tencentcloud.com/contact-us">contact us</a>.</p>
+        /// <p>List of custom fields to ship. You can extract specified content from HTTP request headers, response headers, cookies, and request bodies.<br>Custom field names must be unique. Custom fields can be added only for L7 access logs (LogType=l7-access-logs or domain).<br>The number of custom fields that can be configured is subject to a quota limit. If the quota is insufficient, please [contact us](https://www.tencentcloud.com/online?from_cn_redirect=1-service?from=sales&amp;source=PRESALE).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomFields")]
         public CustomField[] CustomFields{ get; set; }
 
         /// <summary>
-        /// <p>List of custom expression fields to deliver. By defining the field name and value expression for log delivery, you can deliver personalized real-time log content. For details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expressions</a>.</p><p>Custom fields can be added only for Layer 7 access logs (`LogType` = `l7-access-logs` or `domain`).</p><p>The number of custom fields you can configure is subject to a quota. If the quota is insufficient, <a href="https://www.tencentcloud.com/contact-us">contact us</a>.</p><p><strong>Note</strong>: If a field in `CustomExpressionFields` has the same name as a field in `Fields` or `CustomFields`, the value in `CustomExpressionFields` takes precedence.</p>
+        /// <p>List of custom expression fields to ship. You can customize the field name and value expression for log push to implement personalized real-time log content push. For details, see [Custom log field expressions](https://www.tencentcloud.com/document/product/1552/105794?from_cn_redirect=1).<br>Custom fields can be added only for L7 access logs (LogType=l7-access-logs or domain).<br>The number of custom fields that can be configured is subject to a quota limit. If the quota is insufficient, please [contact us](https://www.tencentcloud.com/online?from_cn_redirect=1-service?from=sales&amp;source=PRESALE).<br>**Note**: If a field in CustomExpressionFields has the same name as a field in Fields or CustomFields, the value in CustomExpressionFields takes precedence.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomExpressionFields")]
         public CustomExpressionField[] CustomExpressionFields{ get; set; }
 
         /// <summary>
-        /// <p>Filter conditions for log delivery. If left empty, all logs are delivered.</p>
+        /// <p>Filter criteria for log shipping. If this parameter is not specified, all logs are shipped.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeliveryConditions")]
         public DeliveryCondition[] DeliveryConditions{ get; set; }
 
         /// <summary>
-        /// <p>Sampling ratio, in per mille. Value range: 1-1000. For example, 605 means a sampling ratio of 60.5%. If left empty, the original configuration applies.</p>
+        /// <p>Sampling rate in per mille. Valid range: 1-1000. For example, 605 indicates a sampling rate of 60.5%. If this parameter is not specified, the original configuration is retained.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sample")]
         public ulong? Sample{ get; set; }
 
         /// <summary>
-        /// <p>Output format for log delivery. For usage details, see <a href="https://www.tencentcloud.com/document/product/1145/64485">Custom Log Output Format</a>. If left blank, the default format applies. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines;</li></ul><p>Particularly, when `TaskType` is `cls` or `log_analysis`, the only allowed value for `LogFormat.FormatType` is `json`, and other parameters in `LogFormat` will be ignored. It is recommended not to transfer `LogFormat`.</p>
+        /// <p>Output format of log shipping. For details, see <a href="https://www.tencentcloud.com/document/product/1552/110448?from_cn_redirect=1">Custom log output format</a>. If this parameter is not specified, the default format is used. The default format logic is as follows:<ul><li>When TaskType is custom_endpoint, the default format is an array of multiple JSON objects, each of which is a log;</li><li>When TaskType is s3, the default format is JSON Lines;</li></ul>In particular, when TaskType is cls or log_analysis, the value of LogFormat.FormatType can only be json, and other parameters in LogFormat will be ignored. It is recommended not to pass in LogFormat.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogFormat")]
         public LogFormat LogFormat{ get; set; }
 
         /// <summary>
-        /// <p>Configuration of the custom HTTP service. If left empty, the original configuration applies.</p>
+        /// <p>Configuration information of the custom HTTP service. If this parameter is not specified, the original configuration is retained.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomEndpoint")]
         public CustomEndpoint CustomEndpoint{ get; set; }
 
         /// <summary>
-        /// <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage. If left empty, the original configuration applies.</p>
+        /// <p>Configuration information of the S3-compatible object storage (compatible with the SigV4 authentication algorithm). If this parameter is not specified, the original configuration is retained.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("S3")]
         public S3 S3{ get; set; }
 
         /// <summary>
-        /// <p>Configuration of the AWS S3 object storage. If left empty, the original configuration applies.</p>
+        /// <p>Configuration information of the AWS S3 object storage. If this parameter is not specified, the original configuration is retained.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AWSS3")]
         public AWSS3 AWSS3{ get; set; }

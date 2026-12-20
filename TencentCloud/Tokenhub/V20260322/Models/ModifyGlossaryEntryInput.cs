@@ -23,19 +23,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+        /// Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EntryId")]
         public string EntryId{ get; set; }
 
         /// <summary>
-        /// Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+        /// Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceTerm")]
         public string SourceTerm{ get; set; }
 
         /// <summary>
-        /// Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+        /// Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TargetTerm")]
         public string TargetTerm{ get; set; }

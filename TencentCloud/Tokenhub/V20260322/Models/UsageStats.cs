@@ -23,40 +23,52 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// <p>Total tokens accumulated within a time period.</p>
+        /// <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalToken")]
         public long? TotalToken{ get; set; }
 
         /// <summary>
-        /// <p>[tokens family] Total input tokens within a time period.</p>
+        /// <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InputTotalToken")]
         public long? InputTotalToken{ get; set; }
 
         /// <summary>
-        /// <p>[tokens family] Total output tokens within a time period.</p>
+        /// <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputTotalToken")]
         public long? OutputTotalToken{ get; set; }
 
         /// <summary>
-        /// <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+        /// <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CacheTotalToken")]
         public long? CacheTotalToken{ get; set; }
 
         /// <summary>
-        /// <p>Total online search requests in the [search group]</p>
+        /// <p>Cumulative online search requests within a time period [search family]</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SearchRequestCount")]
         public long? SearchRequestCount{ get; set; }
 
         /// <summary>
-        /// <p>[search family] Total search engine calls</p>
+        /// <p>Cumulative search engine call count within a time period</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SearchCount")]
         public long? SearchCount{ get; set; }
+
+        /// <summary>
+        /// <p>Cumulative request count within a time period [apikey_usage family]</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
+        public long? RequestCount{ get; set; }
+
+        /// <summary>
+        /// <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RequestFailCount")]
+        public long? RequestFailCount{ get; set; }
 
 
         /// <summary>
@@ -70,6 +82,8 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "CacheTotalToken", this.CacheTotalToken);
             this.SetParamSimple(map, prefix + "SearchRequestCount", this.SearchRequestCount);
             this.SetParamSimple(map, prefix + "SearchCount", this.SearchCount);
+            this.SetParamSimple(map, prefix + "RequestCount", this.RequestCount);
+            this.SetParamSimple(map, prefix + "RequestFailCount", this.RequestFailCount);
         }
     }
 }

@@ -35,7 +35,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// API key value. The API response contains the masking value.
+        /// API key value. The API returns a masked value.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Remark{ get; set; }
 
         /// <summary>
-        /// Platform type. Currently supported values: maas.
+        /// Platform type. Currently supported value: maas
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
@@ -71,7 +71,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+        /// Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
@@ -83,13 +83,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// Last update time. Format: YYYY-MM-DD HH:mm:ss.
+        /// Update time. Format: YYYY-MM-DD HH:mm:ss.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// App ID.
+        /// Application ID.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
@@ -101,31 +101,31 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public bool? Editable{ get; set; }
 
         /// <summary>
-        /// List of bound resources, case-sensitive for endpoint and model kind.
+        /// List of bound resources. Distinguishes between endpoint and model types.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindingItems")]
         public BindingItem[] BindingItems{ get; set; }
 
         /// <summary>
-        /// IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+        /// IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public string[] IpWhitelist{ get; set; }
 
         /// <summary>
-        /// This field is empty when Platform is maas.
+        /// When Platform is maas, this field is empty.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
-        /// Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+        /// Token quota information in multiple dimensions. This field is not returned if no quota is configured.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaSet")]
         public QuotaInfo[] QuotaSet{ get; set; }
 
         /// <summary>
-        /// Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+        /// Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaStatus")]
         public string QuotaStatus{ get; set; }

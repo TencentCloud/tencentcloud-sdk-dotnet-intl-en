@@ -29,7 +29,7 @@ namespace TencentCloud.Teo.V20220901.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// HTTP header value
+        /// HTTP header value.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }

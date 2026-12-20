@@ -41,7 +41,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public long? Page{ get; set; }
 
         /// <summary>
-        /// Size per page
+        /// Size per page.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }

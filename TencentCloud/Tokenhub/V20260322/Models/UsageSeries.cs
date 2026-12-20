@@ -23,25 +23,25 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
+        /// <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalToken")]
         public string TotalToken{ get; set; }
 
         /// <summary>
-        /// <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
+        /// <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InputTotalToken")]
         public string InputTotalToken{ get; set; }
 
         /// <summary>
-        /// <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+        /// <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputTotalToken")]
         public string OutputTotalToken{ get; set; }
 
         /// <summary>
-        /// <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+        /// <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CacheTotalToken")]
         public string CacheTotalToken{ get; set; }
@@ -58,6 +58,18 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         [Newtonsoft.Json.JsonProperty("SearchCount")]
         public string SearchCount{ get; set; }
 
+        /// <summary>
+        /// <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
+        public string RequestCount{ get; set; }
+
+        /// <summary>
+        /// <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RequestFailCount")]
+        public string RequestFailCount{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -70,6 +82,8 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "CacheTotalToken", this.CacheTotalToken);
             this.SetParamSimple(map, prefix + "SearchRequestCount", this.SearchRequestCount);
             this.SetParamSimple(map, prefix + "SearchCount", this.SearchCount);
+            this.SetParamSimple(map, prefix + "RequestCount", this.RequestCount);
+            this.SetParamSimple(map, prefix + "RequestFailCount", this.RequestFailCount);
         }
     }
 }

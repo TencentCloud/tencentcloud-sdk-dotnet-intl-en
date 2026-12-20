@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+        /// Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public string TotalQuota{ get; set; }
@@ -83,7 +83,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string SharedUsed{ get; set; }
 
         /// <summary>
-        /// Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+        /// Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleQuota")]
         public string CycleQuota{ get; set; }

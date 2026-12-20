@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Package ID, which can be obtained through the DescribeTokenPlanList API.
+        /// Package ID. You can obtain it through the DescribeTokenPlanList API.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }

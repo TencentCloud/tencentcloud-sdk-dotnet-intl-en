@@ -29,7 +29,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// Sorting order. Value: ASC (ascending), DESC (descending).
+        /// Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }

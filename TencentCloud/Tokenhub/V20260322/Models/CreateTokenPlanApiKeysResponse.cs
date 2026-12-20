@@ -23,13 +23,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Item list of successful creation.
+        /// <p>List of successfully created items.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Items")]
         public CreateApiKeysResultItem[] Items{ get; set; }
 
         /// <summary>
-        /// Item list that failed to be created.
+        /// <p>Item list that failed to be created.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FailedItems")]
         public BatchCreateFailedItem[] FailedItems{ get; set; }

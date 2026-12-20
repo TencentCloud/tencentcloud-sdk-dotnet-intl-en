@@ -29,7 +29,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string GlossaryId{ get; set; }
 
         /// <summary>
-        /// Terminology repository name.
+        /// Termbase name.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

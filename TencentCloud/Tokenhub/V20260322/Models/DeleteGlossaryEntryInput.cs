@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+        /// Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EntryId")]
         public string EntryId{ get; set; }

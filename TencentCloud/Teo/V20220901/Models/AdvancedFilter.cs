@@ -35,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         public string[] Values{ get; set; }
 
         /// <summary>
-        /// Whether to enable fuzzy query.
+        /// Indicates whether fuzzy query is enabled.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }

@@ -35,7 +35,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Op{ get; set; }
 
         /// <summary>
-        /// Filter value list. Supports up to 10.
+        /// Filter value list. A maximum of 10 supported.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }

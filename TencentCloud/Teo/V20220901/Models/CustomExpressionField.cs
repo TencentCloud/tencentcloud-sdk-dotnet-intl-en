@@ -23,19 +23,19 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
+        /// <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
+        /// <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Expression")]
         public string Expression{ get; set; }
 
         /// <summary>
-        /// <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+        /// <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }

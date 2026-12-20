@@ -23,7 +23,7 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// <p>ID of the successfully created task.</p>
+        /// <p>ID of the created task.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }

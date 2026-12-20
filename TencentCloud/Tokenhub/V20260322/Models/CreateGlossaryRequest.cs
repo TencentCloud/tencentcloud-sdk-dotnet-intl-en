@@ -29,19 +29,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+        /// Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
-        /// Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+        /// Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
-        /// Termbase description. Maximum 255 characters.
+        /// Terminology repository description. Maximum length: 255 characters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }

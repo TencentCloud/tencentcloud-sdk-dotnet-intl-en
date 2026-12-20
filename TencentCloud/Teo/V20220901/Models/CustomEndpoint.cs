@@ -47,9 +47,9 @@ namespace TencentCloud.Teo.V20220901.Models
         public string CompressType{ get; set; }
 
         /// <summary>
-        /// Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-        /// <li>http: HTTP protocol;</li>
-        /// <li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+        /// Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+        /// <li>http: HTTP protocol</li>
+        /// <li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }

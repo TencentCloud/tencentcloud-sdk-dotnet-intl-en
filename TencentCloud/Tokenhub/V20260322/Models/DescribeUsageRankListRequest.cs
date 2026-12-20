@@ -41,10 +41,16 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Metric family switch field.</p><ul><li>tokens (default): Token consumption chart (statistics=sum), supports Dimension = apikey/endpoint/model</li><li>search [to be launched]: Online search call count (statistics=sum), only supports Dimension = model</li><li>Other values return InvalidParameter.</li></ul><p>Enum values:</p><ul><li>tokens: tokens</li></ul>
+        /// <p>Metric family switch field.</p><ul><li>tokens (default): Token consumption (statistics=sum), supports Dimension = apikey/endpoint/model</li><li>search: Online search call count (statistics=sum), only supports Dimension = model</li><li>apikey_usage: APIKey anchored usage statistics (unfolded by model or access point under an APIKey) (statistics=sum), supports Dimension = endpoint/model</li><li>Other values return InvalidParameter.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
+
+        /// <summary>
+        /// <p>Anchor object, used to narrow down the statistical scope "within which specific object". Required when MetricType is apikey_usage.<br>For whether/how to use Anchor for each MetricType, see the MetricType field description.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Anchor")]
+        public string Anchor{ get; set; }
 
         /// <summary>
         /// <p>Dimension filtering value. An empty string indicates querying all objects; a non-empty string indicates querying only the specified single object (for example, a designated APIKey ID). Maximum 256 characters.</p>
@@ -70,6 +76,12 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         [Newtonsoft.Json.JsonProperty("ShowAll")]
         public bool? ShowAll{ get; set; }
 
+        /// <summary>
+        /// <p>Sorting index key (selectable). For specific values, see MetricKeys in the response. If empty, sort in descending order by <code>MetricKeys[0]</code> (TotalToken for tokens/apikey_usage family, SearchRequestCount for search family). Illegal value returns InvalidParameter.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SortKey")]
+        public string SortKey{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -80,10 +92,12 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
             this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamSimple(map, prefix + "MetricType", this.MetricType);
+            this.SetParamSimple(map, prefix + "Anchor", this.Anchor);
             this.SetParamSimple(map, prefix + "Target", this.Target);
             this.SetParamSimple(map, prefix + "Period", this.Period);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "ShowAll", this.ShowAll);
+            this.SetParamSimple(map, prefix + "SortKey", this.SortKey);
         }
     }
 }

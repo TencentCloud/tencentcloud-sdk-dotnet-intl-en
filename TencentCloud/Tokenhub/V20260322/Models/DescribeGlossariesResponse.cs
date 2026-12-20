@@ -29,7 +29,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public GlossaryItem[] Items{ get; set; }
 
         /// <summary>
-        /// Total number of eligible terminology repositories.
+        /// Total number of eligible terminology databases.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
@@ -41,7 +41,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public long? Current{ get; set; }
 
         /// <summary>
-        /// Size per page
+        /// Size per page.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }

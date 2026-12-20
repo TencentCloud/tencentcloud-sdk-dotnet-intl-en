@@ -1,0 +1,62 @@
+/*
+ * Copyright (c) 2018-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+namespace TencentCloud.Tokenhub.V20260322.Models
+{
+    using System.Collections.Generic;
+
+    public class DescribeModelEndpointListRequest : TencentCloud.Common.AbstractModel
+    {
+        
+        /// <summary>
+        /// <p>Offset, starts from 0. Default value: 0.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Offset")]
+        public long? Offset{ get; set; }
+
+        /// <summary>
+        /// <p>Number of results per page. Default value: 20. Maximum value: 100.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Limit")]
+        public long? Limit{ get; set; }
+
+        /// <summary>
+        /// <p>Filter criteria list. Supported filter fields: Status (status, parameter value ACTIVE/INACTIVE), ChargeType (billing mode, parameter value FREE/TOKEN), RequestSource (create source, parameter value MC/GW), ModelName (model name), ModelId (model ID), PaymentEnabled (whether postpaid mode is enabled, parameter value true/false).</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Filters")]
+        public RequestFilter[] Filters{ get; set; }
+
+        /// <summary>
+        /// <p>List of sorting conditions. Supported sorting fields: CreatedTime, UpdatedTime. The default sorting rule is used when not specified.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Sorts")]
+        public RequestSort[] Sorts{ get; set; }
+
+
+        /// <summary>
+        /// For internal usage only. DO NOT USE IT.
+        /// </summary>
+        public override void ToMap(Dictionary<string, string> map, string prefix)
+        {
+            this.SetParamSimple(map, prefix + "Offset", this.Offset);
+            this.SetParamSimple(map, prefix + "Limit", this.Limit);
+            this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
+            this.SetParamArrayObj(map, prefix + "Sorts.", this.Sorts);
+        }
+    }
+}
+

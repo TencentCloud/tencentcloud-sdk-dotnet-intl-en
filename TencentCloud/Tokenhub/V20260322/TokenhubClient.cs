@@ -25,7 +25,7 @@ namespace TencentCloud.Tokenhub.V20260322
 
        private const string endpoint = "tokenhub.intl.tencentcloudapi.com";
        private const string version = "2026-03-22";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1449";
 
         /// <summary>
         /// Client constructor.
@@ -53,7 +53,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Create an API key.
         /// 
-        /// Create a new API key. Upon successful creation, return the API Key ID. Specify the platform kind, binding method, and initial state.
+        /// Create an API key. The API Key ID will be returned upon success. Specify the platform type, binding method, and initial status.
         /// </summary>
         /// <param name="req"><see cref="CreateApiKeyRequest"/></param>
         /// <returns><see cref="CreateApiKeyResponse"/></returns>
@@ -65,7 +65,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Create an API key.
         /// 
-        /// Create a new API key. Upon successful creation, return the API Key ID. Specify the platform kind, binding method, and initial state.
+        /// Create an API key. The API Key ID will be returned upon success. Specify the platform type, binding method, and initial status.
         /// </summary>
         /// <param name="req"><see cref="CreateApiKeyRequest"/></param>
         /// <returns><see cref="CreateApiKeyResponse"/></returns>
@@ -76,9 +76,9 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Create a Termbase.
+        /// This API is used to create a termbase. A single user can create up to 50 termbases by default.
         /// 
-        /// Create a new Termbase in this application for custom definition source to target language terminology mapping. Return the Termbase ID upon success, which can be used to carry out other management operations on terminology entries.
+        /// Create a new translation termbase in this application to map terms from a custom source language to a target language. Return the termbase ID upon success. You can use this ID to carry out other management operations on terminology entries.
         /// </summary>
         /// <param name="req"><see cref="CreateGlossaryRequest"/></param>
         /// <returns><see cref="CreateGlossaryResponse"/></returns>
@@ -88,9 +88,9 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Create a Termbase.
+        /// This API is used to create a termbase. A single user can create up to 50 termbases by default.
         /// 
-        /// Create a new Termbase in this application for custom definition source to target language terminology mapping. Return the Termbase ID upon success, which can be used to carry out other management operations on terminology entries.
+        /// Create a new translation termbase in this application to map terms from a custom source language to a target language. Return the termbase ID upon success. You can use this ID to carry out other management operations on terminology entries.
         /// </summary>
         /// <param name="req"><see cref="CreateGlossaryRequest"/></param>
         /// <returns><see cref="CreateGlossaryResponse"/></returns>
@@ -101,9 +101,10 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Create terminology entries in batches.
+        /// Batch create terminology entries.
         /// 
-        /// Create terminology entries in batches under the designated Termbase. You can create up to 100 entries at a time.
+        /// Batch create terminology entries in a specified termbase. Up to 100 entries can be created at a time.
+        /// A termbase can contain up to 10,000 term pairs by default.
         /// </summary>
         /// <param name="req"><see cref="CreateGlossaryEntriesRequest"/></param>
         /// <returns><see cref="CreateGlossaryEntriesResponse"/></returns>
@@ -113,9 +114,10 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Create terminology entries in batches.
+        /// Batch create terminology entries.
         /// 
-        /// Create terminology entries in batches under the designated Termbase. You can create up to 100 entries at a time.
+        /// Batch create terminology entries in a specified termbase. Up to 100 entries can be created at a time.
+        /// A termbase can contain up to 10,000 term pairs by default.
         /// </summary>
         /// <param name="req"><see cref="CreateGlossaryEntriesRequest"/></param>
         /// <returns><see cref="CreateGlossaryEntriesResponse"/></returns>
@@ -126,7 +128,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Batch create TokenPlan API Keys.
+        /// This API is used to create TokenPlan API keys in batches.
         /// 
         /// Import a name prefix and quantity to automatically generate names in the `{Api Key Name}-{serial number}` format (for example, aaa-1, aaa-2). Duplicate names are allowed. Partial success is supported for up to 100 entries.
         /// </summary>
@@ -138,7 +140,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Batch create TokenPlan API Keys.
+        /// This API is used to create TokenPlan API keys in batches.
         /// 
         /// Import a name prefix and quantity to automatically generate names in the `{Api Key Name}-{serial number}` format (for example, aaa-1, aaa-2). Duplicate names are allowed. Partial success is supported for up to 100 entries.
         /// </summary>
@@ -151,7 +153,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Purchase a package (This API is also used to reactivate and renew expired packages. The teamId of the expired package is required. After the renewal is successful, the total cycle count of the package will include historical cycles. The actual effective cycle of the package is determined by the effective time and expiration time.)
+        /// Purchase a package (reactivating an expired package renewal is also implemented through this API, and the expired package teamId is required. Note: after the renewal is successful, the total cycle count (TotalCycles) of the package will include historical cycles. The actual effective cycle of the package is based on the effective time (StartTime) and expiration time (ExpireTime)).
         /// 
         /// Initiate an order for a TokenPlan package and complete payment. Return the order ID and associated sub-orders and resource information upon success.
         /// </summary>
@@ -163,7 +165,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Purchase a package (This API is also used to reactivate and renew expired packages. The teamId of the expired package is required. After the renewal is successful, the total cycle count of the package will include historical cycles. The actual effective cycle of the package is determined by the effective time and expiration time.)
+        /// Purchase a package (reactivating an expired package renewal is also implemented through this API, and the expired package teamId is required. Note: after the renewal is successful, the total cycle count (TotalCycles) of the package will include historical cycles. The actual effective cycle of the package is based on the effective time (StartTime) and expiration time (ExpireTime)).
         /// 
         /// Initiate an order for a TokenPlan package and complete payment. Return the order ID and associated sub-orders and resource information upon success.
         /// </summary>
@@ -176,7 +178,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// This API is used to delete specified api keys and clean up associated model binding relationships.
+        /// Delete the specified API key and clean up associated model binding relationships.
         /// </summary>
         /// <param name="req"><see cref="DeleteApiKeyRequest"/></param>
         /// <returns><see cref="DeleteApiKeyResponse"/></returns>
@@ -186,7 +188,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// This API is used to delete specified api keys and clean up associated model binding relationships.
+        /// Delete the specified API key and clean up associated model binding relationships.
         /// </summary>
         /// <param name="req"><see cref="DeleteApiKeyRequest"/></param>
         /// <returns><see cref="DeleteApiKeyResponse"/></returns>
@@ -197,9 +199,34 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
+        /// This API is used to delete an inference service.
+        /// 
+        /// This API is used to delete a specified reasoning server endpoint. This operation is irreversible. After calling the API, if the corresponding endpoint cannot be queried through the DescribeEndpoint API, it indicates successful deletion.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEndpointRequest"/></param>
+        /// <returns><see cref="DeleteEndpointResponse"/></returns>
+        public Task<DeleteEndpointResponse> DeleteEndpoint(DeleteEndpointRequest req)
+        {
+            return InternalRequestAsync<DeleteEndpointResponse>(req, "DeleteEndpoint");
+        }
+
+        /// <summary>
+        /// This API is used to delete an inference service.
+        /// 
+        /// This API is used to delete a specified reasoning server endpoint. This operation is irreversible. After calling the API, if the corresponding endpoint cannot be queried through the DescribeEndpoint API, it indicates successful deletion.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEndpointRequest"/></param>
+        /// <returns><see cref="DeleteEndpointResponse"/></returns>
+        public DeleteEndpointResponse DeleteEndpointSync(DeleteEndpointRequest req)
+        {
+            return InternalRequestAsync<DeleteEndpointResponse>(req, "DeleteEndpoint")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Delete a termbase.
         /// 
-        /// This API is used to delete specified Termbase and ALL terminology entries under it. The deletion is idempotent and returns a successful result for non-existing Termbase. After calling the API, if the corresponding Termbase cannot be found via DescribeGlossaries, it indicates successful deletion.
+        /// Deletes a specified Termbase and all its terminology entries. The deletion is idempotent and returns success for a non-existing Termbase. After calling the API, if the corresponding Termbase cannot be queried through the DescribeGlossaries API, it indicates successful deletion.
         /// </summary>
         /// <param name="req"><see cref="DeleteGlossaryRequest"/></param>
         /// <returns><see cref="DeleteGlossaryResponse"/></returns>
@@ -211,7 +238,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Delete a termbase.
         /// 
-        /// This API is used to delete specified Termbase and ALL terminology entries under it. The deletion is idempotent and returns a successful result for non-existing Termbase. After calling the API, if the corresponding Termbase cannot be found via DescribeGlossaries, it indicates successful deletion.
+        /// Deletes a specified Termbase and all its terminology entries. The deletion is idempotent and returns success for a non-existing Termbase. After calling the API, if the corresponding Termbase cannot be queried through the DescribeGlossaries API, it indicates successful deletion.
         /// </summary>
         /// <param name="req"><see cref="DeleteGlossaryRequest"/></param>
         /// <returns><see cref="DeleteGlossaryResponse"/></returns>
@@ -224,7 +251,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Delete terminology entries in batches.
         /// 
-        /// Delete terminology entries in batches under the specified Termbase. You can delete up to 200 entries at a time. If the Termbase is nonexistent or NOT_IN this application, it returns a ResourceNotFound error.
+        /// Delete terminology entries in batches under a specified termbase. Delete up to 200 entries at a time. If the termbase does not exist or is not within this application, a ResourceNotFound error is returned.
         /// </summary>
         /// <param name="req"><see cref="DeleteGlossaryEntriesRequest"/></param>
         /// <returns><see cref="DeleteGlossaryEntriesResponse"/></returns>
@@ -236,7 +263,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Delete terminology entries in batches.
         /// 
-        /// Delete terminology entries in batches under the specified Termbase. You can delete up to 200 entries at a time. If the Termbase is nonexistent or NOT_IN this application, it returns a ResourceNotFound error.
+        /// Delete terminology entries in batches under a specified termbase. Delete up to 200 entries at a time. If the termbase does not exist or is not within this application, a ResourceNotFound error is returned.
         /// </summary>
         /// <param name="req"><see cref="DeleteGlossaryEntriesRequest"/></param>
         /// <returns><see cref="DeleteGlossaryEntriesResponse"/></returns>
@@ -247,7 +274,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Delete the Token Plan API key.
+        /// Delete the TokenPlan API key.
         /// 
         /// Simultaneously delete the limit center sub-limit package and notify the Notification Gateway to purge cache.
         /// </summary>
@@ -259,7 +286,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Delete the Token Plan API key.
+        /// Delete the TokenPlan API key.
         /// 
         /// Simultaneously delete the limit center sub-limit package and notify the Notification Gateway to purge cache.
         /// </summary>
@@ -272,7 +299,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// This API is used to query API Key details based on API Key ID or key value, and return the plaintext key. At least one of ApiKeyId and ApiKey must be input, with priority given to ApiKeyId.
+        /// This API is used to query the details of an API key by API Key ID or key value and return the plaintext key. You need to import at least one of ApiKeyId and ApiKey, preferentially use ApiKeyId.
         /// </summary>
         /// <param name="req"><see cref="DescribeApiKeyRequest"/></param>
         /// <returns><see cref="DescribeApiKeyResponse"/></returns>
@@ -282,7 +309,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// This API is used to query API Key details based on API Key ID or key value, and return the plaintext key. At least one of ApiKeyId and ApiKey must be input, with priority given to ApiKeyId.
+        /// This API is used to query the details of an API key by API Key ID or key value and return the plaintext key. You need to import at least one of ApiKeyId and ApiKey, preferentially use ApiKeyId.
         /// </summary>
         /// <param name="req"><see cref="DescribeApiKeyRequest"/></param>
         /// <returns><see cref="DescribeApiKeyResponse"/></returns>
@@ -293,9 +320,9 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Query API key list.
+        /// Query the API key list.
         /// 
-        /// Query the API key list of the current user with key values in masking display. Support pagination, filtering, and sorting.
+        /// This API is used to check the current user's API key list with masking display of key values. Pagination, filtering, and sorting are supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeApiKeyListRequest"/></param>
         /// <returns><see cref="DescribeApiKeyListResponse"/></returns>
@@ -305,9 +332,9 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Query API key list.
+        /// Query the API key list.
         /// 
-        /// Query the API key list of the current user with key values in masking display. Support pagination, filtering, and sorting.
+        /// This API is used to check the current user's API key list with masking display of key values. Pagination, filtering, and sorting are supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeApiKeyListRequest"/></param>
         /// <returns><see cref="DescribeApiKeyListResponse"/></returns>
@@ -318,9 +345,34 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
+        /// Query inference service details.
+        /// 
+        /// This API is used to query detailed information of an inference service by its ID, including billing information, free quota, and API call address.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeEndpointRequest"/></param>
+        /// <returns><see cref="DescribeEndpointResponse"/></returns>
+        public Task<DescribeEndpointResponse> DescribeEndpoint(DescribeEndpointRequest req)
+        {
+            return InternalRequestAsync<DescribeEndpointResponse>(req, "DescribeEndpoint");
+        }
+
+        /// <summary>
+        /// Query inference service details.
+        /// 
+        /// This API is used to query detailed information of an inference service by its ID, including billing information, free quota, and API call address.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeEndpointRequest"/></param>
+        /// <returns><see cref="DescribeEndpointResponse"/></returns>
+        public DescribeEndpointResponse DescribeEndpointSync(DescribeEndpointRequest req)
+        {
+            return InternalRequestAsync<DescribeEndpointResponse>(req, "DescribeEndpoint")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Query the terminology repository list.
         /// 
-        /// Query the Termbase list under this application. Support paginate, filter, and sort.
+        /// Query the termbase list under this application. Pagination, filtering, and sorting are supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeGlossariesRequest"/></param>
         /// <returns><see cref="DescribeGlossariesResponse"/></returns>
@@ -332,7 +384,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Query the terminology repository list.
         /// 
-        /// Query the Termbase list under this application. Support paginate, filter, and sort.
+        /// Query the termbase list under this application. Pagination, filtering, and sorting are supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeGlossariesRequest"/></param>
         /// <returns><see cref="DescribeGlossariesResponse"/></returns>
@@ -345,7 +397,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Query the terminology entry list.
         /// 
-        /// Query specified entries in a Termbase. Support pagination.
+        /// Query specified terminology entries in a termbase. Pagination is supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeGlossaryEntriesRequest"/></param>
         /// <returns><see cref="DescribeGlossaryEntriesResponse"/></returns>
@@ -357,13 +409,109 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Query the terminology entry list.
         /// 
-        /// Query specified entries in a Termbase. Support pagination.
+        /// Query specified terminology entries in a termbase. Pagination is supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeGlossaryEntriesRequest"/></param>
         /// <returns><see cref="DescribeGlossaryEntriesResponse"/></returns>
         public DescribeGlossaryEntriesResponse DescribeGlossaryEntriesSync(DescribeGlossaryEntriesRequest req)
         {
             return InternalRequestAsync<DescribeGlossaryEntriesResponse>(req, "DescribeGlossaryEntries")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Queries the model capability list.
+        /// 
+        /// This API is used to query the ability list of all models or a specified model with pagination.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelCapabilityListRequest"/></param>
+        /// <returns><see cref="DescribeModelCapabilityListResponse"/></returns>
+        public Task<DescribeModelCapabilityListResponse> DescribeModelCapabilityList(DescribeModelCapabilityListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelCapabilityListResponse>(req, "DescribeModelCapabilityList");
+        }
+
+        /// <summary>
+        /// Queries the model capability list.
+        /// 
+        /// This API is used to query the ability list of all models or a specified model with pagination.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelCapabilityListRequest"/></param>
+        /// <returns><see cref="DescribeModelCapabilityListResponse"/></returns>
+        public DescribeModelCapabilityListResponse DescribeModelCapabilityListSync(DescribeModelCapabilityListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelCapabilityListResponse>(req, "DescribeModelCapabilityList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the model access point list.
+        /// 
+        /// Display an overview of access points for all online text type models based on the model, support conditional filtering by status, billing mode, and Create Source, and use Offset/Limit for pagination.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelEndpointListRequest"/></param>
+        /// <returns><see cref="DescribeModelEndpointListResponse"/></returns>
+        public Task<DescribeModelEndpointListResponse> DescribeModelEndpointList(DescribeModelEndpointListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelEndpointListResponse>(req, "DescribeModelEndpointList");
+        }
+
+        /// <summary>
+        /// This API is used to query the model access point list.
+        /// 
+        /// Display an overview of access points for all online text type models based on the model, support conditional filtering by status, billing mode, and Create Source, and use Offset/Limit for pagination.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelEndpointListRequest"/></param>
+        /// <returns><see cref="DescribeModelEndpointListResponse"/></returns>
+        public DescribeModelEndpointListResponse DescribeModelEndpointListSync(DescribeModelEndpointListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelEndpointListResponse>(req, "DescribeModelEndpointList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Queries the model list.
+        /// 
+        /// Support filtering by model ID, model name, and other conditions, with pagination and sorting.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelListRequest"/></param>
+        /// <returns><see cref="DescribeModelListResponse"/></returns>
+        public Task<DescribeModelListResponse> DescribeModelList(DescribeModelListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelListResponse>(req, "DescribeModelList");
+        }
+
+        /// <summary>
+        /// Queries the model list.
+        /// 
+        /// Support filtering by model ID, model name, and other conditions, with pagination and sorting.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelListRequest"/></param>
+        /// <returns><see cref="DescribeModelListResponse"/></returns>
+        public DescribeModelListResponse DescribeModelListSync(DescribeModelListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelListResponse>(req, "DescribeModelList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Query the TPM and QPM quota upper limits of a specified model.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelQuotaRequest"/></param>
+        /// <returns><see cref="DescribeModelQuotaResponse"/></returns>
+        public Task<DescribeModelQuotaResponse> DescribeModelQuota(DescribeModelQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeModelQuotaResponse>(req, "DescribeModelQuota");
+        }
+
+        /// <summary>
+        /// Query the TPM and QPM quota upper limits of a specified model.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelQuotaRequest"/></param>
+        /// <returns><see cref="DescribeModelQuotaResponse"/></returns>
+        public DescribeModelQuotaResponse DescribeModelQuotaSync(DescribeModelQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeModelQuotaResponse>(req, "DescribeModelQuota")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -468,7 +616,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Query the Token Plan APIKey call detail.
+        /// Query the API call details of TokenPlan APIKey.
         /// 
         /// This API is used to query call details under a package from CLS log service, filter by team_id, and support cursor-based pagination.
         /// </summary>
@@ -480,7 +628,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Query the Token Plan APIKey call detail.
+        /// Query the API call details of TokenPlan APIKey.
         /// 
         /// This API is used to query call details under a package from CLS log service, filter by team_id, and support cursor-based pagination.
         /// </summary>
@@ -493,7 +641,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Query the list of Token Plan package options.
+        /// Query the list of TokenPlan package options.
         /// 
         /// Supports pagination, filtering, and sorting. Root accounts can view all packages, while sub-accounts can only view packages created by themselves. Returned results include the main limit package details associated with each package in the limit center.
         /// </summary>
@@ -505,7 +653,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Query the list of Token Plan package options.
+        /// Query the list of TokenPlan package options.
         /// 
         /// Supports pagination, filtering, and sorting. Root accounts can view all packages, while sub-accounts can only view packages created by themselves. Returned results include the main limit package details associated with each package in the limit center.
         /// </summary>
@@ -518,19 +666,46 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
+        /// Query the details of a personal edition plan.
+        /// 
+        /// Queries the status, limit, and renewal information of the personal edition Token Plan package for a specified product type.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTokenPlanPersonalPackageRequest"/></param>
+        /// <returns><see cref="DescribeTokenPlanPersonalPackageResponse"/></returns>
+        public Task<DescribeTokenPlanPersonalPackageResponse> DescribeTokenPlanPersonalPackage(DescribeTokenPlanPersonalPackageRequest req)
+        {
+            return InternalRequestAsync<DescribeTokenPlanPersonalPackageResponse>(req, "DescribeTokenPlanPersonalPackage");
+        }
+
+        /// <summary>
+        /// Query the details of a personal edition plan.
+        /// 
+        /// Queries the status, limit, and renewal information of the personal edition Token Plan package for a specified product type.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTokenPlanPersonalPackageRequest"/></param>
+        /// <returns><see cref="DescribeTokenPlanPersonalPackageResponse"/></returns>
+        public DescribeTokenPlanPersonalPackageResponse DescribeTokenPlanPersonalPackageSync(DescribeTokenPlanPersonalPackageRequest req)
+        {
+            return InternalRequestAsync<DescribeTokenPlanPersonalPackageResponse>(req, "DescribeTokenPlanPersonalPackage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Query the usage ranking list.
         /// 
-        /// Metric family (MetricType)
+        /// Metric type
         /// - `tokens` (default): Token usage statistics. Supports Dimension = apikey / endpoint / model.
-        /// Metrics returned: TotalToken (total) / InputTotalToken (input) / OutputTotalToken (output) / CacheTotalToken (read cache).
-        /// - `search`: [To be launched] Online search usage statistics. Supports Dimension = apikey / endpoint / model.
-        /// Returns metrics: SearchRequestCount (search request count)/SearchCount (search engine call count).
+        /// Returned metrics: TotalToken (total) / InputTotalToken (input) / OutputTotalToken (output) / CacheTotalToken (read cache).
+        /// - `search`: Online search usage statistics. Supports Dimension = apikey / endpoint / model.
+        /// Returns metrics: SearchRequestCount (search request count) / SearchCount (search engine call count).
+        /// - `apikey_usage`: APIKey anchored usage statistics (unfolded by model or access point under an APIKey). Supports Dimension = endpoint / model.
+        /// Returned metrics: TotalToken (total tokens) / InputTotalToken (input tokens) / OutputTotalToken (output tokens) / CacheTotalToken (read cache) / RequestCount (request count) / SuccessCount (number of successes).
         /// 
         /// content
-        /// -The MetricType field is used to switch metric families. The response echoes back MetricType and MetricKeys.
-        /// -TotalStats: The aggregated value of all objects over the entire time window.
-        /// -PageStats: The aggregated value of objects on the current page.
-        /// - TopList: A list of objects sorted by MetricKeys[0] in descending order, including the aggregated value over the entire period and point-in-time curves.
+        /// -The MetricType field is used to switch metric families, and the response echoes back MetricType and MetricKeys.
+        /// -TotalStats: The aggregated value of all objects within the time window.
+        /// -PageStats: The aggregated value of the entire segment of objects on the current page.
+        /// - TopList: A list of objects sorted by MetricKeys[0] in descending order, including the aggregated value for the entire period and the curve at each time point.
         /// </summary>
         /// <param name="req"><see cref="DescribeUsageRankListRequest"/></param>
         /// <returns><see cref="DescribeUsageRankListResponse"/></returns>
@@ -542,17 +717,19 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Query the usage ranking list.
         /// 
-        /// Metric family (MetricType)
+        /// Metric type
         /// - `tokens` (default): Token usage statistics. Supports Dimension = apikey / endpoint / model.
-        /// Metrics returned: TotalToken (total) / InputTotalToken (input) / OutputTotalToken (output) / CacheTotalToken (read cache).
-        /// - `search`: [To be launched] Online search usage statistics. Supports Dimension = apikey / endpoint / model.
-        /// Returns metrics: SearchRequestCount (search request count)/SearchCount (search engine call count).
+        /// Returned metrics: TotalToken (total) / InputTotalToken (input) / OutputTotalToken (output) / CacheTotalToken (read cache).
+        /// - `search`: Online search usage statistics. Supports Dimension = apikey / endpoint / model.
+        /// Returns metrics: SearchRequestCount (search request count) / SearchCount (search engine call count).
+        /// - `apikey_usage`: APIKey anchored usage statistics (unfolded by model or access point under an APIKey). Supports Dimension = endpoint / model.
+        /// Returned metrics: TotalToken (total tokens) / InputTotalToken (input tokens) / OutputTotalToken (output tokens) / CacheTotalToken (read cache) / RequestCount (request count) / SuccessCount (number of successes).
         /// 
         /// content
-        /// -The MetricType field is used to switch metric families. The response echoes back MetricType and MetricKeys.
-        /// -TotalStats: The aggregated value of all objects over the entire time window.
-        /// -PageStats: The aggregated value of objects on the current page.
-        /// - TopList: A list of objects sorted by MetricKeys[0] in descending order, including the aggregated value over the entire period and point-in-time curves.
+        /// -The MetricType field is used to switch metric families, and the response echoes back MetricType and MetricKeys.
+        /// -TotalStats: The aggregated value of all objects within the time window.
+        /// -PageStats: The aggregated value of the entire segment of objects on the current page.
+        /// - TopList: A list of objects sorted by MetricKeys[0] in descending order, including the aggregated value for the entire period and the curve at each time point.
         /// </summary>
         /// <param name="req"><see cref="DescribeUsageRankListRequest"/></param>
         /// <returns><see cref="DescribeUsageRankListResponse"/></returns>
@@ -563,9 +740,34 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Refresh API key information.
+        /// Update API key binding.
         /// 
-        /// This API is used to update the remark information, IP allowlist and Token quota of an API key (recommended to use QuotaDesired parameter for quota modification). Passing no optional parameters means no modification.
+        /// Update the binding relationship and binding type of an API key. When BindType is all, Bindings must be empty. When BindType includes custom, Bindings is the bound list.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyApiKeyBindingsRequest"/></param>
+        /// <returns><see cref="ModifyApiKeyBindingsResponse"/></returns>
+        public Task<ModifyApiKeyBindingsResponse> ModifyApiKeyBindings(ModifyApiKeyBindingsRequest req)
+        {
+            return InternalRequestAsync<ModifyApiKeyBindingsResponse>(req, "ModifyApiKeyBindings");
+        }
+
+        /// <summary>
+        /// Update API key binding.
+        /// 
+        /// Update the binding relationship and binding type of an API key. When BindType is all, Bindings must be empty. When BindType includes custom, Bindings is the bound list.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyApiKeyBindingsRequest"/></param>
+        /// <returns><see cref="ModifyApiKeyBindingsResponse"/></returns>
+        public ModifyApiKeyBindingsResponse ModifyApiKeyBindingsSync(ModifyApiKeyBindingsRequest req)
+        {
+            return InternalRequestAsync<ModifyApiKeyBindingsResponse>(req, "ModifyApiKeyBindings")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Update API key information.
+        /// 
+        /// This API is used to update the remark information, IP allowlist, and Token quota of an API key. To modify the quota, the QuotaDesired parameter is recommended. If all optional parameters are not passed, no modification is made.
         /// </summary>
         /// <param name="req"><see cref="ModifyApiKeyInfoRequest"/></param>
         /// <returns><see cref="ModifyApiKeyInfoResponse"/></returns>
@@ -575,9 +777,9 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Refresh API key information.
+        /// Update API key information.
         /// 
-        /// This API is used to update the remark information, IP allowlist and Token quota of an API key (recommended to use QuotaDesired parameter for quota modification). Passing no optional parameters means no modification.
+        /// This API is used to update the remark information, IP allowlist, and Token quota of an API key. To modify the quota, the QuotaDesired parameter is recommended. If all optional parameters are not passed, no modification is made.
         /// </summary>
         /// <param name="req"><see cref="ModifyApiKeyInfoRequest"/></param>
         /// <returns><see cref="ModifyApiKeyInfoResponse"/></returns>
@@ -588,7 +790,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// This API is used to enable or disable the status of an api key.
+        /// Update the enable or disable status of an API key.
         /// </summary>
         /// <param name="req"><see cref="ModifyApiKeyStatusRequest"/></param>
         /// <returns><see cref="ModifyApiKeyStatusResponse"/></returns>
@@ -598,7 +800,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// This API is used to enable or disable the status of an api key.
+        /// Update the enable or disable status of an API key.
         /// </summary>
         /// <param name="req"><see cref="ModifyApiKeyStatusRequest"/></param>
         /// <returns><see cref="ModifyApiKeyStatusResponse"/></returns>
@@ -611,7 +813,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Batch modify terminology entries.
         /// 
-        /// This API is used to batch modify terminology entries in a designated Termbase. You can modify up to 200 entries at a time.
+        /// Batch modify terminology entries in a specified termbase. Up to 200 entries can be modified at a time.
         /// </summary>
         /// <param name="req"><see cref="ModifyGlossaryEntriesRequest"/></param>
         /// <returns><see cref="ModifyGlossaryEntriesResponse"/></returns>
@@ -623,7 +825,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// Batch modify terminology entries.
         /// 
-        /// This API is used to batch modify terminology entries in a designated Termbase. You can modify up to 200 entries at a time.
+        /// Batch modify terminology entries in a specified termbase. Up to 200 entries can be modified at a time.
         /// </summary>
         /// <param name="req"><see cref="ModifyGlossaryEntriesRequest"/></param>
         /// <returns><see cref="ModifyGlossaryEntriesResponse"/></returns>
@@ -634,7 +836,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Modify the Token Plan APIKey configuration (field that the gateway focuses on).
+        /// Modify the TokenPlan APIKey configuration (gateway focus field).
         /// 
         /// After modification, automatically notify the gateway to update the cache and sync the limit center.
         /// </summary>
@@ -646,7 +848,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Modify the Token Plan APIKey configuration (field that the gateway focuses on).
+        /// Modify the TokenPlan APIKey configuration (gateway focus field).
         /// 
         /// After modification, automatically notify the gateway to update the cache and sync the limit center.
         /// </summary>
@@ -659,7 +861,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Reset the TokenPlan API Key.
+        /// Reset the TokenPlan APIKey.
         /// 
         /// Regenerate the key value. The key version increments and the old key expires immediately. The API Key ID remains unchanged. After resetting, the new key can be queried through DescribeTokenPlanApiKeySecret.
         /// </summary>
@@ -671,7 +873,7 @@ namespace TencentCloud.Tokenhub.V20260322
         }
 
         /// <summary>
-        /// Reset the TokenPlan API Key.
+        /// Reset the TokenPlan APIKey.
         /// 
         /// Regenerate the key value. The key version increments and the old key expires immediately. The API Key ID remains unchanged. After resetting, the new key can be queried through DescribeTokenPlanApiKeySecret.
         /// </summary>

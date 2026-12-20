@@ -23,55 +23,49 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Dedicated limit. Units are as follows:
-        /// -Package type: professional. Measurement unit: point.
-        /// - Package type is lite package, and the measurement unit is token.
+        /// <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExclusiveQuota")]
         public string ExclusiveQuota{ get; set; }
 
         /// <summary>
-        /// Used amount of the dedicated limit. The measurement units are as follows:
-        /// -Package type: professional. Measurement unit: point.
-        /// - Package type is lite package, and the measurement unit is token.
+        /// <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExclusiveUsed")]
         public string ExclusiveUsed{ get; set; }
 
         /// <summary>
-        /// Remaining exclusive quota. Units are as follows:
-        /// -Package type: professional. Measurement unit: point.
-        /// -Package type: lite package. Measurement unit: token.
+        /// <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExclusiveRemain")]
         public string ExclusiveRemain{ get; set; }
 
         /// <summary>
-        /// Shared credit limit. -1 means unlimited. Measurement units are as follows:
-        /// -Package type is professional package, measurement unit value is point;
-        /// -Package type: lite package. Measurement unit: token.
+        /// <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SharedQuota")]
         public string SharedQuota{ get; set; }
 
         /// <summary>
-        /// Used amount of the shared quota. Measurement units are as follows:
-        /// -Package type is professional package, measurement unit value is point;
-        /// -Package type: lite package. Measurement unit: token.
+        /// <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SharedUsed")]
         public string SharedUsed{ get; set; }
 
         /// <summary>
-        /// Remaining shared quota. Units are described as follows:
-        /// -Package type is professional package, measurement unit value is point;
-        /// -Package type: lite package. Measurement unit: token.
+        /// <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SharedRemain")]
         public string SharedRemain{ get; set; }
 
         /// <summary>
-        /// API Key package status. Valid values: 0 (normal), 1 (exhausted).
+        /// <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TotalUsed")]
+        public string TotalUsed{ get; set; }
+
+        /// <summary>
+        /// <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
@@ -88,6 +82,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "SharedQuota", this.SharedQuota);
             this.SetParamSimple(map, prefix + "SharedUsed", this.SharedUsed);
             this.SetParamSimple(map, prefix + "SharedRemain", this.SharedRemain);
+            this.SetParamSimple(map, prefix + "TotalUsed", this.TotalUsed);
             this.SetParamSimple(map, prefix + "Status", this.Status);
         }
     }

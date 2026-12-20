@@ -23,19 +23,19 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// Tencent Cloud CLS log set ID.	
+        /// ID of the Tencent Cloud CLS logset.	
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
-        /// Tencent Cloud CLS log topic ID.
+        /// ID of the Tencent Cloud CLS log topic.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// Region of the Tencent Cloud CLS log set.
+        /// Region where the Tencent Cloud CLS logset resides.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogSetRegion")]
         public string LogSetRegion{ get; set; }

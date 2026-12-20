@@ -23,13 +23,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Platform type. Currently supported values: maas.
+        /// Platform type. Currently supported value: maas.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
-        /// Number of returned results, defaults to 20, maximum value 100.
+        /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
@@ -41,13 +41,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+        /// Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public RequestFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// Sorting condition list. Supported sorting field: apiKeyName
+        /// List of sorting conditions. Supported sorting fields: apiKeyName.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sorts")]
         public RequestSort[] Sorts{ get; set; }

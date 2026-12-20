@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Number of returned results. Defaults to 20, maximum value is 100.
+        /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
@@ -35,13 +35,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+        /// Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public RequestFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+        /// List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sorts")]
         public RequestSort[] Sorts{ get; set; }

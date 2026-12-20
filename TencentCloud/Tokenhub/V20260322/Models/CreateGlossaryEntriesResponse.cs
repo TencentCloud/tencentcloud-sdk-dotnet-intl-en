@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// List of successfully created terminology entries.
+        /// Entry list of successfully created terminology.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Entries")]
         public GlossaryEntryItem[] Entries{ get; set; }

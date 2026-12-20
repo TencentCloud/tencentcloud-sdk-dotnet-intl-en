@@ -25,7 +25,7 @@ namespace TencentCloud.Ocr.V20181119
 
        private const string endpoint = "ocr.intl.tencentcloudapi.com";
        private const string version = "2018-11-19";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1449";
 
         /// <summary>
         /// Client constructor.
@@ -524,7 +524,7 @@ namespace TencentCloud.Ocr.V20181119
 
         /// <summary>
         /// This API performs unified verification on images of various card types worldwide. It supports automatic card type classification, field recognition, quality check, tampering (PS) detection, copy detection, recapture detection, format validation, and information consistency check. Candidate card types and check items can be flexibly combined.
-        /// The following 20 document types are currently supported: Mainland China ID Card, Passport, Thai ID Card, Malaysian ID Card, Indonesian ID Card, Singapore ID Card, Philippine Driver's License, Philippine SSS ID, Philippine PRC ID, Philippine Postal ID Card, Philippine UMID, Philippine Voter ID, Philippine TIN Card, Philippine National ID, Philippine Health Card, Taiwan (China) ID Card, Vietnamese ID Card, Myanmar Driver's License, Brazilian ID Card, and Brazilian Driver's License.
+        /// The following 29 document types are currently supported: Mainland China ID Card, Hong Kong (China) ID Card, Macao (China) ID Card, Taiwan (China) ID Card, Hong Kong / Macao / Taiwan Travel Permit, Exit-Entry Permit (Hong Kong / Macao / Taiwan), Hong Kong / Macao / Taiwan Residence Permit, Passport, Thai ID Card, Thai Pink Card, Malaysian ID Card, Indonesian ID Card, Singapore ID Card, Philippine Driver's License, Philippine SSS ID, Philippine PRC ID, Philippine Postal ID Card, Philippine UMID, Philippine Voter ID, Philippine TIN Card, Philippine National ID, Philippine Health Card, Vietnamese ID Card, Myanmar Driver's License, Mexican Voter ID, Brazilian ID Card, Brazilian Driver's License, Brazilian Migrant Registration Card, and Brazilian Foreign National ID Card.
         /// </summary>
         /// <param name="req"><see cref="RecognizeGeneralCardVerificationRequest"/></param>
         /// <returns><see cref="RecognizeGeneralCardVerificationResponse"/></returns>
@@ -535,7 +535,7 @@ namespace TencentCloud.Ocr.V20181119
 
         /// <summary>
         /// This API performs unified verification on images of various card types worldwide. It supports automatic card type classification, field recognition, quality check, tampering (PS) detection, copy detection, recapture detection, format validation, and information consistency check. Candidate card types and check items can be flexibly combined.
-        /// The following 20 document types are currently supported: Mainland China ID Card, Passport, Thai ID Card, Malaysian ID Card, Indonesian ID Card, Singapore ID Card, Philippine Driver's License, Philippine SSS ID, Philippine PRC ID, Philippine Postal ID Card, Philippine UMID, Philippine Voter ID, Philippine TIN Card, Philippine National ID, Philippine Health Card, Taiwan (China) ID Card, Vietnamese ID Card, Myanmar Driver's License, Brazilian ID Card, and Brazilian Driver's License.
+        /// The following 29 document types are currently supported: Mainland China ID Card, Hong Kong (China) ID Card, Macao (China) ID Card, Taiwan (China) ID Card, Hong Kong / Macao / Taiwan Travel Permit, Exit-Entry Permit (Hong Kong / Macao / Taiwan), Hong Kong / Macao / Taiwan Residence Permit, Passport, Thai ID Card, Thai Pink Card, Malaysian ID Card, Indonesian ID Card, Singapore ID Card, Philippine Driver's License, Philippine SSS ID, Philippine PRC ID, Philippine Postal ID Card, Philippine UMID, Philippine Voter ID, Philippine TIN Card, Philippine National ID, Philippine Health Card, Vietnamese ID Card, Myanmar Driver's License, Mexican Voter ID, Brazilian ID Card, Brazilian Driver's License, Brazilian Migrant Registration Card, and Brazilian Foreign National ID Card.
         /// </summary>
         /// <param name="req"><see cref="RecognizeGeneralCardVerificationRequest"/></param>
         /// <returns><see cref="RecognizeGeneralCardVerificationResponse"/></returns>

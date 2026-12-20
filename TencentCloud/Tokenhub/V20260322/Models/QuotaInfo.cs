@@ -29,25 +29,25 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string PkgId{ get; set; }
 
         /// <summary>
-        /// Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+        /// Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+        /// Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
-        /// Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+        /// Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
 
         /// <summary>
-        /// Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+        /// Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleUsed")]
         public string CycleUsed{ get; set; }

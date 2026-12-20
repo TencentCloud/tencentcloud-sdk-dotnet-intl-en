@@ -23,19 +23,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Termbase ID. Obtain through the API DescribeGlossaries.
+        /// Termbase ID. You can obtain it through the DescribeGlossaries API.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
         /// <summary>
-        /// Page number. Default is 1.
+        /// Page number. Default value: 1.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
-        /// Size per page. The default value is 20, and the maximum value is 200.
+        /// Size per page. Default value: 20. Maximum value: 200.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }

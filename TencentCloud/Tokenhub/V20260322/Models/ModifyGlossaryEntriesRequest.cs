@@ -23,13 +23,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Termbase ID. Obtain through the API DescribeGlossaries.
+        /// Termbase ID. You can obtain it through the DescribeGlossaries API.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
         /// <summary>
-        /// Terminology entry list. At a time 200.
+        /// Terminology entry list. Up to 200 at a time.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Entries")]
         public ModifyGlossaryEntryInput[] Entries{ get; set; }

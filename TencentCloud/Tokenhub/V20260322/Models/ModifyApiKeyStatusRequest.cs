@@ -22,12 +22,33 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     public class ModifyApiKeyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>API Key ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
+        public string ApiKeyId{ get; set; }
+
+        /// <summary>
+        /// <p>Platform type. Value: maas.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Platform")]
+        public string Platform{ get; set; }
+
+        /// <summary>
+        /// <p>Status. Valid values: enable, disable.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ApiKeyId", this.ApiKeyId);
+            this.SetParamSimple(map, prefix + "Platform", this.Platform);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
         }
     }
 }

@@ -23,49 +23,49 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
+        /// <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FormatType")]
         public string FormatType{ get; set; }
 
         /// <summary>
-        /// <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
+        /// <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BatchPrefix")]
         public string BatchPrefix{ get; set; }
 
         /// <summary>
-        /// <p>A string appended after each log delivery batch.</p>
+        /// <p>String appended after each log shipping batch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BatchSuffix")]
         public string BatchSuffix{ get; set; }
 
         /// <summary>
-        /// <p>Prefix of a single log entry. String added before each log record.</p>
+        /// <p>Log prefix, a string added before each log record.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordPrefix")]
         public string RecordPrefix{ get; set; }
 
         /// <summary>
-        /// <p>Suffix of a single log entry. String appended after each log record.</p>
+        /// <p>Log suffix, a string appended after each log record.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordSuffix")]
         public string RecordSuffix{ get; set; }
 
         /// <summary>
-        /// <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
+        /// <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordDelimiter")]
         public string RecordDelimiter{ get; set; }
 
         /// <summary>
-        /// <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
+        /// <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordTemplate")]
         public string RecordTemplate{ get; set; }
 
         /// <summary>
-        /// <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+        /// <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FieldDelimiter")]
         public string FieldDelimiter{ get; set; }

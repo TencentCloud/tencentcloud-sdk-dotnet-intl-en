@@ -23,13 +23,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Source language terminology. Maximum 1000 characters.
+        /// Terminology of the source language. Maximum length: 1000 characters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceTerm")]
         public string SourceTerm{ get; set; }
 
         /// <summary>
-        /// Target language terminology. Maximum 1000 characters.
+        /// Terminology of the target language. Maximum length: 1000 characters.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TargetTerm")]
         public string TargetTerm{ get; set; }

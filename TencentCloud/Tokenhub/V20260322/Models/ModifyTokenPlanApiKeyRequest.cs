@@ -23,51 +23,46 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// API Key ID.
+        /// <p>API Key ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
-        /// Available model list. If this parameter is not specified, no modification is made.
-        /// 
-        /// - If the package type is enterprise professional:
-        /// 1) Input "all": use all models supported by the package
-        /// 2) Import Model ID: specify a specific model. "all" and a specific Model ID cannot be specified at the same time.
-        /// 
-        /// -If the package type is enterprise lightweight edition, do not pass in this parameter.
+        /// <p>List of available models. If not provided, no modification is made.</p><ul><li><p>If the package type is the enterprise edition professional package:<br>1) Pass in "all": use all models supported by the package.<br>2) Pass in a Model ID: specify a specific model. "all" and specific Model IDs cannot be specified at the same time.</p></li><li><p>If the package type is the enterprise edition lite package, this parameter is not allowed.</p></li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowedModels")]
         public string[] AllowedModels{ get; set; }
 
         /// <summary>
-        /// Dedicated limit. If this parameter is not specified, no modification will be made. Unit:
-        /// 
-        /// -Package type: professional. Measurement unit: point.
-        /// - Package type is lite package, and the measurement unit is token.
+        /// <p>Exclusive limit. If not passed, no modification will be made. Measurement units:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExclusiveQuota")]
         public long? ExclusiveQuota{ get; set; }
 
         /// <summary>
-        /// Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no modification is made. Measurement units are as follows:
-        /// -Package type: professional. Measurement unit: point.
-        /// - Package type is lite package, and the measurement unit is token.
+        /// <p>Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no modification is made. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
-        /// Whether to enable the API Key. Values: enable (enable), disable (disable). If not passed, no modification is made.
+        /// <p>Whether to enable the API Key. Values: enable (enable), disable (disable). If not passed, no modification is made.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UseStatus")]
         public string UseStatus{ get; set; }
 
         /// <summary>
-        /// TPM (Tokens Per Minute) limit. If not passed, no modification will be made. Must be >= 0 and <= the package TPM.
+        /// <p>TPM (Tokens Per Minute) limit. If not passed, no modification will be made. Must be >= 0 and <= the package TPM.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TPM")]
         public long? TPM{ get; set; }
+
+        /// <summary>
+        /// <p>IP allowlist. If not passed, no modification is made. An empty array means clearing (no IP restriction). A non-empty array means overwriting. IPv4 single addresses (for example, 1.2.3.4) and IPv4 CIDR (for example, 10.0.0.0/24) formats are supported, with up to 50 entries. The name must be unique. IPv6 and IP ranges are not supported.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IpWhitelist")]
+        public string[] IpWhitelist{ get; set; }
 
 
         /// <summary>
@@ -81,6 +76,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "TotalQuota", this.TotalQuota);
             this.SetParamSimple(map, prefix + "UseStatus", this.UseStatus);
             this.SetParamSimple(map, prefix + "TPM", this.TPM);
+            this.SetParamArraySimple(map, prefix + "IpWhitelist.", this.IpWhitelist);
         }
     }
 }

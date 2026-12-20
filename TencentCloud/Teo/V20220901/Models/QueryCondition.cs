@@ -23,27 +23,19 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// The key of QueryCondition.
+        /// <p>key of the filter condition.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// The conditional operator. Values:
-        /// <li>`equals`: Equals</li>
-        /// <li>`notEquals`: Does not equal</li>
-        /// <li>`include`: Contains</li>
-        /// <li>`notInclude`: Does not contain</li>
-        /// <li>`startWith`: Starts with</li>
-        /// <li>`notStartWith`: Does not start with</li>
-        /// <li>`endWith`: Ends with</li>
-        /// <li>`notEndWith`: Does not end with</li>
+        /// <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
-        /// The value of QueryCondition.
+        /// <p>Value of the filter condition.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }

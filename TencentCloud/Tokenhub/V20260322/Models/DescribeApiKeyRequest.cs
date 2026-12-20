@@ -23,19 +23,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// Platform type. Currently supported values: maas.
+        /// Platform type. Currently supported value: maas
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
-        /// API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+        /// API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
-        /// API key plaintext. At least one of it and ApiKeyId must be imported.
+        /// API key plaintext. Either this parameter or ApiKeyId must be passed in.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }

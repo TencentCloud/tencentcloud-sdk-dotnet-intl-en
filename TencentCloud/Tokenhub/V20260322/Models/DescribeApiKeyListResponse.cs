@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// API Key List.
+        /// API key list.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKeySet")]
         public ApiKeyDetail[] ApiKeySet{ get; set; }

@@ -29,19 +29,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string EntryId{ get; set; }
 
         /// <summary>
-        /// Source language terminology.
+        /// Terminology in the source language.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceTerm")]
         public string SourceTerm{ get; set; }
 
         /// <summary>
-        /// Target language terminology.
+        /// Terminology in the target language.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TargetTerm")]
         public string TargetTerm{ get; set; }
 
         /// <summary>
-        /// Last update time. Unix timestamp (ms).
+        /// Update time. Unix timestamp (ms).
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public long? UpdatedAt{ get; set; }

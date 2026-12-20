@@ -22,12 +22,26 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     public class DeleteApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>API Key ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
+        public string ApiKeyId{ get; set; }
+
+        /// <summary>
+        /// <p>Platform type. Value: maas.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Platform")]
+        public string Platform{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ApiKeyId", this.ApiKeyId);
+            this.SetParamSimple(map, prefix + "Platform", this.Platform);
         }
     }
 }
