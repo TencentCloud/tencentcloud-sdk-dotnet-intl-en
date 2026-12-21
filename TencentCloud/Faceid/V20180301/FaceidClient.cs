@@ -25,7 +25,7 @@ namespace TencentCloud.Faceid.V20180301
 
        private const string endpoint = "faceid.intl.tencentcloudapi.com";
        private const string version = "2018-03-01";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1450";
 
         /// <summary>
         /// Client constructor.

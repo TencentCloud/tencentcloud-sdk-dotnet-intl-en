@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1450";
 
         /// <summary>
         /// Client constructor.
@@ -10291,6 +10291,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessConfigResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessConfigResponse> DescribeLogAnalysisAccessConfig(DescribeLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessConfigResponse>(req, "DescribeLogAnalysisAccessConfig");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessConfigResponse"/></returns>
+        public DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfigSync(DescribeLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessConfigResponse>(req, "DescribeLogAnalysisAccessConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to obtain the global configuration for anti-uninstallation.
         /// </summary>
         /// <param name="req"><see cref="DescribeLoginTypeGlobalConfRequest"/></param>
@@ -14935,6 +14956,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify the log ingestion overview information.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisAccessConfigResponse> ModifyLogAnalysisAccessConfig(ModifyLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessConfigResponse>(req, "ModifyLogAnalysisAccessConfig");
+        }
+
+        /// <summary>
+        /// This API is used to modify the log ingestion overview information.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessConfigResponse"/></returns>
+        public ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfigSync(ModifyLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessConfigResponse>(req, "ModifyLogAnalysisAccessConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to save a CLS shipping rule.
         /// </summary>
         /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryDetailRequest"/></param>
@@ -14952,6 +14994,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetailSync(ModifyLogAnalysisCLSDeliveryDetailRequest req)
         {
             return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to save the user storage region.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStoreRegionResponse"/></returns>
+        public Task<ModifyLogAnalysisStoreRegionResponse> ModifyLogAnalysisStoreRegion(ModifyLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStoreRegionResponse>(req, "ModifyLogAnalysisStoreRegion");
+        }
+
+        /// <summary>
+        /// This API is used to save the user storage region.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStoreRegionResponse"/></returns>
+        public ModifyLogAnalysisStoreRegionResponse ModifyLogAnalysisStoreRegionSync(ModifyLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStoreRegionResponse>(req, "ModifyLogAnalysisStoreRegion")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

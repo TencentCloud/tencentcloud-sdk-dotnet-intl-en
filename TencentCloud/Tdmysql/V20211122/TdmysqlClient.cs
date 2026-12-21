@@ -25,7 +25,7 @@ namespace TencentCloud.Tdmysql.V20211122
 
        private const string endpoint = "tdmysql.intl.tencentcloudapi.com";
        private const string version = "2021-11-22";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1450";
 
         /// <summary>
         /// Client constructor.
@@ -1097,6 +1097,27 @@ namespace TencentCloud.Tdmysql.V20211122
         public ModifyMaintenanceWindowResponse ModifyMaintenanceWindowSync(ModifyMaintenanceWindowRequest req)
         {
             return InternalRequestAsync<ModifyMaintenanceWindowResponse>(req, "ModifyMaintenanceWindow")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify password complexity.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPasswordComplexityRequest"/></param>
+        /// <returns><see cref="ModifyPasswordComplexityResponse"/></returns>
+        public Task<ModifyPasswordComplexityResponse> ModifyPasswordComplexity(ModifyPasswordComplexityRequest req)
+        {
+            return InternalRequestAsync<ModifyPasswordComplexityResponse>(req, "ModifyPasswordComplexity");
+        }
+
+        /// <summary>
+        /// This API is used to modify password complexity.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPasswordComplexityRequest"/></param>
+        /// <returns><see cref="ModifyPasswordComplexityResponse"/></returns>
+        public ModifyPasswordComplexityResponse ModifyPasswordComplexitySync(ModifyPasswordComplexityRequest req)
+        {
+            return InternalRequestAsync<ModifyPasswordComplexityResponse>(req, "ModifyPasswordComplexity")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
