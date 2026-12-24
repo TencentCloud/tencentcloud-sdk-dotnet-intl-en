@@ -23,70 +23,76 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Login user appid</p>
+        /// <p>appid of the logged-in user.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
-        /// <p>Type of user</p>
+        /// <p>User type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
         /// <summary>
-        /// <p>User payment mode</p>
+        /// <p>User payment type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PayType")]
         public ulong? PayType{ get; set; }
 
         /// <summary>
-        /// <p>Total quota count</p>
+        /// <p>Total quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
-        /// <p>Consumed quota count</p>
+        /// <p>Consumed quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CostQuota")]
         public ulong? CostQuota{ get; set; }
 
         /// <summary>
-        /// <p>Cloud vendor information</p>
+        /// <p>Cloud vendor information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Providers")]
         public string[] Providers{ get; set; }
 
         /// <summary>
-        /// <p>refresh: update next time; expire: no longer update next time</p>
+        /// <p>refresh: refreshed next time; expire: not refreshed next time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaFlushType")]
         public string QuotaFlushType{ get; set; }
 
         /// <summary>
-        /// <p>Next quota refresh time</p>
+        /// <p>Next quota refresh time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaFlushTime")]
         public string QuotaFlushTime{ get; set; }
 
         /// <summary>
-        /// <p>Purchase type</p>
+        /// <p>Purchase type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaSource")]
         public ulong? QuotaSource{ get; set; }
 
         /// <summary>
-        /// <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+        /// <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public ulong? ShareFromAppID{ get; set; }
 
         /// <summary>
-        /// <p>Quota sharing party account</p>
+        /// <p>Account of the quota sharing party.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ShareFromUser")]
         public string ShareFromUser{ get; set; }
+
+        /// <summary>
+        /// <p>Whether it is a trial order.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsTrialOrder")]
+        public ulong? IsTrialOrder{ get; set; }
 
 
         /// <summary>
@@ -105,6 +111,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "QuotaSource", this.QuotaSource);
             this.SetParamSimple(map, prefix + "ShareFromAppID", this.ShareFromAppID);
             this.SetParamSimple(map, prefix + "ShareFromUser", this.ShareFromUser);
+            this.SetParamSimple(map, prefix + "IsTrialOrder", this.IsTrialOrder);
         }
     }
 }

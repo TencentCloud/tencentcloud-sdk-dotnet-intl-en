@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Filter criterion name. Parameter value: Status (Execution result. Values: SUCCESS/FAILED/USER_CANCELED/CHECKING)
+        /// Filter condition name. Valid value: Status (execution result, Values: SUCCESS/FAILED/USER_CANCELED/CHECKING)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// Filter condition value list
+        /// List of filter condition values
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
-        /// Exact match: 1 - exact match; fuzzy match by default
+        /// Whether to perform exact match. 1: exact match. Default: fuzzy match.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExactMatch")]
         public string ExactMatch{ get; set; }

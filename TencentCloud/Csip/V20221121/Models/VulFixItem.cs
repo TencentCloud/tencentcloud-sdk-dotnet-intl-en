@@ -23,19 +23,20 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+        /// List of host instance IDs to fix.
+        /// Input parameter limit: Up to 3,000 instance IDs per item.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability ID. Choose either VulId or KBId</p>
+        /// Vulnerability ID. Either this parameter or KBId must be specified.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
-        /// <p>KB patch ID. Either VulId or KBId is required.</p>
+        /// KB patch ID. Either this parameter or VulId must be specified.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }

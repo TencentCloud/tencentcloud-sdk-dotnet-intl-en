@@ -25,7 +25,7 @@ namespace TencentCloud.Ckafka.V20190819
 
        private const string endpoint = "ckafka.intl.tencentcloudapi.com";
        private const string version = "2019-08-19";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1451";
 
         /// <summary>
         /// Client constructor.
@@ -278,6 +278,27 @@ namespace TencentCloud.Ckafka.V20190819
         public CreateRouteResponse CreateRouteSync(CreateRouteRequest req)
         {
             return InternalRequestAsync<CreateRouteResponse>(req, "CreateRoute")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create or change the system maintenance window.
+        /// </summary>
+        /// <param name="req"><see cref="CreateSystemMaintenanceTimeRequest"/></param>
+        /// <returns><see cref="CreateSystemMaintenanceTimeResponse"/></returns>
+        public Task<CreateSystemMaintenanceTimeResponse> CreateSystemMaintenanceTime(CreateSystemMaintenanceTimeRequest req)
+        {
+            return InternalRequestAsync<CreateSystemMaintenanceTimeResponse>(req, "CreateSystemMaintenanceTime");
+        }
+
+        /// <summary>
+        /// This API is used to create or change the system maintenance window.
+        /// </summary>
+        /// <param name="req"><see cref="CreateSystemMaintenanceTimeRequest"/></param>
+        /// <returns><see cref="CreateSystemMaintenanceTimeResponse"/></returns>
+        public CreateSystemMaintenanceTimeResponse CreateSystemMaintenanceTimeSync(CreateSystemMaintenanceTimeRequest req)
+        {
+            return InternalRequestAsync<CreateSystemMaintenanceTimeResponse>(req, "CreateSystemMaintenanceTime")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

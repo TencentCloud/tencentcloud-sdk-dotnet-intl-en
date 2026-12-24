@@ -23,40 +23,46 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+        /// <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FixItems")]
         public VulFixItem[] FixItems{ get; set; }
 
         /// <summary>
-        /// <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
+        /// <p>Member id of the organization account.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
+        /// <summary>
+        /// <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
-        /// <p>Create a disk snapshot before repair<br>Default value: false</p>
+        /// <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateSnapshot")]
         public bool? CreateSnapshot{ get; set; }
 
         /// <summary>
-        /// <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
+        /// <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
-        /// <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
+        /// <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SaveDays")]
         public long? SaveDays{ get; set; }
 
         /// <summary>
-        /// Group Account Member ID
+        /// <p>ID of the instance for which no snapshot is created.</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("MemberId")]
-        public string[] MemberId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("SkipSnapshotInstanceIds")]
+        public string[] SkipSnapshotInstanceIds{ get; set; }
 
 
         /// <summary>
@@ -65,11 +71,12 @@ namespace TencentCloud.Csip.V20221121.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArrayObj(map, prefix + "FixItems.", this.FixItems);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamSimple(map, prefix + "Timeout", this.Timeout);
             this.SetParamSimple(map, prefix + "CreateSnapshot", this.CreateSnapshot);
             this.SetParamSimple(map, prefix + "SnapshotName", this.SnapshotName);
             this.SetParamSimple(map, prefix + "SaveDays", this.SaveDays);
-            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
+            this.SetParamArraySimple(map, prefix + "SkipSnapshotInstanceIds.", this.SkipSnapshotInstanceIds);
         }
     }
 }

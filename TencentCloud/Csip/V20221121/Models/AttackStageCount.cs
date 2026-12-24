@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Attack phase</p>
+        /// <p>Attack phase.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
-        /// <p>Policy count</p>
+        /// <p>Number of policies.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }

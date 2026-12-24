@@ -23,85 +23,85 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+        /// <p>Periodic scan switch (0-off, 1-on).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+        /// <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string[] VulCategory{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+        /// <p>Vulnerability severity (INVALID: invalid, INFO: informational, LOW: low, MEDIUM: medium, HIGH: high, CRITICAL: critical).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Level")]
         public string[] Level{ get; set; }
 
         /// <summary>
-        /// <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+        /// <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
-        /// <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+        /// <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleType")]
         public ulong? CycleType{ get; set; }
 
         /// <summary>
-        /// <p>Start time (09:00:00)</p>
+        /// <p>Start time (09:00:00).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>End time (18:00:00)</p>
+        /// <p>End time (18:00:00).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+        /// <p>Asset scope (0-all assets, 1-selected assets, 2-excluded assets).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
-        /// <p>Asset list (instance_id list)</p>
+        /// <p>Asset list (list of instance_id).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetList")]
         public string[] AssetList{ get; set; }
 
         /// <summary>
-        /// <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+        /// <p>Periodic value.</p><p>Unit: Day of the week or day of the month</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleValue")]
         public ulong?[] CycleValue{ get; set; }
 
         /// <summary>
-        /// <p>Timeout duration</p><p>Unit: seconds</p>
+        /// <p>Timeout period.</p><p>Unit: Second</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
-        /// <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+        /// <p>Whether to run the synchronized configuration. 0-Not allowed, 1-Allowed</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowSync")]
         public ulong? AllowSync{ get; set; }
 
         /// <summary>
-        /// <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+        /// <p>Whether the auto-sync configuration switch is enabled for the admin account. 0-Disabled, 1-Enabled</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnableSync")]
         public ulong? EnableSync{ get; set; }
 
         /// <summary>
-        /// <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+        /// <p>Account from which the configuration information comes. Empty indicates self-configuration.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AdminInfo")]
         public AccountBriefInfo AdminInfo{ get; set; }
@@ -113,7 +113,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong?[] TagIds{ get; set; }
 
         /// <summary>
-        /// <p>Whether to prefer Tencent Cloud software sources</p>
+        /// <p>Prioritize Tencent Cloud software sources</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreferCloudSource")]
         public bool? PreferCloudSource{ get; set; }

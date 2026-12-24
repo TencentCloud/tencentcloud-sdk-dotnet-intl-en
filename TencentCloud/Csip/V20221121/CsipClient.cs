@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1450";
+       private const string sdkVersion = "SDK_NET_3.0.1451";
 
         /// <summary>
         /// Client constructor.
@@ -2365,7 +2365,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to manually submit vulnerability repair tasks, specify the vulnerabilities to fix and the target hosts, create fixing tasks, and dispatch execution. It supports options such as specifying the timeout period and whether to create a snapshot. The FixItems array is used to precisely control which hosts each vulnerability or KB patch repairs.
+        /// This API is used to manually submit a vulnerability fix task, specify the vulnerabilities to fix and target hosts, and the system creates the fix task and dispatches it for execution. Options such as the fix timeout period and whether to create snapshots are supported. The FixItems array is used to precisely control which hosts are fixed for each vulnerability/KB patch.
         /// </summary>
         /// <param name="req"><see cref="CreateVulFixTaskRequest"/></param>
         /// <returns><see cref="CreateVulFixTaskResponse"/></returns>
@@ -2375,7 +2375,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to manually submit vulnerability repair tasks, specify the vulnerabilities to fix and the target hosts, create fixing tasks, and dispatch execution. It supports options such as specifying the timeout period and whether to create a snapshot. The FixItems array is used to precisely control which hosts each vulnerability or KB patch repairs.
+        /// This API is used to manually submit a vulnerability fix task, specify the vulnerabilities to fix and target hosts, and the system creates the fix task and dispatches it for execution. Options such as the fix timeout period and whether to create snapshots are supported. The FixItems array is used to precisely control which hosts are fixed for each vulnerability/KB patch.
         /// </summary>
         /// <param name="req"><see cref="CreateVulFixTaskRequest"/></param>
         /// <returns><see cref="CreateVulFixTaskResponse"/></returns>
@@ -3629,6 +3629,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to obtain the AI Agent host list, including host IDs, basic host information (machine type, public/private IP, tags, unique cloud host ID, and region), the Agent list on the host (name/model), metadata risks, identification time and identification method, sandbox information (plugin status, rule activation status/rule count/unhandled alert count for each module), unhandled alert count from skill scanning, and paid edition. Supported filters: InstanceID/InstanceId (exact match), InstanceName (fuzzy match, search by asset name), AgentName (exact match, multiple values with OR), Quuid (unique cloud host ID, multiple values with OR), MachineType (machine type, multiple values with OR), Region (region, exact match), TagList (asset tag name, multiple values with OR; the output parameter is a structured tag list named TagItems), PayStatus (paid edition, multiple values with OR; valid values are the same as the output parameter enumeration: BASIC/PRO/ULTIMATE/CHEAP_PRO). Multiple filters are combined with AND.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentHostListRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentHostListResponse"/></returns>
+        public Task<DescribeAIAgentHostListResponse> DescribeAIAgentHostList(DescribeAIAgentHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentHostListResponse>(req, "DescribeAIAgentHostList");
+        }
+
+        /// <summary>
+        /// This API is used to obtain the AI Agent host list, including host IDs, basic host information (machine type, public/private IP, tags, unique cloud host ID, and region), the Agent list on the host (name/model), metadata risks, identification time and identification method, sandbox information (plugin status, rule activation status/rule count/unhandled alert count for each module), unhandled alert count from skill scanning, and paid edition. Supported filters: InstanceID/InstanceId (exact match), InstanceName (fuzzy match, search by asset name), AgentName (exact match, multiple values with OR), Quuid (unique cloud host ID, multiple values with OR), MachineType (machine type, multiple values with OR), Region (region, exact match), TagList (asset tag name, multiple values with OR; the output parameter is a structured tag list named TagItems), PayStatus (paid edition, multiple values with OR; valid values are the same as the output parameter enumeration: BASIC/PRO/ULTIMATE/CHEAP_PRO). Multiple filters are combined with AND.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentHostListRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentHostListResponse"/></returns>
+        public DescribeAIAgentHostListResponse DescribeAIAgentHostListSync(DescribeAIAgentHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentHostListResponse>(req, "DescribeAIAgentHostList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to obtain AI Agent overview statistics, including AI Agent asset statistics, sandbox module rule activation/effective coverage and alert statistics, skill scanning alert statistics, and asset credential statistics.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentOverviewRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentOverviewResponse"/></returns>
+        public Task<DescribeAIAgentOverviewResponse> DescribeAIAgentOverview(DescribeAIAgentOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentOverviewResponse>(req, "DescribeAIAgentOverview");
+        }
+
+        /// <summary>
+        /// This API is used to obtain AI Agent overview statistics, including AI Agent asset statistics, sandbox module rule activation/effective coverage and alert statistics, skill scanning alert statistics, and asset credential statistics.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentOverviewRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentOverviewResponse"/></returns>
+        public DescribeAIAgentOverviewResponse DescribeAIAgentOverviewSync(DescribeAIAgentOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentOverviewResponse>(req, "DescribeAIAgentOverview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Search the skill list of an AI Agent
         /// </summary>
         /// <param name="req"><see cref="DescribeAIAgentSkillListRequest"/></param>
@@ -3880,9 +3922,9 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query the scheduled AI task execution list.
+        /// This API is used to query the execution list of AI scheduled tasks.
         /// 
-        /// Queries the historical execution records of AI scheduled tasks. Supports pagination and filtering by scheduled task ID.
+        /// This API is used to query the historical execution records of AI scheduled tasks. Pagination and filtering by scheduled task ID are supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeAIScheduleTaskListRequest"/></param>
         /// <returns><see cref="DescribeAIScheduleTaskListResponse"/></returns>
@@ -3892,9 +3934,9 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query the scheduled AI task execution list.
+        /// This API is used to query the execution list of AI scheduled tasks.
         /// 
-        /// Queries the historical execution records of AI scheduled tasks. Supports pagination and filtering by scheduled task ID.
+        /// This API is used to query the historical execution records of AI scheduled tasks. Pagination and filtering by scheduled task ID are supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeAIScheduleTaskListRequest"/></param>
         /// <returns><see cref="DescribeAIScheduleTaskListResponse"/></returns>
@@ -4178,6 +4220,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to return the client's custom runtime parameters and separate paginated lists for three host groups: business-first, security-first, and custom.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="DescribeAgentRunModePolicyResponse"/></returns>
+        public Task<DescribeAgentRunModePolicyResponse> DescribeAgentRunModePolicy(DescribeAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentRunModePolicyResponse>(req, "DescribeAgentRunModePolicy");
+        }
+
+        /// <summary>
+        /// This API is used to return the client's custom runtime parameters and separate paginated lists for three host groups: business-first, security-first, and custom.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="DescribeAgentRunModePolicyResponse"/></returns>
+        public DescribeAgentRunModePolicyResponse DescribeAgentRunModePolicySync(DescribeAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentRunModePolicyResponse>(req, "DescribeAgentRunModePolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Query client running policies (policy groups). This is a standalone API split from DescribeAgentRunMode.
         /// </summary>
         /// <param name="req"><see cref="DescribeAgentRunPolicyRequest"/></param>
@@ -4195,6 +4258,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeAgentRunPolicyResponse DescribeAgentRunPolicySync(DescribeAgentRunPolicyRequest req)
         {
             return InternalRequestAsync<DescribeAgentRunPolicyResponse>(req, "DescribeAgentRunPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the CSC standalone client configuration and the asset scope for log collection. It is used together with ModifyAgentSecurityConfig.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="DescribeAgentSecurityConfigResponse"/></returns>
+        public Task<DescribeAgentSecurityConfigResponse> DescribeAgentSecurityConfig(DescribeAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentSecurityConfigResponse>(req, "DescribeAgentSecurityConfig");
+        }
+
+        /// <summary>
+        /// This API is used to query the CSC standalone client configuration and the asset scope for log collection. It is used together with ModifyAgentSecurityConfig.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="DescribeAgentSecurityConfigResponse"/></returns>
+        public DescribeAgentSecurityConfigResponse DescribeAgentSecurityConfigSync(DescribeAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentSecurityConfigResponse>(req, "DescribeAgentSecurityConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -5098,6 +5182,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeBucketInvokeIpListResponse DescribeBucketInvokeIpListSync(DescribeBucketInvokeIpListRequest req)
         {
             return InternalRequestAsync<DescribeBucketInvokeIpListResponse>(req, "DescribeBucketInvokeIpList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to collect statistics on the trend of cloud resource configuration risks by handling category.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCFGRiskClassifyTrendRequest"/></param>
+        /// <returns><see cref="DescribeCFGRiskClassifyTrendResponse"/></returns>
+        public Task<DescribeCFGRiskClassifyTrendResponse> DescribeCFGRiskClassifyTrend(DescribeCFGRiskClassifyTrendRequest req)
+        {
+            return InternalRequestAsync<DescribeCFGRiskClassifyTrendResponse>(req, "DescribeCFGRiskClassifyTrend");
+        }
+
+        /// <summary>
+        /// This API is used to collect statistics on the trend of cloud resource configuration risks by handling category.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCFGRiskClassifyTrendRequest"/></param>
+        /// <returns><see cref="DescribeCFGRiskClassifyTrendResponse"/></returns>
+        public DescribeCFGRiskClassifyTrendResponse DescribeCFGRiskClassifyTrendSync(DescribeCFGRiskClassifyTrendRequest req)
+        {
+            return InternalRequestAsync<DescribeCFGRiskClassifyTrendResponse>(req, "DescribeCFGRiskClassifyTrend")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -8884,7 +8989,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query the EDR alarm list.
+        /// This API is used to obtain the EDR alert list.
         /// </summary>
         /// <param name="req"><see cref="DescribeEdrAlertListRequest"/></param>
         /// <returns><see cref="DescribeEdrAlertListResponse"/></returns>
@@ -8894,7 +8999,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query the EDR alarm list.
+        /// This API is used to obtain the EDR alert list.
         /// </summary>
         /// <param name="req"><see cref="DescribeEdrAlertListRequest"/></param>
         /// <returns><see cref="DescribeEdrAlertListResponse"/></returns>
@@ -9262,7 +9367,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query Internet exposure cycle count trend statistics.
+        /// This API is used to query the trend statistics of internet-exposed assets by cycle.
         /// </summary>
         /// <param name="req"><see cref="DescribeExposureTrendRequest"/></param>
         /// <returns><see cref="DescribeExposureTrendResponse"/></returns>
@@ -9272,7 +9377,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query Internet exposure cycle count trend statistics.
+        /// This API is used to query the trend statistics of internet-exposed assets by cycle.
         /// </summary>
         /// <param name="req"><see cref="DescribeExposureTrendRequest"/></param>
         /// <returns><see cref="DescribeExposureTrendResponse"/></returns>
@@ -9745,7 +9850,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query the repository asset overview of images
+        /// This API is used to query the overview of image repository assets.
         /// </summary>
         /// <param name="req"><see cref="DescribeImageRegistryAssetOverviewRequest"/></param>
         /// <returns><see cref="DescribeImageRegistryAssetOverviewResponse"/></returns>
@@ -9755,7 +9860,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query the repository asset overview of images
+        /// This API is used to query the overview of image repository assets.
         /// </summary>
         /// <param name="req"><see cref="DescribeImageRegistryAssetOverviewRequest"/></param>
         /// <returns><see cref="DescribeImageRegistryAssetOverviewResponse"/></returns>
@@ -10291,7 +10396,28 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+        /// This API is used to query the automatic synchronization policy for the log storage configuration of the current group. After this feature is enabled, the log ingestion and storage configurations of the source account are automatically synchronized to existing and newly managed group member accounts.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessAutoSyncConfigResponse> DescribeLogAnalysisAccessAutoSyncConfig(DescribeLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessAutoSyncConfigResponse>(req, "DescribeLogAnalysisAccessAutoSyncConfig");
+        }
+
+        /// <summary>
+        /// This API is used to query the automatic synchronization policy for the log storage configuration of the current group. After this feature is enabled, the log ingestion and storage configurations of the source account are automatically synchronized to existing and newly managed group member accounts.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public DescribeLogAnalysisAccessAutoSyncConfigResponse DescribeLogAnalysisAccessAutoSyncConfigSync(DescribeLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessAutoSyncConfigResponse>(req, "DescribeLogAnalysisAccessAutoSyncConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of log access overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
         /// </summary>
         /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
         /// <returns><see cref="DescribeLogAnalysisAccessConfigResponse"/></returns>
@@ -10301,13 +10427,223 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+        /// This API is used to query the list of log access overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
         /// </summary>
         /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
         /// <returns><see cref="DescribeLogAnalysisAccessConfigResponse"/></returns>
         public DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfigSync(DescribeLogAnalysisAccessConfigRequest req)
         {
             return InternalRequestAsync<DescribeLogAnalysisAccessConfigResponse>(req, "DescribeLogAnalysisAccessConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the log access configurations of group members managed by an administrator. A group administrator can view the entire group, while a delegated administrator can only view the accounts under their management. Only administrators or delegated administrators can call this API; otherwise, UnauthorizedOperation is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessOrganizationRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessOrganizationResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessOrganizationResponse> DescribeLogAnalysisAccessOrganization(DescribeLogAnalysisAccessOrganizationRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessOrganizationResponse>(req, "DescribeLogAnalysisAccessOrganization");
+        }
+
+        /// <summary>
+        /// This API is used to query the log access configurations of group members managed by an administrator. A group administrator can view the entire group, while a delegated administrator can only view the accounts under their management. Only administrators or delegated administrators can call this API; otherwise, UnauthorizedOperation is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessOrganizationRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessOrganizationResponse"/></returns>
+        public DescribeLogAnalysisAccessOrganizationResponse DescribeLogAnalysisAccessOrganizationSync(DescribeLogAnalysisAccessOrganizationRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessOrganizationResponse>(req, "DescribeLogAnalysisAccessOrganization")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the managed accounts whose log ingestion configurations can be synchronized, excluding the first account in the public parameter MemberAppIDs. Group admins can view the entire group, while delegated admins can only view their managed accounts. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncListRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncListResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessSyncListResponse> DescribeLogAnalysisAccessSyncList(DescribeLogAnalysisAccessSyncListRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncListResponse>(req, "DescribeLogAnalysisAccessSyncList");
+        }
+
+        /// <summary>
+        /// This API is used to query the managed accounts whose log ingestion configurations can be synchronized, excluding the first account in the public parameter MemberAppIDs. Group admins can view the entire group, while delegated admins can only view their managed accounts. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncListRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncListResponse"/></returns>
+        public DescribeLogAnalysisAccessSyncListResponse DescribeLogAnalysisAccessSyncListSync(DescribeLogAnalysisAccessSyncListRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncListResponse>(req, "DescribeLogAnalysisAccessSyncList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the running log ingestion configuration synchronization tasks. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned. If no task is running, an empty result is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncTaskRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncTaskResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessSyncTaskResponse> DescribeLogAnalysisAccessSyncTask(DescribeLogAnalysisAccessSyncTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncTaskResponse>(req, "DescribeLogAnalysisAccessSyncTask");
+        }
+
+        /// <summary>
+        /// This API is used to query the running log ingestion configuration synchronization tasks. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned. If no task is running, an empty result is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncTaskRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncTaskResponse"/></returns>
+        public DescribeLogAnalysisAccessSyncTaskResponse DescribeLogAnalysisAccessSyncTaskSync(DescribeLogAnalysisAccessSyncTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncTaskResponse>(req, "DescribeLogAnalysisAccessSyncTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Queries CLS log delivery configurations, aggregates them by log category, with rule groups nested under categories.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCLSDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCLSDeliveryResponse"/></returns>
+        public Task<DescribeLogAnalysisCLSDeliveryResponse> DescribeLogAnalysisCLSDelivery(DescribeLogAnalysisCLSDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCLSDeliveryResponse>(req, "DescribeLogAnalysisCLSDelivery");
+        }
+
+        /// <summary>
+        /// Queries CLS log delivery configurations, aggregates them by log category, with rule groups nested under categories.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCLSDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCLSDeliveryResponse"/></returns>
+        public DescribeLogAnalysisCLSDeliveryResponse DescribeLogAnalysisCLSDeliverySync(DescribeLogAnalysisCLSDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCLSDeliveryResponse>(req, "DescribeLogAnalysisCLSDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Query log type.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCategoryTreeRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCategoryTreeResponse"/></returns>
+        public Task<DescribeLogAnalysisCategoryTreeResponse> DescribeLogAnalysisCategoryTree(DescribeLogAnalysisCategoryTreeRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCategoryTreeResponse>(req, "DescribeLogAnalysisCategoryTree");
+        }
+
+        /// <summary>
+        /// Query log type.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCategoryTreeRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCategoryTreeResponse"/></returns>
+        public DescribeLogAnalysisCategoryTreeResponse DescribeLogAnalysisCategoryTreeSync(DescribeLogAnalysisCategoryTreeRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCategoryTreeResponse>(req, "DescribeLogAnalysisCategoryTree")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query Kafka log delivery configurations.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaDeliveryResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaDeliveryResponse> DescribeLogAnalysisKafkaDelivery(DescribeLogAnalysisKafkaDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaDeliveryResponse>(req, "DescribeLogAnalysisKafkaDelivery");
+        }
+
+        /// <summary>
+        /// This API is used to query Kafka log delivery configurations.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaDeliveryResponse"/></returns>
+        public DescribeLogAnalysisKafkaDeliveryResponse DescribeLogAnalysisKafkaDeliverySync(DescribeLogAnalysisKafkaDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaDeliveryResponse>(req, "DescribeLogAnalysisKafkaDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the overall entitlement information of log analysis.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisPayInfoRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisPayInfoResponse"/></returns>
+        public Task<DescribeLogAnalysisPayInfoResponse> DescribeLogAnalysisPayInfo(DescribeLogAnalysisPayInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisPayInfoResponse>(req, "DescribeLogAnalysisPayInfo");
+        }
+
+        /// <summary>
+        /// This API is used to query the overall entitlement information of log analysis.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisPayInfoRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisPayInfoResponse"/></returns>
+        public DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfoSync(DescribeLogAnalysisPayInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisPayInfoResponse>(req, "DescribeLogAnalysisPayInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to get the SPLUNK delivery configuration (only target address configurations) of the current account and the log type switches for delivery.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSplunkDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSplunkDeliveryResponse"/></returns>
+        public Task<DescribeLogAnalysisSplunkDeliveryResponse> DescribeLogAnalysisSplunkDelivery(DescribeLogAnalysisSplunkDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSplunkDeliveryResponse>(req, "DescribeLogAnalysisSplunkDelivery");
+        }
+
+        /// <summary>
+        /// This API is used to get the SPLUNK delivery configuration (only target address configurations) of the current account and the log type switches for delivery.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSplunkDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSplunkDeliveryResponse"/></returns>
+        public DescribeLogAnalysisSplunkDeliveryResponse DescribeLogAnalysisSplunkDeliverySync(DescribeLogAnalysisSplunkDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSplunkDeliveryResponse>(req, "DescribeLogAnalysisSplunkDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of log center storage language configurations.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStorageLanguageResponse"/></returns>
+        public Task<DescribeLogAnalysisStorageLanguageResponse> DescribeLogAnalysisStorageLanguage(DescribeLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStorageLanguageResponse>(req, "DescribeLogAnalysisStorageLanguage");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of log center storage language configurations.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStorageLanguageResponse"/></returns>
+        public DescribeLogAnalysisStorageLanguageResponse DescribeLogAnalysisStorageLanguageSync(DescribeLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStorageLanguageResponse>(req, "DescribeLogAnalysisStorageLanguage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to get the region where user logs are stored.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStoreRegionResponse"/></returns>
+        public Task<DescribeLogAnalysisStoreRegionResponse> DescribeLogAnalysisStoreRegion(DescribeLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStoreRegionResponse>(req, "DescribeLogAnalysisStoreRegion");
+        }
+
+        /// <summary>
+        /// This API is used to get the region where user logs are stored.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStoreRegionResponse"/></returns>
+        public DescribeLogAnalysisStoreRegionResponse DescribeLogAnalysisStoreRegionSync(DescribeLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStoreRegionResponse>(req, "DescribeLogAnalysisStoreRegion")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10690,6 +11026,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the user quota information for network scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeNetScanQuotaInfoResponse"/></returns>
+        public Task<DescribeNetScanQuotaInfoResponse> DescribeNetScanQuotaInfo(DescribeNetScanQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanQuotaInfoResponse>(req, "DescribeNetScanQuotaInfo");
+        }
+
+        /// <summary>
+        /// This API is used to query the user quota information for network scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeNetScanQuotaInfoResponse"/></returns>
+        public DescribeNetScanQuotaInfoResponse DescribeNetScanQuotaInfoSync(DescribeNetScanQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanQuotaInfoResponse>(req, "DescribeNetScanQuotaInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the details of a single vulnerability risk.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanVulRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeNetScanVulRiskDetailResponse"/></returns>
+        public Task<DescribeNetScanVulRiskDetailResponse> DescribeNetScanVulRiskDetail(DescribeNetScanVulRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanVulRiskDetailResponse>(req, "DescribeNetScanVulRiskDetail");
+        }
+
+        /// <summary>
+        /// This API is used to query the details of a single vulnerability risk.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanVulRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeNetScanVulRiskDetailResponse"/></returns>
+        public DescribeNetScanVulRiskDetailResponse DescribeNetScanVulRiskDetailSync(DescribeNetScanVulRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanVulRiskDetailResponse>(req, "DescribeNetScanVulRiskDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Query client offline duration
         /// </summary>
         /// <param name="req"><see cref="DescribeNotifyAgentOfflineDurationRequest"/></param>
@@ -10791,6 +11169,43 @@ namespace TencentCloud.Csip.V20221121
         public DescribeNotifySettingAlertResponse DescribeNotifySettingAlertSync(DescribeNotifySettingAlertRequest req)
         {
             return InternalRequestAsync<DescribeNotifySettingAlertResponse>(req, "DescribeNotifySettingAlert")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the automatic sharing configuration of the group to which the current account belongs. It is used to display the "Group Auto Sharing" configuration dialog.
+        /// 
+        /// This API is used to return the auto sharing switch, the order account used as the sharing source, the shared account scope, and the enabling status of the unified sharing module and the list of optional order accounts. To query the quota value and sharing relationships of shared quotas, call DescribeShareQuotaInfo.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a permission error is returned. If the current account has not joined any group, a parameter error is returned.
+        /// 2. The group to which the configuration belongs is located by the currently logged-in account, so there is no need to pass in a member.
+        /// 3. If no configuration has been saved, no error is reported. The disabled status and the default configuration with the current account as the order account are returned. The query does not create a configuration record.
+        /// 4. If the saved order account leaves the group or is no longer an administrator, OwnerInvalidReason returns the reason for the invalidity. Auto sharing is suspended, and the original configuration is still displayed. You need to select an order account again and save the configuration.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="DescribeOrganizationAutoShareConfigResponse"/></returns>
+        public Task<DescribeOrganizationAutoShareConfigResponse> DescribeOrganizationAutoShareConfig(DescribeOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeOrganizationAutoShareConfigResponse>(req, "DescribeOrganizationAutoShareConfig");
+        }
+
+        /// <summary>
+        /// This API is used to query the automatic sharing configuration of the group to which the current account belongs. It is used to display the "Group Auto Sharing" configuration dialog.
+        /// 
+        /// This API is used to return the auto sharing switch, the order account used as the sharing source, the shared account scope, and the enabling status of the unified sharing module and the list of optional order accounts. To query the quota value and sharing relationships of shared quotas, call DescribeShareQuotaInfo.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a permission error is returned. If the current account has not joined any group, a parameter error is returned.
+        /// 2. The group to which the configuration belongs is located by the currently logged-in account, so there is no need to pass in a member.
+        /// 3. If no configuration has been saved, no error is reported. The disabled status and the default configuration with the current account as the order account are returned. The query does not create a configuration record.
+        /// 4. If the saved order account leaves the group or is no longer an administrator, OwnerInvalidReason returns the reason for the invalidity. Auto sharing is suspended, and the original configuration is still displayed. You need to select an order account again and save the configuration.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="DescribeOrganizationAutoShareConfigResponse"/></returns>
+        public DescribeOrganizationAutoShareConfigResponse DescribeOrganizationAutoShareConfigSync(DescribeOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeOrganizationAutoShareConfigResponse>(req, "DescribeOrganizationAutoShareConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11488,6 +11903,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the custom threshold form of risk rules and the current configuration of the selected account.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="DescribeRiskRuleParamsResponse"/></returns>
+        public Task<DescribeRiskRuleParamsResponse> DescribeRiskRuleParams(DescribeRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskRuleParamsResponse>(req, "DescribeRiskRuleParams");
+        }
+
+        /// <summary>
+        /// This API is used to query the custom threshold form of risk rules and the current configuration of the selected account.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="DescribeRiskRuleParamsResponse"/></returns>
+        public DescribeRiskRuleParamsResponse DescribeRiskRuleParamsSync(DescribeRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskRuleParamsResponse>(req, "DescribeRiskRuleParams")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Illustrative example of the advanced configuration risk rule list
         /// </summary>
         /// <param name="req"><see cref="DescribeRiskRulesRequest"/></param>
@@ -11929,6 +12365,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to obtain the information of a task with a specified scan task ID.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeScanTaskStatusRequest"/></param>
+        /// <returns><see cref="DescribeScanTaskStatusResponse"/></returns>
+        public Task<DescribeScanTaskStatusResponse> DescribeScanTaskStatus(DescribeScanTaskStatusRequest req)
+        {
+            return InternalRequestAsync<DescribeScanTaskStatusResponse>(req, "DescribeScanTaskStatus");
+        }
+
+        /// <summary>
+        /// This API is used to obtain the information of a task with a specified scan task ID.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeScanTaskStatusRequest"/></param>
+        /// <returns><see cref="DescribeScanTaskStatusResponse"/></returns>
+        public DescribeScanTaskStatusResponse DescribeScanTaskStatusSync(DescribeScanTaskStatusRequest req)
+        {
+            return InternalRequestAsync<DescribeScanTaskStatusResponse>(req, "DescribeScanTaskStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Query the list of custom domain name endpoints for Tencent Cloud SCF
         /// </summary>
         /// <param name="req"><see cref="DescribeScfCustomDomainEndpointsRequest"/></param>
@@ -11967,6 +12424,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeSearchBugInfoResponse DescribeSearchBugInfoSync(DescribeSearchBugInfoRequest req)
         {
             return InternalRequestAsync<DescribeSearchBugInfoResponse>(req, "DescribeSearchBugInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of CVM instance IDs bound to a security group by security group ID. It is used for the "Associated Instances" scenario in security group details. Only Tencent Cloud is supported. The results are filtered by the visible scope of the current account (including group account members), and a maximum of 2,000 instance IDs can be returned at a time.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSecurityGroupBindCVMsRequest"/></param>
+        /// <returns><see cref="DescribeSecurityGroupBindCVMsResponse"/></returns>
+        public Task<DescribeSecurityGroupBindCVMsResponse> DescribeSecurityGroupBindCVMs(DescribeSecurityGroupBindCVMsRequest req)
+        {
+            return InternalRequestAsync<DescribeSecurityGroupBindCVMsResponse>(req, "DescribeSecurityGroupBindCVMs");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of CVM instance IDs bound to a security group by security group ID. It is used for the "Associated Instances" scenario in security group details. Only Tencent Cloud is supported. The results are filtered by the visible scope of the current account (including group account members), and a maximum of 2,000 instance IDs can be returned at a time.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSecurityGroupBindCVMsRequest"/></param>
+        /// <returns><see cref="DescribeSecurityGroupBindCVMsResponse"/></returns>
+        public DescribeSecurityGroupBindCVMsResponse DescribeSecurityGroupBindCVMsSync(DescribeSecurityGroupBindCVMsRequest req)
+        {
+            return InternalRequestAsync<DescribeSecurityGroupBindCVMsResponse>(req, "DescribeSecurityGroupBindCVMs")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12517,6 +12995,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to get account security lake information.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserSecurityLakeInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserSecurityLakeInfoListResponse"/></returns>
+        public Task<DescribeUserSecurityLakeInfoListResponse> DescribeUserSecurityLakeInfoList(DescribeUserSecurityLakeInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserSecurityLakeInfoListResponse>(req, "DescribeUserSecurityLakeInfoList");
+        }
+
+        /// <summary>
+        /// This API is used to get account security lake information.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserSecurityLakeInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserSecurityLakeInfoListResponse"/></returns>
+        public DescribeUserSecurityLakeInfoListResponse DescribeUserSecurityLakeInfoListSync(DescribeUserSecurityLakeInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserSecurityLakeInfoListResponse>(req, "DescribeUserSecurityLakeInfoList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Vulnerability list in the risk center of the new security center
         /// </summary>
         /// <param name="req"><see cref="DescribeVULListRequest"/></param>
@@ -12681,6 +13180,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeVulFixRecommendListResponse DescribeVulFixRecommendListSync(DescribeVulFixRecommendListRequest req)
         {
             return InternalRequestAsync<DescribeVulFixRecommendListResponse>(req, "DescribeVulFixRecommendList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to check the snapshot package capability of the selected LH instances, the shared snapshot quota of the primary account, and recently reusable snapshots before submitting a vulnerability fix task. Snapshot quantity quota check is not performed for CVM.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixSnapshotPreCheckRequest"/></param>
+        /// <returns><see cref="DescribeVulFixSnapshotPreCheckResponse"/></returns>
+        public Task<DescribeVulFixSnapshotPreCheckResponse> DescribeVulFixSnapshotPreCheck(DescribeVulFixSnapshotPreCheckRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixSnapshotPreCheckResponse>(req, "DescribeVulFixSnapshotPreCheck");
+        }
+
+        /// <summary>
+        /// This API is used to check the snapshot package capability of the selected LH instances, the shared snapshot quota of the primary account, and recently reusable snapshots before submitting a vulnerability fix task. Snapshot quantity quota check is not performed for CVM.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixSnapshotPreCheckRequest"/></param>
+        /// <returns><see cref="DescribeVulFixSnapshotPreCheckResponse"/></returns>
+        public DescribeVulFixSnapshotPreCheckResponse DescribeVulFixSnapshotPreCheckSync(DescribeVulFixSnapshotPreCheckRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixSnapshotPreCheckResponse>(req, "DescribeVulFixSnapshotPreCheck")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12937,7 +13457,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query vulnerability scan settings.
+        /// This API is used to obtain vulnerability scans (periodic scan).
         /// </summary>
         /// <param name="req"><see cref="DescribeVulScanPeriodicRequest"/></param>
         /// <returns><see cref="DescribeVulScanPeriodicResponse"/></returns>
@@ -12947,7 +13467,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query vulnerability scan settings.
+        /// This API is used to obtain vulnerability scans (periodic scan).
         /// </summary>
         /// <param name="req"><see cref="DescribeVulScanPeriodicRequest"/></param>
         /// <returns><see cref="DescribeVulScanPeriodicResponse"/></returns>
@@ -13381,6 +13901,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify custom parameters and machine ownership in two modes as needed. A maximum of 3,000 instances are allowed after deduplication of the four groups of instance IDs.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="ModifyAgentRunModePolicyResponse"/></returns>
+        public Task<ModifyAgentRunModePolicyResponse> ModifyAgentRunModePolicy(ModifyAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentRunModePolicyResponse>(req, "ModifyAgentRunModePolicy");
+        }
+
+        /// <summary>
+        /// This API is used to modify custom parameters and machine ownership in two modes as needed. A maximum of 3,000 instances are allowed after deduplication of the four groups of instance IDs.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="ModifyAgentRunModePolicyResponse"/></returns>
+        public ModifyAgentRunModePolicyResponse ModifyAgentRunModePolicySync(ModifyAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentRunModePolicyResponse>(req, "ModifyAgentRunModePolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Modify the client running policy group. This API is used to set custom policies and associate machine lists.
         /// </summary>
         /// <param name="req"><see cref="ModifyAgentRunPolicyRequest"/></param>
@@ -13398,6 +13939,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyAgentRunPolicyResponse ModifyAgentRunPolicySync(ModifyAgentRunPolicyRequest req)
         {
             return InternalRequestAsync<ModifyAgentRunPolicyResponse>(req, "ModifyAgentRunPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the CSC standalone client configuration and log collection asset scope as needed. It is used together with DescribeAgentSecurityConfig.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="ModifyAgentSecurityConfigResponse"/></returns>
+        public Task<ModifyAgentSecurityConfigResponse> ModifyAgentSecurityConfig(ModifyAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentSecurityConfigResponse>(req, "ModifyAgentSecurityConfig");
+        }
+
+        /// <summary>
+        /// This API is used to modify the CSC standalone client configuration and log collection asset scope as needed. It is used together with DescribeAgentSecurityConfig.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="ModifyAgentSecurityConfigResponse"/></returns>
+        public ModifyAgentSecurityConfigResponse ModifyAgentSecurityConfigSync(ModifyAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentSecurityConfigResponse>(req, "ModifyAgentSecurityConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -14956,7 +15518,28 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to modify the log ingestion overview information.
+        /// This API is used to enable, modify, or disable the automatic synchronization policy for the current group's log storage configuration. After it is enabled, in addition to synchronizing the current eligible member accounts, the configuration of the source account will also be automatically synchronized by scheduled background tasks for accounts newly added to the group. To disable it, you only need to pass in Enabled=false.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisAccessAutoSyncConfigResponse> ModifyLogAnalysisAccessAutoSyncConfig(ModifyLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessAutoSyncConfigResponse>(req, "ModifyLogAnalysisAccessAutoSyncConfig");
+        }
+
+        /// <summary>
+        /// This API is used to enable, modify, or disable the automatic synchronization policy for the current group's log storage configuration. After it is enabled, in addition to synchronizing the current eligible member accounts, the configuration of the source account will also be automatically synchronized by scheduled background tasks for accounts newly added to the group. To disable it, you only need to pass in Enabled=false.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public ModifyLogAnalysisAccessAutoSyncConfigResponse ModifyLogAnalysisAccessAutoSyncConfigSync(ModifyLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessAutoSyncConfigResponse>(req, "ModifyLogAnalysisAccessAutoSyncConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify log access overview information.
         /// </summary>
         /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
         /// <returns><see cref="ModifyLogAnalysisAccessConfigResponse"/></returns>
@@ -14966,13 +15549,34 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to modify the log ingestion overview information.
+        /// This API is used to modify log access overview information.
         /// </summary>
         /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
         /// <returns><see cref="ModifyLogAnalysisAccessConfigResponse"/></returns>
         public ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfigSync(ModifyLogAnalysisAccessConfigRequest req)
         {
             return InternalRequestAsync<ModifyLogAnalysisAccessConfigResponse>(req, "ModifyLogAnalysisAccessConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to save CLS access configurations and only writes the access account. If not accessed, an access configuration is created for the current user (first-time access). If already accessed, member_appids is updated.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisCLSDeliveryConfigResponse> ModifyLogAnalysisCLSDeliveryConfig(ModifyLogAnalysisCLSDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryConfigResponse>(req, "ModifyLogAnalysisCLSDeliveryConfig");
+        }
+
+        /// <summary>
+        /// This API is used to save CLS access configurations and only writes the access account. If not accessed, an access configuration is created for the current user (first-time access). If already accessed, member_appids is updated.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryConfigResponse"/></returns>
+        public ModifyLogAnalysisCLSDeliveryConfigResponse ModifyLogAnalysisCLSDeliveryConfigSync(ModifyLogAnalysisCLSDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryConfigResponse>(req, "ModifyLogAnalysisCLSDeliveryConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -14994,6 +15598,90 @@ namespace TencentCloud.Csip.V20221121
         public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetailSync(ModifyLogAnalysisCLSDeliveryDetailRequest req)
         {
             return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to save Kafka access configurations and delivery rules.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisKafkaDeliveryConfigResponse> ModifyLogAnalysisKafkaDeliveryConfig(ModifyLogAnalysisKafkaDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryConfigResponse>(req, "ModifyLogAnalysisKafkaDeliveryConfig");
+        }
+
+        /// <summary>
+        /// This API is used to save Kafka access configurations and delivery rules.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryConfigResponse"/></returns>
+        public ModifyLogAnalysisKafkaDeliveryConfigResponse ModifyLogAnalysisKafkaDeliveryConfigSync(ModifyLogAnalysisKafkaDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryConfigResponse>(req, "ModifyLogAnalysisKafkaDeliveryConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to save Kafka delivery rules.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryDetailResponse"/></returns>
+        public Task<ModifyLogAnalysisKafkaDeliveryDetailResponse> ModifyLogAnalysisKafkaDeliveryDetail(ModifyLogAnalysisKafkaDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryDetailResponse>(req, "ModifyLogAnalysisKafkaDeliveryDetail");
+        }
+
+        /// <summary>
+        /// This API is used to save Kafka delivery rules.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryDetailResponse"/></returns>
+        public ModifyLogAnalysisKafkaDeliveryDetailResponse ModifyLogAnalysisKafkaDeliveryDetailSync(ModifyLogAnalysisKafkaDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryDetailResponse>(req, "ModifyLogAnalysisKafkaDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to save the SPLUNK delivery configuration.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisSplunkDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisSplunkDeliveryConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisSplunkDeliveryConfigResponse> ModifyLogAnalysisSplunkDeliveryConfig(ModifyLogAnalysisSplunkDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisSplunkDeliveryConfigResponse>(req, "ModifyLogAnalysisSplunkDeliveryConfig");
+        }
+
+        /// <summary>
+        /// This API is used to save the SPLUNK delivery configuration.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisSplunkDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisSplunkDeliveryConfigResponse"/></returns>
+        public ModifyLogAnalysisSplunkDeliveryConfigResponse ModifyLogAnalysisSplunkDeliveryConfigSync(ModifyLogAnalysisSplunkDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisSplunkDeliveryConfigResponse>(req, "ModifyLogAnalysisSplunkDeliveryConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the storage language configuration of the log center.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStorageLanguageResponse"/></returns>
+        public Task<ModifyLogAnalysisStorageLanguageResponse> ModifyLogAnalysisStorageLanguage(ModifyLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStorageLanguageResponse>(req, "ModifyLogAnalysisStorageLanguage");
+        }
+
+        /// <summary>
+        /// This API is used to modify the storage language configuration of the log center.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStorageLanguageResponse"/></returns>
+        public ModifyLogAnalysisStorageLanguageResponse ModifyLogAnalysisStorageLanguageSync(ModifyLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStorageLanguageResponse>(req, "ModifyLogAnalysisStorageLanguage")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15376,6 +16064,51 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to save the auto-sharing configuration of the group to which the current account belongs. It is used to submit the "Group Auto-Sharing" configuration dialog.
+        /// 
+        /// After it is enabled or modified, the backend automatically shares the module quota of the specified order account with group member accounts within the scope based on the configuration. Disabling it only stops subsequent auto-sharing and does not revoke the sharing that has already been generated.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, an operation permission error is returned. If the current account has not joined any group, a parameter error is returned.
+        /// 2. The group to which the configuration belongs is located by the currently logged-in account, and no member needs to be passed in.
+        /// 3. When disabling, only pass in Enabled=false. The saved sharing scope and module configuration are retained. Repeated disabling returns success.
+        /// 4. When enabling or modifying, OwnerAppID must be the administrator or delegated administrator account of the current group and must be able to manage all group members. A delegated administrator who can only manage some members will receive an operation permission error. When AccountScope is ALL, it is shared with all group accounts. When AccountScope is ADMIN, it is shared only with administrators and delegated administrators.
+        /// 5. If the submitted configuration is exactly the same as the saved configuration, it is not saved again and success is returned directly. Modified configurations take effect as a whole based on the submitted content and do not retroactively process sharing that has already been generated.
+        /// 6. If the configuration of the same group is modified by multiple administrators at the same time, a request submitted later may fail because the configuration has already been modified by another administrator. Query the configuration again before resubmitting.
+        /// 7. A successful save only indicates that the configuration has been saved. Auto-sharing is executed step by step based on the configuration. Call DescribeOrganizationAutoShareConfig again to confirm the latest configuration.
+        /// 8. Only the unified sharing modules mentioned above are supported. COS_AUDIT is not supported. If the request contains unsupported modules, a parameter error is returned for the entire request and no configuration is saved. To share COS audit, use the ModifyCosAuditMonitorAccount API.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="ModifyOrganizationAutoShareConfigResponse"/></returns>
+        public Task<ModifyOrganizationAutoShareConfigResponse> ModifyOrganizationAutoShareConfig(ModifyOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyOrganizationAutoShareConfigResponse>(req, "ModifyOrganizationAutoShareConfig");
+        }
+
+        /// <summary>
+        /// This API is used to save the auto-sharing configuration of the group to which the current account belongs. It is used to submit the "Group Auto-Sharing" configuration dialog.
+        /// 
+        /// After it is enabled or modified, the backend automatically shares the module quota of the specified order account with group member accounts within the scope based on the configuration. Disabling it only stops subsequent auto-sharing and does not revoke the sharing that has already been generated.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, an operation permission error is returned. If the current account has not joined any group, a parameter error is returned.
+        /// 2. The group to which the configuration belongs is located by the currently logged-in account, and no member needs to be passed in.
+        /// 3. When disabling, only pass in Enabled=false. The saved sharing scope and module configuration are retained. Repeated disabling returns success.
+        /// 4. When enabling or modifying, OwnerAppID must be the administrator or delegated administrator account of the current group and must be able to manage all group members. A delegated administrator who can only manage some members will receive an operation permission error. When AccountScope is ALL, it is shared with all group accounts. When AccountScope is ADMIN, it is shared only with administrators and delegated administrators.
+        /// 5. If the submitted configuration is exactly the same as the saved configuration, it is not saved again and success is returned directly. Modified configurations take effect as a whole based on the submitted content and do not retroactively process sharing that has already been generated.
+        /// 6. If the configuration of the same group is modified by multiple administrators at the same time, a request submitted later may fail because the configuration has already been modified by another administrator. Query the configuration again before resubmitting.
+        /// 7. A successful save only indicates that the configuration has been saved. Auto-sharing is executed step by step based on the configuration. Call DescribeOrganizationAutoShareConfig again to confirm the latest configuration.
+        /// 8. Only the unified sharing modules mentioned above are supported. COS_AUDIT is not supported. If the request contains unsupported modules, a parameter error is returned for the entire request and no configuration is saved. To share COS audit, use the ModifyCosAuditMonitorAccount API.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="ModifyOrganizationAutoShareConfigResponse"/></returns>
+        public ModifyOrganizationAutoShareConfigResponse ModifyOrganizationAutoShareConfigSync(ModifyOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyOrganizationAutoShareConfigResponse>(req, "ModifyOrganizationAutoShareConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Modify the auto-scaling configuration (multi-module and expandable; only the CWP module is available in the current period).
         /// 
         /// Auto-scaling is an external user-oriented concept equivalent to automatic purchase (auto_repurchase) at the underlying layer: when an account has new assets, the desired authorization is automatically purchased.
@@ -15541,6 +16274,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify custom thresholds for risk rules.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="ModifyRiskRuleParamsResponse"/></returns>
+        public Task<ModifyRiskRuleParamsResponse> ModifyRiskRuleParams(ModifyRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskRuleParamsResponse>(req, "ModifyRiskRuleParams");
+        }
+
+        /// <summary>
+        /// This API is used to modify custom thresholds for risk rules.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="ModifyRiskRuleParamsResponse"/></returns>
+        public ModifyRiskRuleParamsResponse ModifyRiskRuleParamsSync(ModifyRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskRuleParamsResponse>(req, "ModifyRiskRuleParams")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Update the periodic scanning plan
         /// </summary>
         /// <param name="req"><see cref="ModifyRiskScanCronConfigRequest"/></param>
@@ -15621,6 +16375,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifySandboxAlertStatusResponse ModifySandboxAlertStatusSync(ModifySandboxAlertStatusRequest req)
         {
             return InternalRequestAsync<ModifySandboxAlertStatusResponse>(req, "ModifySandboxAlertStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to batch set the sandbox hook auto-injection switch for host AI Agents, controlling whether the policy delivers the configuration for enabling hooks.
+        /// </summary>
+        /// <param name="req"><see cref="ModifySandboxAutoHookSwitchRequest"/></param>
+        /// <returns><see cref="ModifySandboxAutoHookSwitchResponse"/></returns>
+        public Task<ModifySandboxAutoHookSwitchResponse> ModifySandboxAutoHookSwitch(ModifySandboxAutoHookSwitchRequest req)
+        {
+            return InternalRequestAsync<ModifySandboxAutoHookSwitchResponse>(req, "ModifySandboxAutoHookSwitch");
+        }
+
+        /// <summary>
+        /// This API is used to batch set the sandbox hook auto-injection switch for host AI Agents, controlling whether the policy delivers the configuration for enabling hooks.
+        /// </summary>
+        /// <param name="req"><see cref="ModifySandboxAutoHookSwitchRequest"/></param>
+        /// <returns><see cref="ModifySandboxAutoHookSwitchResponse"/></returns>
+        public ModifySandboxAutoHookSwitchResponse ModifySandboxAutoHookSwitchSync(ModifySandboxAutoHookSwitchRequest req)
+        {
+            return InternalRequestAsync<ModifySandboxAutoHookSwitchResponse>(req, "ModifySandboxAutoHookSwitch")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15877,7 +16652,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to modify vulnerability scanning (period scanning).
+        /// This API is used to modify vulnerability scanning (periodic scan).
         /// </summary>
         /// <param name="req"><see cref="ModifyVulScanPeriodicRequest"/></param>
         /// <returns><see cref="ModifyVulScanPeriodicResponse"/></returns>
@@ -15887,7 +16662,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to modify vulnerability scanning (period scanning).
+        /// This API is used to modify vulnerability scanning (periodic scan).
         /// </summary>
         /// <param name="req"><see cref="ModifyVulScanPeriodicRequest"/></param>
         /// <returns><see cref="ModifyVulScanPeriodicResponse"/></returns>
@@ -16545,6 +17320,27 @@ namespace TencentCloud.Csip.V20221121
         public SyncImageRegistryResponse SyncImageRegistrySync(SyncImageRegistryRequest req)
         {
             return InternalRequestAsync<SyncImageRegistryResponse>(req, "SyncImageRegistry")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to synchronize log ingestion configurations.
+        /// </summary>
+        /// <param name="req"><see cref="SyncLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="SyncLogAnalysisAccessConfigResponse"/></returns>
+        public Task<SyncLogAnalysisAccessConfigResponse> SyncLogAnalysisAccessConfig(SyncLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<SyncLogAnalysisAccessConfigResponse>(req, "SyncLogAnalysisAccessConfig");
+        }
+
+        /// <summary>
+        /// This API is used to synchronize log ingestion configurations.
+        /// </summary>
+        /// <param name="req"><see cref="SyncLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="SyncLogAnalysisAccessConfigResponse"/></returns>
+        public SyncLogAnalysisAccessConfigResponse SyncLogAnalysisAccessConfigSync(SyncLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<SyncLogAnalysisAccessConfigResponse>(req, "SyncLogAnalysisAccessConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

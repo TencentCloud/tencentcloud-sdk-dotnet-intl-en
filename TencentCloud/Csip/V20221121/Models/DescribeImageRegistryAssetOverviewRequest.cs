@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Group account member id</p>
+        /// <p>Member id of the organization account</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }

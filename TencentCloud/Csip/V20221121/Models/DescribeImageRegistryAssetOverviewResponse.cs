@@ -23,31 +23,31 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Total number of images</p>
+        /// <p>Total number of images.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
-        /// <p>Scanned image count</p>
+        /// <p>Number of scanned images.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageScannedCnt")]
         public ulong? ImageScannedCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of components</p>
+        /// <p>Number of components.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ComponentCnt")]
         public ulong? ComponentCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of vulnerabilities</p>
+        /// <p>Number of vulnerabilities.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulCnt")]
         public ulong? VulCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of trojans</p>
+        /// <p>Number of trojans.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
@@ -59,67 +59,67 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? SensitiveCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of scheduled scan configurations</p>
+        /// <p>Number of scheduled scan configurations.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimedScanTaskConfigCnt")]
         public ulong? TimedScanTaskConfigCnt{ get; set; }
 
         /// <summary>
-        /// <p>Total quota</p>
+        /// <p>Total quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
-        /// <p>Used quota</p>
+        /// <p>Used quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UsedQuota")]
         public ulong? UsedQuota{ get; set; }
 
         /// <summary>
-        /// <p>Remaining quota</p>
+        /// <p>Remaining quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RemainingQuota")]
         public ulong? RemainingQuota{ get; set; }
 
         /// <summary>
-        /// <p>Trial use quota</p>
+        /// <p>Trial quota.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrialQuota")]
         public ulong? TrialQuota{ get; set; }
 
         /// <summary>
-        /// <p>Number of risky images</p>
+        /// <p>Number of images at risk.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiskImageCnt")]
         public ulong? RiskImageCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of CICD images</p>
+        /// <p>Number of CICD images.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CICDImageCnt")]
         public ulong? CICDImageCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of scanned CICD images</p>
+        /// <p>Number of scanned CICD images.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CICDImageScannedCnt")]
         public ulong? CICDImageScannedCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of risky CICD images</p>
+        /// <p>Number of CICD images at risk.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiskCICDImageCnt")]
         public ulong? RiskCICDImageCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of sensitive files</p>
+        /// <p>Number of sensitive files.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecretFileCnt")]
         public ulong? SecretFileCnt{ get; set; }
 
         /// <summary>
-        /// <p>Number of build risks</p>
+        /// <p>Number of build risks.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BuildRiskCnt")]
         public ulong? BuildRiskCnt{ get; set; }

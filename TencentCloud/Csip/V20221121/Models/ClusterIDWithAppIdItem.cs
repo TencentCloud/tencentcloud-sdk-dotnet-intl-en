@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Cluster ID
+        /// Cluster ID.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
-        /// AppId of the cluster
+        /// AppId of the cluster.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Sqlserver.V20180328
 
        private const string endpoint = "sqlserver.intl.tencentcloudapi.com";
        private const string version = "2018-03-28";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1451";
 
         /// <summary>
         /// Client constructor.
@@ -2724,6 +2724,27 @@ namespace TencentCloud.Sqlserver.V20180328
         }
 
         /// <summary>
+        /// This API is used to pause instances (single/batch combined, pause billing + disconnect traffic + shut down CVM + HA exclusion).
+        /// </summary>
+        /// <param name="req"><see cref="PauseDBInstanceRequest"/></param>
+        /// <returns><see cref="PauseDBInstanceResponse"/></returns>
+        public Task<PauseDBInstanceResponse> PauseDBInstance(PauseDBInstanceRequest req)
+        {
+            return InternalRequestAsync<PauseDBInstanceResponse>(req, "PauseDBInstance");
+        }
+
+        /// <summary>
+        /// This API is used to pause instances (single/batch combined, pause billing + disconnect traffic + shut down CVM + HA exclusion).
+        /// </summary>
+        /// <param name="req"><see cref="PauseDBInstanceRequest"/></param>
+        /// <returns><see cref="PauseDBInstanceResponse"/></returns>
+        public PauseDBInstanceResponse PauseDBInstanceSync(PauseDBInstanceRequest req)
+        {
+            return InternalRequestAsync<PauseDBInstanceResponse>(req, "PauseDBInstance")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the progress of the migration verification task, inquiry of migration check task progress, applicable to the migration method where the migration source type is TencentDB for SQL Server.
         /// </summary>
         /// <param name="req"><see cref="QueryMigrationCheckProcessRequest"/></param>
@@ -2972,6 +2993,27 @@ namespace TencentCloud.Sqlserver.V20180328
         public StartBackupMigrationResponse StartBackupMigrationSync(StartBackupMigrationRequest req)
         {
             return InternalRequestAsync<StartBackupMigrationResponse>(req, "StartBackupMigration")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to start an instance (single instance, resume billing + resume traffic + power on CVM + resume HA probing).
+        /// </summary>
+        /// <param name="req"><see cref="StartDBInstanceRequest"/></param>
+        /// <returns><see cref="StartDBInstanceResponse"/></returns>
+        public Task<StartDBInstanceResponse> StartDBInstance(StartDBInstanceRequest req)
+        {
+            return InternalRequestAsync<StartDBInstanceResponse>(req, "StartDBInstance");
+        }
+
+        /// <summary>
+        /// This API is used to start an instance (single instance, resume billing + resume traffic + power on CVM + resume HA probing).
+        /// </summary>
+        /// <param name="req"><see cref="StartDBInstanceRequest"/></param>
+        /// <returns><see cref="StartDBInstanceResponse"/></returns>
+        public StartDBInstanceResponse StartDBInstanceSync(StartDBInstanceRequest req)
+        {
+            return InternalRequestAsync<StartDBInstanceResponse>(req, "StartDBInstance")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -29,19 +29,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the AI scheduled task it belongs to.</p>
+        /// <p>ID of the associated AI scheduled task.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the trigger that triggers the task.</p>
+        /// <p>ID of the trigger that triggered this task.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
         /// <summary>
-        /// <p>Unique conversation ID of the Agent call.</p>
+        /// <p>Unique session ID for the Agent call.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
@@ -53,37 +53,37 @@ namespace TencentCloud.Csip.V20221121.Models
         public long? Status{ get; set; }
 
         /// <summary>
-        /// <p>Agent output result or error detail.</p>
+        /// <p>Agent output or error details.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
-        /// <p>Planned trigger time, Unix millisecond timestamp.</p>
+        /// <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public long? ScheduledTime{ get; set; }
 
         /// <summary>
-        /// <p>Actual start execution time, Unix millisecond timestamp.</p>
+        /// <p>Actual start time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
-        /// <p>Execution completion time, Unix millisecond timestamp.</p>
+        /// <p>Completion time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Creation time, Unix millisecond timestamp.</p>
+        /// <p>Creation time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
-        /// <p>Update time, Unix millisecond timestamp.</p>
+        /// <p>Update time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
@@ -99,6 +99,12 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
+
+        /// <summary>
+        /// <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
+        public string ScheduleType{ get; set; }
 
 
         /// <summary>
@@ -119,6 +125,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "TaskName", this.TaskName);
             this.SetParamSimple(map, prefix + "Prompts", this.Prompts);
+            this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
         }
     }
 }

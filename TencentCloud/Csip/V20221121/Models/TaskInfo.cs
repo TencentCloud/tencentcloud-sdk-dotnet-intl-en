@@ -23,28 +23,40 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Scan time
+        /// <p>Detection time</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
-        /// Task ID.
+        /// <p>Task ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
-        /// Task status.
+        /// <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// Task progress
+        /// <p>Task progress</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
+
+        /// <summary>
+        /// <p>Total number of subtasks</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubTaskTotal")]
+        public ulong? SubTaskTotal{ get; set; }
+
+        /// <summary>
+        /// <p>Number of completed subtasks</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubTaskFinished")]
+        public ulong? SubTaskFinished{ get; set; }
 
 
         /// <summary>
@@ -56,6 +68,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "TaskID", this.TaskID);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "Progress", this.Progress);
+            this.SetParamSimple(map, prefix + "SubTaskTotal", this.SubTaskTotal);
+            this.SetParamSimple(map, prefix + "SubTaskFinished", this.SubTaskFinished);
         }
     }
 }

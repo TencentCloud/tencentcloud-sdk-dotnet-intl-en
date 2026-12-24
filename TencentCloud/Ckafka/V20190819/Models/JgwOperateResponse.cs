@@ -35,8 +35,7 @@ namespace TencentCloud.Ckafka.V20190819.Models
         public string ReturnMessage{ get; set; }
 
         /// <summary>
-        /// <p>The Data returned by the operation may include flowId.</p>
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// <p>Data returned by the operation, which may contain flowId and other fields</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public OperateResponseData Data{ get; set; }

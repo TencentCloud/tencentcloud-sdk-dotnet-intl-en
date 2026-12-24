@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+        /// <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
         /// <summary>
-        /// <p>Pagination offset. Default: 0.</p>
+        /// <p>Pagination offset. Default value: 0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Page size. Default: 20. Maximum: 100.</p>
+        /// <p>Pagination size. Default value: 20. Maximum value: 100.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }

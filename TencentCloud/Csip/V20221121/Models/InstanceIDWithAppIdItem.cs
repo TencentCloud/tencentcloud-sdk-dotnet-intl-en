@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// AppId of the machine
+        /// AppId of the machine.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }

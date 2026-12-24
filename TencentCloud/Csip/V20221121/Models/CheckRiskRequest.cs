@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Risk ID
+        /// <p>Risk ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiskDetailId")]
         public ulong? RiskDetailId{ get; set; }

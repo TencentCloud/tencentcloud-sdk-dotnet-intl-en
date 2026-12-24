@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Alarm table id</p>
+        /// <p>Alarm table id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
@@ -35,19 +35,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// <p>Alarm ID</p>
+        /// <p>Alarm ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
-        /// <p>Major category of alarm</p>
+        /// <p>Alarm category.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertCategory")]
         public string AlertCategory{ get; set; }
 
         /// <summary>
-        /// <p>Alarm subcategory</p>
+        /// <p>Alarm subcategory.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertSubType")]
         public string AlertSubType{ get; set; }
@@ -59,7 +59,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// <p>Policy type</p>
+        /// <p>Policy type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
@@ -71,19 +71,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Level{ get; set; }
 
         /// <summary>
-        /// <p>Alarm status</p>
+        /// <p>Alarm status.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Attack phase</p>
+        /// <p>Attack phase.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
-        /// <p>Detection mode</p>
+        /// <p>Detection mode.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DetectMode")]
         public string DetectMode{ get; set; }
@@ -101,19 +101,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Quuid{ get; set; }
 
         /// <summary>
-        /// <p>Whether to pay</p>
+        /// <p>Whether it is paid.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public long? IsProVersion{ get; set; }
 
         /// <summary>
-        /// <p>Alarm source</p>
+        /// <p>Alarm source.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertSource")]
         public string AlertSource{ get; set; }
 
         /// <summary>
-        /// <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+        /// <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
@@ -143,13 +143,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public long? EventCount{ get; set; }
 
         /// <summary>
-        /// <p>Initial discovery time</p>
+        /// <p>Initial discovery time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FirstDetectTime")]
         public string FirstDetectTime{ get; set; }
 
         /// <summary>
-        /// <p>Most recent discovery time</p>
+        /// <p>Latest discovery time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LatestDetectTime")]
         public string LatestDetectTime{ get; set; }
@@ -161,19 +161,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string RuleName{ get; set; }
 
         /// <summary>
-        /// <p>Policy type</p>
+        /// <p>Policy type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
-        /// <p>Instance name</p>
+        /// <p>Instance name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// <p>Public IP</p>
+        /// <p>Public IP address.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
@@ -185,7 +185,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string PrivateIp{ get; set; }
 
         /// <summary>
-        /// <p>Whether application protection is enabled for this machine</p>
+        /// <p>Indicates whether application protection is enabled for this machine.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RaspOpen")]
         public bool? RaspOpen{ get; set; }
@@ -197,7 +197,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string ContainerName{ get; set; }
 
         /// <summary>
-        /// <p>Container image name</p>
+        /// <p>Container image name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Repair task ID, used for subsequent query of task status</p>
+        /// <p>Fix task ID, used for subsequent query of task status</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }

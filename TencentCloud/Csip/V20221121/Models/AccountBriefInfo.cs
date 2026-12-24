@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Account AppID</p>
+        /// <p>Account AppID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
-        /// <p>Account nickname</p>
+        /// <p>Account nickname.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
-        /// <p>Account Uin</p>
+        /// <p>Account Uin.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }

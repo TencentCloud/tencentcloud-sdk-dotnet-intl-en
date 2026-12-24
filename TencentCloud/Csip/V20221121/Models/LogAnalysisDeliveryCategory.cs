@@ -35,19 +35,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string LogCategory{ get; set; }
 
         /// <summary>
-        /// <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+        /// <p>Category-level delivery switch. 0: off; 1: on.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public long? Switch{ get; set; }
 
         /// <summary>
-        /// <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+        /// <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeliveryStatus")]
         public long? DeliveryStatus{ get; set; }
 
         /// <summary>
-        /// <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+        /// <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleGroups")]
         public LogAnalysisDeliveryRuleGroup[] RuleGroups{ get; set; }

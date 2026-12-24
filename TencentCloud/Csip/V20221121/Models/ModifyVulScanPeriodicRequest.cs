@@ -23,100 +23,106 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Period scanning switch (0-off, 1-on)</p>
+        /// <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+        /// <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string[] VulCategory{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+        /// <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Level")]
         public string[] Level{ get; set; }
 
         /// <summary>
-        /// <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
+        /// <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
-        /// <p>Start time (09:00:00)</p>
+        /// <p>Start time (09:00:00).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>End time (18:00:00)</p>
+        /// <p>End time (18:00:00).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
+        /// <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
-        /// <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+        /// <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleType")]
         public ulong? CycleType{ get; set; }
 
         /// <summary>
-        /// <p>Scan timeout duration</p><p>Measurement unit: second</p>
+        /// <p>Scan timeout period.</p><p>Unit: Seconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
-        /// <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
+        /// <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleValue")]
         public ulong?[] CycleValue{ get; set; }
 
         /// <summary>
-        /// <p>Group account member id</p>
+        /// <p>Member id of the organization account.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// <p>Asset list (instance_id list)</p>
+        /// <p>Asset list (list of instance_id).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetList")]
         public string[] AssetList{ get; set; }
 
         /// <summary>
-        /// <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
+        /// <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowSync")]
         public ulong? AllowSync{ get; set; }
 
         /// <summary>
-        /// <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
+        /// <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnableSync")]
         public ulong? EnableSync{ get; set; }
 
         /// <summary>
-        /// <p>Configuration sync to which account appid</p>
+        /// <p>AppIDs of the accounts to which the configuration is synchronized.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SyncTo")]
         public ulong?[] SyncTo{ get; set; }
 
         /// <summary>
-        /// <p>Tag ID</p>
+        /// <p>Tag ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagIds")]
         public ulong?[] TagIds{ get; set; }
+
+        /// <summary>
+        /// <p>Prioritize the use of Tencent Cloud software sources.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PreferCloudSource")]
+        public bool? PreferCloudSource{ get; set; }
 
 
         /// <summary>
@@ -140,6 +146,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "EnableSync", this.EnableSync);
             this.SetParamArraySimple(map, prefix + "SyncTo.", this.SyncTo);
             this.SetParamArraySimple(map, prefix + "TagIds.", this.TagIds);
+            this.SetParamSimple(map, prefix + "PreferCloudSource", this.PreferCloudSource);
         }
     }
 }

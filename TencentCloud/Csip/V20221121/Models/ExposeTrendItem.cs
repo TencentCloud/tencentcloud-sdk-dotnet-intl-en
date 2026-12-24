@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Number of fully open ports
+        /// Number of fully exposed services.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OpenCount")]
         public ulong? OpenCount{ get; set; }
 
         /// <summary>
-        /// Number of restricted accesses
+        /// Number of services with restricted access.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AclCount")]
         public ulong? AclCount{ get; set; }
 
         /// <summary>
-        /// Number of inaccessible instances
+        /// Number of inaccessible services.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CloseCount")]
         public ulong? CloseCount{ get; set; }

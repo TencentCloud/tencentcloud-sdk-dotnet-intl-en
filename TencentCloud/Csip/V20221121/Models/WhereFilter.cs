@@ -35,9 +35,9 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] Values{ get; set; }
 
         /// <summary>
-        /// Central platform definition:
-        /// 1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-        /// Enter 7 for exact match and 9 for fuzzy matching. 
+        /// Defined in the middle platform:
+        /// 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+        /// Enter 7 for exact match and 9 for fuzzy match. 
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OperatorType")]
         public long? OperatorType{ get; set; }

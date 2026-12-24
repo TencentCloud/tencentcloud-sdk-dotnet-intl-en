@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public AiScheduleTaskInfo[] TaskSet{ get; set; }
 
         /// <summary>
-        /// <p>Total quantity.</p>
+        /// <p>Total count.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

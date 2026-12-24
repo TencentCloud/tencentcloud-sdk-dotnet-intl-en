@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Risk operation return information
+        /// <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }

@@ -29,19 +29,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>List</p>
+        /// <p>List.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("List")]
         public EdrAlertItem[] List{ get; set; }
 
         /// <summary>
-        /// <p>Number of policies in the attack phase</p>
+        /// <p>Number of policies corresponding to the attack phase.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AttackStageCounts")]
         public AttackStageCount[] AttackStageCounts{ get; set; }
 
         /// <summary>
-        /// <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
+        /// <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertCategoryCounts")]
         public EdrAlertCategoryCount[] AlertCategoryCounts{ get; set; }

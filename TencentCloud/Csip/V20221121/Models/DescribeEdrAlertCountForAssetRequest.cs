@@ -40,6 +40,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilters[] Filters{ get; set; }
 
+        /// <summary>
+        /// <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResponseMode")]
+        public string ResponseMode{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +55,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamArraySimple(map, prefix + "InstanceIds.", this.InstanceIds);
             this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
+            this.SetParamSimple(map, prefix + "ResponseMode", this.ResponseMode);
         }
     }
 }

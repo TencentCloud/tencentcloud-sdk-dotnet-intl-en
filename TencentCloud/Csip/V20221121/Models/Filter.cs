@@ -23,43 +23,43 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Query Quantity Limit
+        /// <p>Maximum number of results to return.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// Query Offset Position
+        /// <p>Query offset.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+        /// <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// Fields to Sort
+        /// <p>Field to sort by.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
-        /// Filtered Columns and Content
+        /// <p>Columns and content to filter.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public WhereFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// Can be left blank. Log usage query time.
+        /// <p>Can be left empty. The log query time is used.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// Can be left blank. Log usage query time.
+        /// <p>Can be left empty. The log query time is used.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }

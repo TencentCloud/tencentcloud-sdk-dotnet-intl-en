@@ -29,7 +29,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public string Nationality{ get; set; }
 
         /// <summary>
-        /// Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT (only supported in certain countries/regions, including Australia, Canada, Germany, New Zealand, Nigeria, Singapore).
+        /// Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CardType")]
         public string CardType{ get; set; }

@@ -23,7 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Modification result information</p>
+        /// <p>Modification result code.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
+        public long? ReturnCode{ get; set; }
+
+        /// <summary>
+        /// <p>Modification result information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReturnMessage")]
         public string ReturnMessage{ get; set; }
@@ -40,6 +46,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ReturnCode", this.ReturnCode);
             this.SetParamSimple(map, prefix + "ReturnMessage", this.ReturnMessage);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }

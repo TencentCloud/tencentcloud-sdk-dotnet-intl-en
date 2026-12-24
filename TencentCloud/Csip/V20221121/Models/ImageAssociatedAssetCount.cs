@@ -58,6 +58,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
+        /// <summary>
+        /// <p>Number of super nodes associated with image</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SuperNodeHostCount")]
+        public ulong? SuperNodeHostCount{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -70,6 +76,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "OwnerAccountName", this.OwnerAccountName);
             this.SetParamSimple(map, prefix + "OwnerAppId", this.OwnerAppId);
             this.SetParamSimple(map, prefix + "OwnerUin", this.OwnerUin);
+            this.SetParamSimple(map, prefix + "SuperNodeHostCount", this.SuperNodeHostCount);
         }
     }
 }

@@ -1,0 +1,83 @@
+/*
+ * Copyright (c) 2018-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+namespace TencentCloud.Cngw.V20230418.Models
+{
+    using System.Collections.Generic;
+
+    public class CheckCloudNativeAPIGatewayMCPRouteMatchRequest : TencentCloud.Common.AbstractModel
+    {
+        
+        /// <summary>
+        /// <p>Gateway ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
+        public string GatewayId{ get; set; }
+
+        /// <summary>
+        /// <p>MCP Server ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerId")]
+        public string ServerId{ get; set; }
+
+        /// <summary>
+        /// <p>Route ID used to exclude itself during modification.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExcludeRouteId")]
+        public string ExcludeRouteId{ get; set; }
+
+        /// <summary>
+        /// <p>Header matching rule.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HeaderMatch")]
+        public AIGWHeaderRule[] HeaderMatch{ get; set; }
+
+        /// <summary>
+        /// <p>http method</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Methods")]
+        public string[] Methods{ get; set; }
+
+        /// <summary>
+        /// <p>Path.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Path")]
+        public string Path{ get; set; }
+
+        /// <summary>
+        /// <p>path matching method.</p><p>Enumeration values:</p><ul><li>Exact</li><li>Prefix</li><li>Regex</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PathMatchType")]
+        public string PathMatchType{ get; set; }
+
+
+        /// <summary>
+        /// For internal usage only. DO NOT USE IT.
+        /// </summary>
+        public override void ToMap(Dictionary<string, string> map, string prefix)
+        {
+            this.SetParamSimple(map, prefix + "GatewayId", this.GatewayId);
+            this.SetParamSimple(map, prefix + "ServerId", this.ServerId);
+            this.SetParamSimple(map, prefix + "ExcludeRouteId", this.ExcludeRouteId);
+            this.SetParamArrayObj(map, prefix + "HeaderMatch.", this.HeaderMatch);
+            this.SetParamArraySimple(map, prefix + "Methods.", this.Methods);
+            this.SetParamSimple(map, prefix + "Path", this.Path);
+            this.SetParamSimple(map, prefix + "PathMatchType", this.PathMatchType);
+        }
+    }
+}
+

@@ -49,6 +49,19 @@ namespace TencentCloud.Ocr.V20181119.Models
         public string[] WarnInfo{ get; set; }
 
         /// <summary>
+        /// Card Warning Information
+        /// 
+        /// -9101 Alarm for covered certificate
+        /// -9102 Alarm for photocopied certificate
+        /// -9103 Alarm for photographed certificate
+        /// -9104 Alarm for tamper certificate
+        /// -9107 Alarm for reflective certificate
+        /// -9108 Alarm for blurry certificate 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
+        public long?[] WarnCardInfos{ get; set; }
+
+        /// <summary>
         /// Country or region of the document.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
@@ -96,6 +109,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         {
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamArraySimple(map, prefix + "WarnInfo.", this.WarnInfo);
+            this.SetParamArraySimple(map, prefix + "WarnCardInfos.", this.WarnCardInfos);
             this.SetParamSimple(map, prefix + "Nationality", this.Nationality);
             this.SetParamObj(map, prefix + "CardInfo.", this.CardInfo);
             this.SetParamObj(map, prefix + "BackCardInfo.", this.BackCardInfo);

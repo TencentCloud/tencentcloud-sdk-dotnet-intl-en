@@ -142,6 +142,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
+        /// <summary>
+        /// <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnStatus")]
+        public string ConnStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -168,6 +174,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "SyncFailReason", this.SyncFailReason);
             this.SetParamObj(map, prefix + "RegionInfo.", this.RegionInfo);
             this.SetParamSimple(map, prefix + "UserName", this.UserName);
+            this.SetParamSimple(map, prefix + "ConnStatus", this.ConnStatus);
         }
     }
 }

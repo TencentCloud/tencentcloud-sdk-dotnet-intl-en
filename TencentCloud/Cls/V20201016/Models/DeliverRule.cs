@@ -28,6 +28,18 @@ namespace TencentCloud.Cls.V20201016.Models
         [Newtonsoft.Json.JsonProperty("DataScope")]
         public ulong? DataScope{ get; set; }
 
+        /// <summary>
+        /// <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartTime")]
+        public ulong? StartTime{ get; set; }
+
+        /// <summary>
+        /// <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EndTime")]
+        public ulong? EndTime{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +47,8 @@ namespace TencentCloud.Cls.V20201016.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "DataScope", this.DataScope);
+            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
+            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
         }
     }
 }

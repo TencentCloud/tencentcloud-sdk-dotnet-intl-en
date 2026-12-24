@@ -23,31 +23,31 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Log subcategories delivered by this group.</p>
+        /// <p>Log subcategories delivered by this group</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogSubCategory")]
         public string[] LogSubCategory{ get; set; }
 
         /// <summary>
-        /// <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+        /// <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsAllSubCategory")]
         public long? IsAllSubCategory{ get; set; }
 
         /// <summary>
-        /// <p>Target region.</p>
+        /// <p>Target region</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// <p>Logset ID.</p>
+        /// <p>Logset ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
-        /// <p>Logset name.</p>
+        /// <p>Logset name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
@@ -65,25 +65,25 @@ namespace TencentCloud.Csip.V20221121.Models
         public string TopicName{ get; set; }
 
         /// <summary>
-        /// <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+        /// <p>CLS delivery task ID. Read-only field, ignored when writing</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+        /// <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeliveryStatus")]
         public long? DeliveryStatus{ get; set; }
 
         /// <summary>
-        /// <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+        /// <p>Error message of this rule group. Read-only field, ignored when writing</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
-        /// <p>Last updated time. Read-only field, ignored when writing.</p>
+        /// <p>Last updated time. Read-only field, ignored when writing</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }

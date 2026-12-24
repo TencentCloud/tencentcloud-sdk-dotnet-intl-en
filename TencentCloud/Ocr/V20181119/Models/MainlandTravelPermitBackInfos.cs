@@ -23,25 +23,25 @@ namespace TencentCloud.Ocr.V20181119.Models
     {
         
         /// <summary>
-        /// 
+        /// String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 
+        /// Chinese Name on the back side of the card
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 
+        /// ID Number on the back side of the card
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IDNumber")]
         public string IDNumber{ get; set; }
 
         /// <summary>
-        /// 
+        /// Previous Permit Number
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HistoryNumber")]
         public string HistoryNumber{ get; set; }

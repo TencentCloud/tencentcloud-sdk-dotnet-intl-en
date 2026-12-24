@@ -25,7 +25,7 @@ namespace TencentCloud.Ocr.V20181119
 
        private const string endpoint = "ocr.intl.tencentcloudapi.com";
        private const string version = "2018-11-19";
-       private const string sdkVersion = "SDK_NET_3.0.1449";
+       private const string sdkVersion = "SDK_NET_3.0.1451";
 
         /// <summary>
         /// Client constructor.
@@ -659,7 +659,7 @@ namespace TencentCloud.Ocr.V20181119
         }
 
         /// <summary>
-        /// This API is used to recognize a Philippine SSSID/UMID card.
+        /// This API is used to recognize a Philippine SSSID card.
         /// </summary>
         /// <param name="req"><see cref="RecognizePhilippinesSssIDOCRRequest"/></param>
         /// <returns><see cref="RecognizePhilippinesSssIDOCRResponse"/></returns>
@@ -669,7 +669,7 @@ namespace TencentCloud.Ocr.V20181119
         }
 
         /// <summary>
-        /// This API is used to recognize a Philippine SSSID/UMID card.
+        /// This API is used to recognize a Philippine SSSID card.
         /// </summary>
         /// <param name="req"><see cref="RecognizePhilippinesSssIDOCRRequest"/></param>
         /// <returns><see cref="RecognizePhilippinesSssIDOCRResponse"/></returns>
