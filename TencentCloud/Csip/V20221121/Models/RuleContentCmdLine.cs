@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Process command line information</p>
+        /// <p>Process command-line information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
-        /// <p>Command line information of the parent process</p>
+        /// <p>Parent process command-line information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
-        /// <p>Command line information of the ancestor process</p>
+        /// <p>Ancestor process command-line information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AncestorProcess")]
         public RuleContentProcessInfo AncestorProcess{ get; set; }

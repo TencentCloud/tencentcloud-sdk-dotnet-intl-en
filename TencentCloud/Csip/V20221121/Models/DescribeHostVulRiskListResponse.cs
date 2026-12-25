@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Host vulnerability risk list (aggregated by vulnerability)</p>
+        /// <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("List")]
         public HostVulRisk[] List{ get; set; }
 
         /// <summary>
-        /// <p>Total number of secrets.</p>
+        /// <p>Total number of secrets</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

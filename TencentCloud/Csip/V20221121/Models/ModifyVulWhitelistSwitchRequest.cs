@@ -35,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+        /// <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public ulong? Switch{ get; set; }

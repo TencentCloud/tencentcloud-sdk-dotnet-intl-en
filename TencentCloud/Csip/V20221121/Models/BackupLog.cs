@@ -23,82 +23,100 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Index.
+        /// <p>Index</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// Index start time.
+        /// <p>Index start time</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IndexStartTime")]
         public long? IndexStartTime{ get; set; }
 
         /// <summary>
-        /// Index end time.
+        /// <p>Index end time</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IndexEndTime")]
         public long? IndexEndTime{ get; set; }
 
         /// <summary>
-        /// Compressed size after backup, in MB.
+        /// <p>Compressed size after backup. Unit: M</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
-        /// Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+        /// <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// Remaining restore time in minutes. Minutes must be converted by the frontend.
+        /// <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RestoreProcessRemindTime")]
         public long? RestoreProcessRemindTime{ get; set; }
 
         /// <summary>
-        /// Time until which restored logs are retained.
+        /// <p>Time retained for restore logs</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RestoreRemindTime")]
         public long? RestoreRemindTime{ get; set; }
 
         /// <summary>
-        /// Restoration index size.
+        /// <p>Index size for recovery</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RestoreIndexSize")]
         public long? RestoreIndexSize{ get; set; }
 
         /// <summary>
-        /// End time of the recovery log execution.
+        /// <p>Restore log execution end time</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RestoreEndTime")]
         public long? RestoreEndTime{ get; set; }
 
         /// <summary>
-        /// appId to which the backup belongs
+        /// <p>appId of the backup</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// Asset ID to which the backup belongs
+        /// <p>Asset ID to which the backup belongs</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetId")]
         public ulong? AssetId{ get; set; }
 
         /// <summary>
-        /// Account nickname
+        /// <p>Account nickname.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
-        /// uin of the account to which the asset belongs
+        /// <p>uin of the account associated with the asset</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
+
+        /// <summary>
+        /// <p>Instance ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
+        /// <summary>
+        /// <p>Instance name.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
+        public string InstanceName{ get; set; }
+
+        /// <summary>
+        /// <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AssetType")]
+        public string AssetType{ get; set; }
 
 
         /// <summary>
@@ -119,6 +137,9 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "AssetId", this.AssetId);
             this.SetParamSimple(map, prefix + "NickName", this.NickName);
             this.SetParamSimple(map, prefix + "Uin", this.Uin);
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
+            this.SetParamSimple(map, prefix + "AssetType", this.AssetType);
         }
     }
 }

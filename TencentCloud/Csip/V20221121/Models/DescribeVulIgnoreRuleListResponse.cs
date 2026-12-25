@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Allowlist</p>
+        /// <p>allowlist</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("List")]
         public VulWhitelist[] List{ get; set; }

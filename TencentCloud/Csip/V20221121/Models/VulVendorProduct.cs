@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>supplier</p>
+        /// <p>Supplier</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
@@ -35,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Product{ get; set; }
 
         /// <summary>
-        /// <p>Affected version</p>
+        /// <p>Affected versions</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VersionRange")]
         public string[] VersionRange{ get; set; }

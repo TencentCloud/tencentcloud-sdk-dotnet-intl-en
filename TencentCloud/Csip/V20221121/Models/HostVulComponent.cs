@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Host brief information</p>
+        /// <p>Brief host information</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HostInfo")]
         public HostBriefInfo HostInfo{ get; set; }
@@ -47,13 +47,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string ProcessID{ get; set; }
 
         /// <summary>
-        /// <p>Fix Command (only display)</p>
+        /// <p>Fix command (only display)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FixCommand")]
         public string FixCommand{ get; set; }
 
         /// <summary>
-        /// <p>Component name.</p>
+        /// <p>Component name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

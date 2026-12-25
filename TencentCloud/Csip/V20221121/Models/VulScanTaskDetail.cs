@@ -59,13 +59,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string PrivateIp{ get; set; }
 
         /// <summary>
-        /// <p>os</p>
+        /// <p>Operating system.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
-        /// <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+        /// <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
@@ -83,13 +83,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability count</p>
+        /// <p>Number of vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vuls")]
         public ulong? Vuls{ get; set; }
 
         /// <summary>
-        /// <p>Failure reason</p>
+        /// <p>Reason for failure</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }

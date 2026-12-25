@@ -23,67 +23,67 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 
+        /// <p>Requested resource.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestURI")]
         public string RequestURI{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Operation type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Verb")]
         public string Verb{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>User who initiated the request.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestUser")]
         public string RequestUser{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>User agent.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Source IP.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceIPS")]
         public string SourceIPS{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Response status code.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResponseStatusCode")]
         public string ResponseStatusCode{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Request data.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestObject")]
         public string RequestObject{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Response data.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResponseObject")]
         public string ResponseObject{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Mount a host directory.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MountHostDir")]
         public string MountHostDir{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Pod name or IP.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PodNameIP")]
         public string PodNameIP{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Audit log ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuditID")]
         public string AuditID{ get; set; }

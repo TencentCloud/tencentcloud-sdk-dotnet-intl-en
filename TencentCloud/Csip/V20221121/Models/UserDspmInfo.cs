@@ -23,70 +23,82 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// APPID
+        /// <p>APPID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
-        /// UIN
+        /// <p>UIN</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// Account nickname
+        /// <p>Account nickname.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
-        /// Number of database assets under the account
+        /// <p>Number of database assets under the account</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetNum")]
         public long? AssetNum{ get; set; }
 
         /// <summary>
-        /// Number of security analysis database assets enabled under the account
+        /// <p>Number of security analysis database assets enabled under the account</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UsedAssetNum")]
         public long? UsedAssetNum{ get; set; }
 
         /// <summary>
-        /// Whether it is shared. 1: shared; 2: not shared
+        /// <p>Whether it is shared. 1: shared. 2: not shared.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsShared")]
         public long? IsShared{ get; set; }
 
         /// <summary>
-        /// Whether to purchase separately. 1: separate purchase; 2: not purchased separately
+        /// <p>Whether to purchase separately. 1: purchased separately; 2: not purchased separately</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
-        /// Quota source account
+        /// <p>Quota source account</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public long? ShareFromAppID{ get; set; }
 
         /// <summary>
-        /// Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
+        /// <p>Cloud type (0: Tencent Cloud 1: Amazon Web Services 2: Microsoft Azure 3: Google Cloud 4: Alibaba Cloud 5: Huawei Cloud)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
-        /// Whether the account is isolated
+        /// <p>Whether the account is isolated</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsIsolating")]
         public bool? IsIsolating{ get; set; }
 
         /// <summary>
-        /// Whether data clearing is underway
+        /// <p>Whether data clearing is underway</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsDataCleaning")]
         public bool? IsDataCleaning{ get; set; }
+
+        /// <summary>
+        /// <p>Group account role (member-ordinary member/admin-admin/delegatedAdmin-delegated admin). It is empty for non-group accounts.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Role")]
+        public string Role{ get; set; }
+
+        /// <summary>
+        /// <p>Department name, empty for unassigned departments or non-group accounts</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NodeName")]
+        public string NodeName{ get; set; }
 
 
         /// <summary>
@@ -105,6 +117,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "CloudType", this.CloudType);
             this.SetParamSimple(map, prefix + "IsIsolating", this.IsIsolating);
             this.SetParamSimple(map, prefix + "IsDataCleaning", this.IsDataCleaning);
+            this.SetParamSimple(map, prefix + "Role", this.Role);
+            this.SetParamSimple(map, prefix + "NodeName", this.NodeName);
         }
     }
 }

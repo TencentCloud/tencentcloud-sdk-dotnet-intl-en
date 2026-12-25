@@ -25,7 +25,7 @@ namespace TencentCloud.Ocr.V20181119
 
        private const string endpoint = "ocr.intl.tencentcloudapi.com";
        private const string version = "2018-11-19";
-       private const string sdkVersion = "SDK_NET_3.0.1451";
+       private const string sdkVersion = "SDK_NET_3.0.1452";
 
         /// <summary>
         /// Client constructor.
@@ -275,8 +275,6 @@ namespace TencentCloud.Ocr.V20181119
 
         /// <summary>
         /// This API is used to recognize a Malaysian identity card, including identity card number, name, gender, and address. It is also used to crop identity photos and give alarms for photographed or photocopied certificates.
-        /// 
-        /// This API is not fully available for the time being. For more information, contact your [Tencent Cloud sales rep](https://intl.cloud.tencent.com/contact-sales).
         /// </summary>
         /// <param name="req"><see cref="MLIDCardOCRRequest"/></param>
         /// <returns><see cref="MLIDCardOCRResponse"/></returns>
@@ -287,8 +285,6 @@ namespace TencentCloud.Ocr.V20181119
 
         /// <summary>
         /// This API is used to recognize a Malaysian identity card, including identity card number, name, gender, and address. It is also used to crop identity photos and give alarms for photographed or photocopied certificates.
-        /// 
-        /// This API is not fully available for the time being. For more information, contact your [Tencent Cloud sales rep](https://intl.cloud.tencent.com/contact-sales).
         /// </summary>
         /// <param name="req"><see cref="MLIDCardOCRRequest"/></param>
         /// <returns><see cref="MLIDCardOCRResponse"/></returns>

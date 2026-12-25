@@ -23,25 +23,25 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 
+        /// <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Target file path (regular expression).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileActions")]
         public string[] FileActions{ get; set; }

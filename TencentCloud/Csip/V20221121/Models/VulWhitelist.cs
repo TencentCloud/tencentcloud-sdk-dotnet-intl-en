@@ -41,7 +41,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Remark{ get; set; }
 
         /// <summary>
-        /// <p>Account</p>
+        /// <p>Associated account</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
@@ -59,13 +59,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// <p>Policy switch (0-off, 1-on)</p>
+        /// <p>Policy switch (0: off, 1: on)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public long? Switch{ get; set; }
 
         /// <summary>
-        /// <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+        /// <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetRange")]
         public ulong? AssetRange{ get; set; }
@@ -77,7 +77,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? KBId{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability Id</p>
+        /// <p>vulnerability Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }

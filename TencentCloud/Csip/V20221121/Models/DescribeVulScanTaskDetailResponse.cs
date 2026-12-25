@@ -35,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? Total{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability count</p>
+        /// <p>Number of vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vuls")]
         public ulong? Vuls{ get; set; }
@@ -47,13 +47,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? Scanned{ get; set; }
 
         /// <summary>
-        /// <p>Risk quantity.</p>
+        /// <p>Number of risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Risk")]
         public ulong? Risk{ get; set; }
 
         /// <summary>
-        /// <p>Number of failures.</p>
+        /// <p>Number of failures</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Failed")]
         public ulong? Failed{ get; set; }
@@ -71,7 +71,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string TaskPdf{ get; set; }
 
         /// <summary>
-        /// <p>Task excel report address</p>
+        /// <p>excel report address of the task</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskExcel")]
         public string TaskExcel{ get; set; }

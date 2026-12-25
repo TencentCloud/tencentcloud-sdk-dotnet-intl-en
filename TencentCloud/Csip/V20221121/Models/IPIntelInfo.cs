@@ -23,43 +23,43 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+        /// <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
-        /// <p>Analysis basis</p>
+        /// <p>Analysis basis.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Basis")]
         public string Basis{ get; set; }
 
         /// <summary>
-        /// <p>Associated operator</p>
+        /// <p>ISP.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
-        /// <p>Location</p>
+        /// <p>Geolocation.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
-        /// <p>Family gang</p>
+        /// <p>Family or gang.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Characteristic")]
         public string Characteristic{ get; set; }
 
         /// <summary>
-        /// <p>IP profiling</p>
+        /// <p>IP profile.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
         /// <summary>
-        /// <p>Reverse-check domain name list</p>
+        /// <p>List of reverse-resolved domain names.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Referer")]
         public DomainInfo[] Referer{ get; set; }

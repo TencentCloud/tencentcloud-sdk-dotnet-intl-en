@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string TriggerId{ get; set; }
 
         /// <summary>
-        /// <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+        /// <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TriggerType")]
         public long? TriggerType{ get; set; }

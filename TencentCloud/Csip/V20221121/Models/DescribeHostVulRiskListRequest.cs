@@ -29,31 +29,31 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+        /// <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
-        /// <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+        /// <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+        /// <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+        /// <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+        /// <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }

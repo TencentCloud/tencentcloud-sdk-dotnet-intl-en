@@ -29,25 +29,25 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// Asset ID
+        /// <p>Asset ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
-        /// Asset IP
+        /// <p>Asset IP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
-        /// Asset domain
+        /// <p>Asset Domain</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// Port or port range
+        /// <p>Port or port range</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }

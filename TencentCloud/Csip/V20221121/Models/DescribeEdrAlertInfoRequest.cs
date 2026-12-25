@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Alarm location information (including cross-account AppID)</p>
+        /// <p>Alert locating information (including cross-account AppID).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Target")]
         public EdrAlertTarget Target{ get; set; }
 
         /// <summary>
-        /// <p>Group account member id</p>
+        /// <p>Member id of the organization account.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }

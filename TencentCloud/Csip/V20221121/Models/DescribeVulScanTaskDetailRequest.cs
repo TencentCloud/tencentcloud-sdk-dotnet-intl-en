@@ -35,13 +35,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+        /// <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
-        /// <p>Page size. Default: 10. Maximum: 100</p>
+        /// <p>Pagination size. Default value: 10. Maximum value: 100</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
@@ -53,13 +53,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+        /// <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+        /// <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }

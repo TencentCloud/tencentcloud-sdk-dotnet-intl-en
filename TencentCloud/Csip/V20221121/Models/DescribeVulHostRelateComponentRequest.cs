@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Vulnerability ID (vul_vuls.id)</p>
+        /// <p>vulnerability ID (vul_vuls.id)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }

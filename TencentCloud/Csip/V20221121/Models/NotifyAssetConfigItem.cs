@@ -70,6 +70,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
+        /// <summary>
+        /// <p>Project ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
+        public ulong?[] ProjectIds{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +90,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArraySimple(map, prefix + "TagIds.", this.TagIds);
             this.SetParamArraySimple(map, prefix + "CloudTags.", this.CloudTags);
             this.SetParamSimple(map, prefix + "TotalCount", this.TotalCount);
+            this.SetParamArraySimple(map, prefix + "ProjectIds.", this.ProjectIds);
         }
     }
 }

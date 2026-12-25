@@ -35,19 +35,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Uin{ get; set; }
 
         /// <summary>
-        /// <p>Sub-account uin</p>
+        /// <p>Sub-account uin.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
-        /// <p>uid</p>
+        /// <p>User ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
-        /// <p>Robot ID</p>
+        /// <p>Robot ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
@@ -59,7 +59,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string ChatId{ get; set; }
 
         /// <summary>
-        /// <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+        /// <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }

@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Total number.
+        /// <p>Total.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// Result set.
+        /// <p>Result set</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataSet")]
         public DspmAssetFieldInfo[] DataSet{ get; set; }

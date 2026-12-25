@@ -23,79 +23,91 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Number of Pending Risks
+        /// <p>Number of pending risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UnprocessedRisk")]
         public long? UnprocessedRisk{ get; set; }
 
         /// <summary>
-        /// Configuration risk count
+        /// <p>Number of configuration risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         [System.Obsolete]
         public long? ConfigurationRisk{ get; set; }
 
         /// <summary>
-        /// Baseline risk count
+        /// <p>Baseline risk count</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BaselineDeviation")]
         [System.Obsolete]
         public long? BaselineDeviation{ get; set; }
 
         /// <summary>
-        /// Number of leakage risks
+        /// <p>Number of leakage risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LeakDetection")]
         [System.Obsolete]
         public long? LeakDetection{ get; set; }
 
         /// <summary>
-        /// Number of SQL abnormal behavior risks
+        /// <p>Number of SQL abnormal behavior risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SQLBehaviorAnomaly")]
         public long? SQLBehaviorAnomaly{ get; set; }
 
         /// <summary>
-        /// Number of permission exception risks
+        /// <p>Number of permission exception risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PermissionAnomaly")]
         public long? PermissionAnomaly{ get; set; }
 
         /// <summary>
-        /// Number of login behavior anomaly risks
+        /// <p>Number of login behavior anomaly risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LoginBehaviorAnomaly")]
         public long? LoginBehaviorAnomaly{ get; set; }
 
         /// <summary>
-        /// Number of attack surface risks
+        /// <p>Number of attack surface risks</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AttackSurfaceRisk")]
         public long? AttackSurfaceRisk{ get; set; }
 
         /// <summary>
-        /// Number of sensitive operations on the account
+        /// <p>Count of sensitive operations on the account</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountSensitiveOperation")]
         public long? AccountSensitiveOperation{ get; set; }
 
         /// <summary>
-        /// Pending alarm count
+        /// <p>Number of pending alarms</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UnprocessedAlarm")]
         public long? UnprocessedAlarm{ get; set; }
 
         /// <summary>
-        /// Newly-added event alarm
+        /// <p>Add new event alarm</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NumOfNewAlarmEvent")]
         public long? NumOfNewAlarmEvent{ get; set; }
 
         /// <summary>
-        /// Newly-added configuration risk
+        /// <p>New configuration risk</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NumOfNewConfigRisk")]
         public long? NumOfNewConfigRisk{ get; set; }
+
+        /// <summary>
+        /// <p>Number of account risk entries</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccountRisk")]
+        public long? AccountRisk{ get; set; }
+
+        /// <summary>
+        /// <p>Number of configuration risk entries</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigRisk")]
+        public long? ConfigRisk{ get; set; }
 
 
         /// <summary>
@@ -115,6 +127,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "UnprocessedAlarm", this.UnprocessedAlarm);
             this.SetParamSimple(map, prefix + "NumOfNewAlarmEvent", this.NumOfNewAlarmEvent);
             this.SetParamSimple(map, prefix + "NumOfNewConfigRisk", this.NumOfNewConfigRisk);
+            this.SetParamSimple(map, prefix + "AccountRisk", this.AccountRisk);
+            this.SetParamSimple(map, prefix + "ConfigRisk", this.ConfigRisk);
         }
     }
 }

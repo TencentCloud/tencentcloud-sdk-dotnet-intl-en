@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1451</VersionPrefix>
+    <VersionPrefix>3.0.1452</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -165,6 +165,8 @@
     <Compile Include="V20221121\Models\BatchModifyImageVulWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\BehaviorInfo.cs" />
     <Compile Include="V20221121\Models\BehaviorSummary.cs" />
+    <Compile Include="V20221121\Models\BruteAttackConfigRuleEDR.cs" />
+    <Compile Include="V20221121\Models\BruteAttackConfigRuleEDRInput.cs" />
     <Compile Include="V20221121\Models\BruteAttackRule.cs" />
     <Compile Include="V20221121\Models\BruteAttackRuleList.cs" />
     <Compile Include="V20221121\Models\BugInfoDetail.cs" />
@@ -173,6 +175,8 @@
     <Compile Include="V20221121\Models\CFGRiskTrendPoint.cs" />
     <Compile Include="V20221121\Models\CFGViewCFGRisk.cs" />
     <Compile Include="V20221121\Models\CICDToken.cs" />
+    <Compile Include="V20221121\Models\CLSRegionGroupInfo.cs" />
+    <Compile Include="V20221121\Models\CLSRegionInfo.cs" />
     <Compile Include="V20221121\Models\CSIPMachineExtraInfo.cs" />
     <Compile Include="V20221121\Models\CSIPMalwareScanUuidDetailItem.cs" />
     <Compile Include="V20221121\Models\CSIPTag.cs" />
@@ -735,6 +739,8 @@
     <Compile Include="V20221121\Models\DescribeBaselineUserOtherConfResponse.cs" />
     <Compile Include="V20221121\Models\DescribeBaselineUserWeakPasswordConfRequest.cs" />
     <Compile Include="V20221121\Models\DescribeBaselineUserWeakPasswordConfResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeBruteAttackConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeBruteAttackConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\DescribeBruteAttackRulesRequest.cs" />
     <Compile Include="V20221121\Models\DescribeBruteAttackRulesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeBucketInvokeIpListRequest.cs" />
@@ -751,6 +757,8 @@
     <Compile Include="V20221121\Models\DescribeCLSLogIndexV3Response.cs" />
     <Compile Include="V20221121\Models\DescribeCLSLogListV3Request.cs" />
     <Compile Include="V20221121\Models\DescribeCLSLogListV3Response.cs" />
+    <Compile Include="V20221121\Models\DescribeCLSRegionsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCLSRegionsResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCSCPayInfoRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCSCPayInfoResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCSIPLicenseBindScheduleRequest.cs" />
@@ -1253,6 +1261,12 @@
     <Compile Include="V20221121\Models\DescribeLogAnalysisCategoryTreeResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaDeliveryRequest.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaDeliveryResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaInstancesRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaInstancesResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaRoutersRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaRoutersResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaTopicsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaTopicsResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisPayInfoRequest.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisPayInfoResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisSplunkDeliveryRequest.cs" />
@@ -1367,6 +1381,8 @@
     <Compile Include="V20221121\Models\DescribeRiskCenterPortViewPortRiskListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskCenterRiskTrendAnalysisRequest.cs" />
     <Compile Include="V20221121\Models\DescribeRiskCenterRiskTrendAnalysisResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeRiskCenterScanPlansRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeRiskCenterScanPlansResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskCenterServerRiskListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeRiskCenterServerRiskListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskCenterVULViewVULRiskListRequest.cs" />
@@ -1377,6 +1393,8 @@
     <Compile Include="V20221121\Models\DescribeRiskDetailListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskItemListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeRiskItemListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeRiskLoginDetectConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeRiskLoginDetectConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskRuleDetailRequest.cs" />
     <Compile Include="V20221121\Models\DescribeRiskRuleDetailResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskRuleParamsRequest.cs" />
@@ -1717,6 +1735,8 @@
     <Compile Include="V20221121\Models\KBFixSummaryItem.cs" />
     <Compile Include="V20221121\Models\KBUpdateMachineItem.cs" />
     <Compile Include="V20221121\Models\KafkaConfigDetailV2.cs" />
+    <Compile Include="V20221121\Models\KafkaInstanceItem.cs" />
+    <Compile Include="V20221121\Models\KafkaTopicItem.cs" />
     <Compile Include="V20221121\Models\KeySandboxCredential.cs" />
     <Compile Include="V20221121\Models\KeyValue.cs" />
     <Compile Include="V20221121\Models\KeyValueInt.cs" />
@@ -1829,6 +1849,8 @@
     <Compile Include="V20221121\Models\ModifyBaselineUserWeakPasswordConfResponse.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackBanStatusRequest.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackBanStatusResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyBruteAttackConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyBruteAttackConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackRulesRequest.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackRulesResponse.cs" />
     <Compile Include="V20221121\Models\ModifyCSIPLicenseBindsRequest.cs" />
@@ -1855,6 +1877,8 @@
     <Compile Include="V20221121\Models\ModifyCosMarkInfoResponse.cs" />
     <Compile Include="V20221121\Models\ModifyCspmShardConfigRequest.cs" />
     <Compile Include="V20221121\Models\ModifyCspmShardConfigResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyDisableShareSecurityLakeRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyDisableShareSecurityLakeResponse.cs" />
     <Compile Include="V20221121\Models\ModifyDspmAccessRecordRequest.cs" />
     <Compile Include="V20221121\Models\ModifyDspmAccessRecordResponse.cs" />
     <Compile Include="V20221121\Models\ModifyDspmApplyingIdentifyComplianceGroupRequest.cs" />
@@ -1931,6 +1955,8 @@
     <Compile Include="V20221121\Models\ModifyEdrExcludeNetworkSegmentsResponse.cs" />
     <Compile Include="V20221121\Models\ModifyEdrLogCollectPathRequest.cs" />
     <Compile Include="V20221121\Models\ModifyEdrLogCollectPathResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyEnableShareSecurityLakeRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyEnableShareSecurityLakeResponse.cs" />
     <Compile Include="V20221121\Models\ModifyExposureAutoTagRuleRequest.cs" />
     <Compile Include="V20221121\Models\ModifyExposureAutoTagRuleResponse.cs" />
     <Compile Include="V20221121\Models\ModifyExposureAutoTagRuleStatusRequest.cs" />
@@ -1957,6 +1983,8 @@
     <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryConfigResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryDetailRequest.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryDetailResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisDeliverySwitchRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisDeliverySwitchResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisKafkaDeliveryConfigRequest.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisKafkaDeliveryConfigResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisKafkaDeliveryDetailRequest.cs" />
@@ -2020,6 +2048,8 @@
     <Compile Include="V20221121\Models\ModifyRiskCenterRiskStatusResponse.cs" />
     <Compile Include="V20221121\Models\ModifyRiskCenterScanTaskRequest.cs" />
     <Compile Include="V20221121\Models\ModifyRiskCenterScanTaskResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyRiskLoginDetectConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyRiskLoginDetectConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\ModifyRiskRuleParamsRequest.cs" />
     <Compile Include="V20221121\Models\ModifyRiskRuleParamsResponse.cs" />
     <Compile Include="V20221121\Models\ModifyRiskScanCronConfigRequest.cs" />
@@ -2122,6 +2152,7 @@
     <Compile Include="V20221121\Models\RevertDspmAssetAccountResponse.cs" />
     <Compile Include="V20221121\Models\RiskCallRecord.cs" />
     <Compile Include="V20221121\Models\RiskCenterOverviewTrendAnalysis.cs" />
+    <Compile Include="V20221121\Models\RiskCenterScanPlanItem.cs" />
     <Compile Include="V20221121\Models\RiskCenterStatusKey.cs" />
     <Compile Include="V20221121\Models\RiskCronConfig.cs" />
     <Compile Include="V20221121\Models\RiskDetailItem.cs" />
@@ -2133,11 +2164,15 @@
     <Compile Include="V20221121\Models\RiskTrendItem.cs" />
     <Compile Include="V20221121\Models\RoleInfo.cs" />
     <Compile Include="V20221121\Models\RouteInfo.cs" />
+    <Compile Include="V20221121\Models\RouterConfigItem.cs" />
     <Compile Include="V20221121\Models\RuleContentCmdLine.cs" />
+    <Compile Include="V20221121\Models\RuleContentContainerEscape.cs" />
     <Compile Include="V20221121\Models\RuleContentFileOperation.cs" />
     <Compile Include="V20221121\Models\RuleContentK8sAPI.cs" />
+    <Compile Include="V20221121\Models\RuleContentMemShellScan.cs" />
     <Compile Include="V20221121\Models\RuleContentProcessInfo.cs" />
     <Compile Include="V20221121\Models\RuleContentProcessNetwork.cs" />
+    <Compile Include="V20221121\Models\RuleContentRaspAllow.cs" />
     <Compile Include="V20221121\Models\RuleStatisticsItem.cs" />
     <Compile Include="V20221121\Models\SCFAliasInfo.cs" />
     <Compile Include="V20221121\Models\SCFFunctionInfo.cs" />
@@ -2210,6 +2245,7 @@
     <Compile Include="V20221121\Models\StopVulScanTaskResponse.cs" />
     <Compile Include="V20221121\Models\SubUserInfo.cs" />
     <Compile Include="V20221121\Models\SubnetAsset.cs" />
+    <Compile Include="V20221121\Models\SuperNodeWithAppIdItem.cs" />
     <Compile Include="V20221121\Models\SyncAccessConfig.cs" />
     <Compile Include="V20221121\Models\SyncDspmAssetsRequest.cs" />
     <Compile Include="V20221121\Models\SyncDspmAssetsResponse.cs" />
@@ -2301,6 +2337,7 @@
     <Compile Include="V20221121\Models\VULViewVULRiskData.cs" />
     <Compile Include="V20221121\Models\VerifyDspmAssetLoginCodeRequest.cs" />
     <Compile Include="V20221121\Models\VerifyDspmAssetLoginCodeResponse.cs" />
+    <Compile Include="V20221121\Models\VipConfigItem.cs" />
     <Compile Include="V20221121\Models\Vpc.cs" />
     <Compile Include="V20221121\Models\VulAffectedComponent.cs" />
     <Compile Include="V20221121\Models\VulBriefInfo.cs" />

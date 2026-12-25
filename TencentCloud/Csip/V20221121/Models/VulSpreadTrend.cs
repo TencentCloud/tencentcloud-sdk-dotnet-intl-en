@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Date{ get; set; }
 
         /// <summary>
-        /// <p>Propagation trend numeric value of the date</p>
+        /// <p>Propagation trend value on this date</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Trend")]
         public float? Trend{ get; set; }

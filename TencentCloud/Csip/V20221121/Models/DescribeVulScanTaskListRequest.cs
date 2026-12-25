@@ -29,25 +29,25 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+        /// <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
-        /// <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+        /// <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+        /// <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+        /// <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }

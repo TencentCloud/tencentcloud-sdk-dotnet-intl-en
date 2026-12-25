@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1451";
+       private const string sdkVersion = "SDK_NET_3.0.1452";
 
         /// <summary>
         /// Client constructor.
@@ -156,7 +156,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Add a vulnerability allowlist
+        /// Adds a vulnerability allowlist.
         /// </summary>
         /// <param name="req"><see cref="AddVulWhitelistRequest"/></param>
         /// <returns><see cref="AddVulWhitelistResponse"/></returns>
@@ -166,7 +166,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Add a vulnerability allowlist
+        /// Adds a vulnerability allowlist.
         /// </summary>
         /// <param name="req"><see cref="AddVulWhitelistRequest"/></param>
         /// <returns><see cref="AddVulWhitelistResponse"/></returns>
@@ -2407,7 +2407,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to create a vulnerability rescan
+        /// This API is used to create a vulnerability rescan.
         /// </summary>
         /// <param name="req"><see cref="CreateVulReScanRequest"/></param>
         /// <returns><see cref="CreateVulReScanResponse"/></returns>
@@ -2417,7 +2417,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to create a vulnerability rescan
+        /// This API is used to create a vulnerability rescan.
         /// </summary>
         /// <param name="req"><see cref="CreateVulReScanRequest"/></param>
         /// <returns><see cref="CreateVulReScanResponse"/></returns>
@@ -2449,7 +2449,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to create a vulnerability scanning (one-click scan).
+        /// This API is used to create a one-click vulnerability scan.
         /// </summary>
         /// <param name="req"><see cref="CreateVulScanManualRequest"/></param>
         /// <returns><see cref="CreateVulScanManualResponse"/></returns>
@@ -2459,7 +2459,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to create a vulnerability scanning (one-click scan).
+        /// This API is used to create a one-click vulnerability scan.
         /// </summary>
         /// <param name="req"><see cref="CreateVulScanManualRequest"/></param>
         /// <returns><see cref="CreateVulScanManualResponse"/></returns>
@@ -3503,7 +3503,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to delete a vulnerability allowlist.
+        /// Deletes a vulnerability allowlist
         /// </summary>
         /// <param name="req"><see cref="DeleteVulWhitelistRequest"/></param>
         /// <returns><see cref="DeleteVulWhitelistResponse"/></returns>
@@ -3513,7 +3513,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to delete a vulnerability allowlist.
+        /// Deletes a vulnerability allowlist
         /// </summary>
         /// <param name="req"><see cref="DeleteVulWhitelistRequest"/></param>
         /// <returns><see cref="DeleteVulWhitelistResponse"/></returns>
@@ -3822,9 +3822,9 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query the list of AI scheduled tasks.
+        /// This API is used to query the list of AI scheduled tasks.
         /// 
-        /// Supports paging query and status filtering, and returns the scheduled task list and total number of entries.
+        /// This API supports paginated queries and status filtering, and returns the list of scheduled tasks and the total count.
         /// </summary>
         /// <param name="req"><see cref="DescribeAIScheduleListRequest"/></param>
         /// <returns><see cref="DescribeAIScheduleListResponse"/></returns>
@@ -3834,9 +3834,9 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// Query the list of AI scheduled tasks.
+        /// This API is used to query the list of AI scheduled tasks.
         /// 
-        /// Supports paging query and status filtering, and returns the scheduled task list and total number of entries.
+        /// This API supports paginated queries and status filtering, and returns the list of scheduled tasks and the total count.
         /// </summary>
         /// <param name="req"><see cref="DescribeAIScheduleListRequest"/></param>
         /// <returns><see cref="DescribeAIScheduleListResponse"/></returns>
@@ -5144,6 +5144,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query password cracking configuration, including determining rules, three blocking switches, blocking duration, and effective asset scopes of custom rules and built-in rules. If the tenant has not saved determining rules, default rules are returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeBruteAttackConfigEDRResponse"/></returns>
+        public Task<DescribeBruteAttackConfigEDRResponse> DescribeBruteAttackConfigEDR(DescribeBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeBruteAttackConfigEDRResponse>(req, "DescribeBruteAttackConfigEDR");
+        }
+
+        /// <summary>
+        /// This API is used to query password cracking configuration, including determining rules, three blocking switches, blocking duration, and effective asset scopes of custom rules and built-in rules. If the tenant has not saved determining rules, default rules are returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeBruteAttackConfigEDRResponse"/></returns>
+        public DescribeBruteAttackConfigEDRResponse DescribeBruteAttackConfigEDRSync(DescribeBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeBruteAttackConfigEDRResponse>(req, "DescribeBruteAttackConfigEDR")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to obtain brute force cracking rules.
         /// </summary>
         /// <param name="req"><see cref="DescribeBruteAttackRulesRequest"/></param>
@@ -5308,6 +5329,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCLSLogListV3Response DescribeCLSLogListV3Sync(DescribeCLSLogListV3Request req)
         {
             return InternalRequestAsync<DescribeCLSLogListV3Response>(req, "DescribeCLSLogListV3")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Get cls regional information
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCLSRegionsRequest"/></param>
+        /// <returns><see cref="DescribeCLSRegionsResponse"/></returns>
+        public Task<DescribeCLSRegionsResponse> DescribeCLSRegions(DescribeCLSRegionsRequest req)
+        {
+            return InternalRequestAsync<DescribeCLSRegionsResponse>(req, "DescribeCLSRegions");
+        }
+
+        /// <summary>
+        /// Get cls regional information
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCLSRegionsRequest"/></param>
+        /// <returns><see cref="DescribeCLSRegionsResponse"/></returns>
+        public DescribeCLSRegionsResponse DescribeCLSRegionsSync(DescribeCLSRegionsRequest req)
+        {
+            return InternalRequestAsync<DescribeCLSRegionsResponse>(req, "DescribeCLSRegions")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -8968,7 +9010,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain EDR alert details, including complete information such as alert content JSON, asset enrichment, and intelligence enrichment.
+        /// This API is used to obtain EDR alarm details, including complete information such as alarm content JSON, asset enrichment, and threat intelligence enrichment.
         /// </summary>
         /// <param name="req"><see cref="DescribeEdrAlertInfoRequest"/></param>
         /// <returns><see cref="DescribeEdrAlertInfoResponse"/></returns>
@@ -8978,7 +9020,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain EDR alert details, including complete information such as alert content JSON, asset enrichment, and intelligence enrichment.
+        /// This API is used to obtain EDR alarm details, including complete information such as alarm content JSON, asset enrichment, and threat intelligence enrichment.
         /// </summary>
         /// <param name="req"><see cref="DescribeEdrAlertInfoRequest"/></param>
         /// <returns><see cref="DescribeEdrAlertInfoResponse"/></returns>
@@ -9472,7 +9514,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain host vulnerability VPR information.
+        /// This API is used to obtain VPR information of host vulnerabilities.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostVulItemVPRInfoRequest"/></param>
         /// <returns><see cref="DescribeHostVulItemVPRInfoResponse"/></returns>
@@ -9482,7 +9524,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain host vulnerability VPR information.
+        /// This API is used to obtain VPR information of host vulnerabilities.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostVulItemVPRInfoRequest"/></param>
         /// <returns><see cref="DescribeHostVulItemVPRInfoResponse"/></returns>
@@ -9493,7 +9535,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain the host vulnerability overview.
+        /// This API is used to obtain the vulnerability overview of hosts.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostVulOverviewRequest"/></param>
         /// <returns><see cref="DescribeHostVulOverviewResponse"/></returns>
@@ -9503,7 +9545,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain the host vulnerability overview.
+        /// This API is used to obtain the vulnerability overview of hosts.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostVulOverviewRequest"/></param>
         /// <returns><see cref="DescribeHostVulOverviewResponse"/></returns>
@@ -9535,7 +9577,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to retrieve the host vulnerability risk list.
+        /// This API is used to obtain the vulnerability risk list of a host.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostVulRiskListRequest"/></param>
         /// <returns><see cref="DescribeHostVulRiskListResponse"/></returns>
@@ -9545,7 +9587,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to retrieve the host vulnerability risk list.
+        /// This API is used to obtain the vulnerability risk list of a host.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostVulRiskListRequest"/></param>
         /// <returns><see cref="DescribeHostVulRiskListResponse"/></returns>
@@ -10560,6 +10602,69 @@ namespace TencentCloud.Csip.V20221121
         public DescribeLogAnalysisKafkaDeliveryResponse DescribeLogAnalysisKafkaDeliverySync(DescribeLogAnalysisKafkaDeliveryRequest req)
         {
             return InternalRequestAsync<DescribeLogAnalysisKafkaDeliveryResponse>(req, "DescribeLogAnalysisKafkaDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of running CKafka instances under the current account, with results covering multiple supported regions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaInstancesRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaInstancesResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaInstancesResponse> DescribeLogAnalysisKafkaInstances(DescribeLogAnalysisKafkaInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaInstancesResponse>(req, "DescribeLogAnalysisKafkaInstances");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of running CKafka instances under the current account, with results covering multiple supported regions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaInstancesRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaInstancesResponse"/></returns>
+        public DescribeLogAnalysisKafkaInstancesResponse DescribeLogAnalysisKafkaInstancesSync(DescribeLogAnalysisKafkaInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaInstancesResponse>(req, "DescribeLogAnalysisKafkaInstances")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the routing configuration of a CKafka instance in a specified region and return the access address and authentication information by access method.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaRoutersRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaRoutersResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaRoutersResponse> DescribeLogAnalysisKafkaRouters(DescribeLogAnalysisKafkaRoutersRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaRoutersResponse>(req, "DescribeLogAnalysisKafkaRouters");
+        }
+
+        /// <summary>
+        /// This API is used to query the routing configuration of a CKafka instance in a specified region and return the access address and authentication information by access method.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaRoutersRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaRoutersResponse"/></returns>
+        public DescribeLogAnalysisKafkaRoutersResponse DescribeLogAnalysisKafkaRoutersSync(DescribeLogAnalysisKafkaRoutersRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaRoutersResponse>(req, "DescribeLogAnalysisKafkaRouters")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the Topic list in CKafka instances in a specified region.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaTopicsRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaTopicsResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaTopicsResponse> DescribeLogAnalysisKafkaTopics(DescribeLogAnalysisKafkaTopicsRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaTopicsResponse>(req, "DescribeLogAnalysisKafkaTopics");
+        }
+
+        /// <summary>
+        /// This API is used to query the Topic list in CKafka instances in a specified region.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaTopicsRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaTopicsResponse"/></returns>
+        public DescribeLogAnalysisKafkaTopicsResponse DescribeLogAnalysisKafkaTopicsSync(DescribeLogAnalysisKafkaTopicsRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaTopicsResponse>(req, "DescribeLogAnalysisKafkaTopics")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11777,6 +11882,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Risk center period scanning plan
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskCenterScanPlansRequest"/></param>
+        /// <returns><see cref="DescribeRiskCenterScanPlansResponse"/></returns>
+        public Task<DescribeRiskCenterScanPlansResponse> DescribeRiskCenterScanPlans(DescribeRiskCenterScanPlansRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskCenterScanPlansResponse>(req, "DescribeRiskCenterScanPlans");
+        }
+
+        /// <summary>
+        /// Risk center period scanning plan
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskCenterScanPlansRequest"/></param>
+        /// <returns><see cref="DescribeRiskCenterScanPlansResponse"/></returns>
+        public DescribeRiskCenterScanPlansResponse DescribeRiskCenterScanPlansSync(DescribeRiskCenterScanPlansRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskCenterScanPlansResponse>(req, "DescribeRiskCenterScanPlans")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Obtain Risk Service List
         /// </summary>
         /// <param name="req"><see cref="DescribeRiskCenterServerRiskListRequest"/></param>
@@ -11878,6 +12004,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeRiskItemListResponse DescribeRiskItemListSync(DescribeRiskItemListRequest req)
         {
             return InternalRequestAsync<DescribeRiskItemListResponse>(req, "DescribeRiskItemList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Query exception login detection settings. If the tenant has no configuration record, return the default configuration constructed by payment level (not stored).
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeRiskLoginDetectConfigEDRResponse"/></returns>
+        public Task<DescribeRiskLoginDetectConfigEDRResponse> DescribeRiskLoginDetectConfigEDR(DescribeRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskLoginDetectConfigEDRResponse>(req, "DescribeRiskLoginDetectConfigEDR");
+        }
+
+        /// <summary>
+        /// Query exception login detection settings. If the tenant has no configuration record, return the default configuration constructed by payment level (not stored).
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeRiskLoginDetectConfigEDRResponse"/></returns>
+        public DescribeRiskLoginDetectConfigEDRResponse DescribeRiskLoginDetectConfigEDRSync(DescribeRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskLoginDetectConfigEDRResponse>(req, "DescribeRiskLoginDetectConfigEDR")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12575,7 +12722,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query Skill security detection billing information, including order status, total quota, consumed quota, expiration time, and payment mode. If no order exists, zero values are returned (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and official orders are created through the billing system.
+        /// Queries billing information for Skill security detection, including order status, total quota, consumed quota, expiration time, and payment mode. Returns zero values when no order exists (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and formal orders are generated by the billing system. Postpaid resource information is returned through PostPayStatus, PostPayResourceId, and PostPayBeginTime, independent of prepaid order fields. Both can be valid at the same time (overflow usage enters postpaid after the prepaid quota is exhausted).
         /// </summary>
         /// <param name="req"><see cref="DescribeSkillScanPayInfoRequest"/></param>
         /// <returns><see cref="DescribeSkillScanPayInfoResponse"/></returns>
@@ -12585,7 +12732,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query Skill security detection billing information, including order status, total quota, consumed quota, expiration time, and payment mode. If no order exists, zero values are returned (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and official orders are created through the billing system.
+        /// Queries billing information for Skill security detection, including order status, total quota, consumed quota, expiration time, and payment mode. Returns zero values when no order exists (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and formal orders are generated by the billing system. Postpaid resource information is returned through PostPayStatus, PostPayResourceId, and PostPayBeginTime, independent of prepaid order fields. Both can be valid at the same time (overflow usage enters postpaid after the prepaid quota is exhausted).
         /// </summary>
         /// <param name="req"><see cref="DescribeSkillScanPayInfoRequest"/></param>
         /// <returns><see cref="DescribeSkillScanPayInfoResponse"/></returns>
@@ -13142,7 +13289,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query the associated server of a vulnerable component.
+        /// This API is used to obtain the hosts associated with a vulnerability component.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulComponentRelateHostRequest"/></param>
         /// <returns><see cref="DescribeVulComponentRelateHostResponse"/></returns>
@@ -13152,7 +13299,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query the associated server of a vulnerable component.
+        /// This API is used to obtain the hosts associated with a vulnerability component.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulComponentRelateHostRequest"/></param>
         /// <returns><see cref="DescribeVulComponentRelateHostResponse"/></returns>
@@ -13310,7 +13457,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query host-associated vulnerability components.
+        /// This API is used to obtain associated components of vulnerable hosts.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulHostRelateComponentRequest"/></param>
         /// <returns><see cref="DescribeVulHostRelateComponentResponse"/></returns>
@@ -13320,7 +13467,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to query host-associated vulnerability components.
+        /// This API is used to obtain associated components of vulnerable hosts.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulHostRelateComponentRequest"/></param>
         /// <returns><see cref="DescribeVulHostRelateComponentResponse"/></returns>
@@ -13331,7 +13478,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to retrieve the vulnerability ignore list.
+        /// Get the vulnerability ignore list
         /// </summary>
         /// <param name="req"><see cref="DescribeVulIgnoreRuleListRequest"/></param>
         /// <returns><see cref="DescribeVulIgnoreRuleListResponse"/></returns>
@@ -13341,7 +13488,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to retrieve the vulnerability ignore list.
+        /// Get the vulnerability ignore list
         /// </summary>
         /// <param name="req"><see cref="DescribeVulIgnoreRuleListRequest"/></param>
         /// <returns><see cref="DescribeVulIgnoreRuleListResponse"/></returns>
@@ -13352,7 +13499,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain vulnerability list
+        /// This API is used to obtain vulnerability list.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulItemListRequest"/></param>
         /// <returns><see cref="DescribeVulItemListResponse"/></returns>
@@ -13362,7 +13509,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to obtain vulnerability list
+        /// This API is used to obtain vulnerability list.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulItemListRequest"/></param>
         /// <returns><see cref="DescribeVulItemListResponse"/></returns>
@@ -13478,7 +13625,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to retrieve vulnerability scanning task detail
+        /// Get vulnerability scan task details
         /// </summary>
         /// <param name="req"><see cref="DescribeVulScanTaskDetailRequest"/></param>
         /// <returns><see cref="DescribeVulScanTaskDetailResponse"/></returns>
@@ -13488,7 +13635,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to retrieve vulnerability scanning task detail
+        /// Get vulnerability scan task details
         /// </summary>
         /// <param name="req"><see cref="DescribeVulScanTaskDetailRequest"/></param>
         /// <returns><see cref="DescribeVulScanTaskDetailResponse"/></returns>
@@ -13499,7 +13646,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to search vulnerability scanning task history
+        /// Query vulnerability scanning task history
         /// </summary>
         /// <param name="req"><see cref="DescribeVulScanTaskListRequest"/></param>
         /// <returns><see cref="DescribeVulScanTaskListResponse"/></returns>
@@ -13509,7 +13656,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to search vulnerability scanning task history
+        /// Query vulnerability scanning task history
         /// </summary>
         /// <param name="req"><see cref="DescribeVulScanTaskListRequest"/></param>
         /// <returns><see cref="DescribeVulScanTaskListResponse"/></returns>
@@ -14258,6 +14405,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Modify password cracking configuration and save with full coverage by AppId. Determining rules support 1-5 entries, with full coverage across 5 levels and inactive levels set to 0. Support selecting asset scope by security center tag. When Scope=0, the tag and corresponding Quuids are in an OR relationship.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyBruteAttackConfigEDRResponse"/></returns>
+        public Task<ModifyBruteAttackConfigEDRResponse> ModifyBruteAttackConfigEDR(ModifyBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyBruteAttackConfigEDRResponse>(req, "ModifyBruteAttackConfigEDR");
+        }
+
+        /// <summary>
+        /// Modify password cracking configuration and save with full coverage by AppId. Determining rules support 1-5 entries, with full coverage across 5 levels and inactive levels set to 0. Support selecting asset scope by security center tag. When Scope=0, the tag and corresponding Quuids are in an OR relationship.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyBruteAttackConfigEDRResponse"/></returns>
+        public ModifyBruteAttackConfigEDRResponse ModifyBruteAttackConfigEDRSync(ModifyBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyBruteAttackConfigEDRResponse>(req, "ModifyBruteAttackConfigEDR")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to modify brute force cracking rules.
         /// </summary>
         /// <param name="req"><see cref="ModifyBruteAttackRulesRequest"/></param>
@@ -14527,6 +14695,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyCspmShardConfigResponse ModifyCspmShardConfigSync(ModifyCspmShardConfigRequest req)
         {
             return InternalRequestAsync<ModifyCspmShardConfigResponse>(req, "ModifyCspmShardConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Edit sdl shared account
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDisableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyDisableShareSecurityLakeResponse"/></returns>
+        public Task<ModifyDisableShareSecurityLakeResponse> ModifyDisableShareSecurityLake(ModifyDisableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyDisableShareSecurityLakeResponse>(req, "ModifyDisableShareSecurityLake");
+        }
+
+        /// <summary>
+        /// Edit sdl shared account
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDisableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyDisableShareSecurityLakeResponse"/></returns>
+        public ModifyDisableShareSecurityLakeResponse ModifyDisableShareSecurityLakeSync(ModifyDisableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyDisableShareSecurityLakeResponse>(req, "ModifyDisableShareSecurityLake")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15329,6 +15518,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Edit sdl shared account
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyEnableShareSecurityLakeResponse"/></returns>
+        public Task<ModifyEnableShareSecurityLakeResponse> ModifyEnableShareSecurityLake(ModifyEnableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyEnableShareSecurityLakeResponse>(req, "ModifyEnableShareSecurityLake");
+        }
+
+        /// <summary>
+        /// Edit sdl shared account
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyEnableShareSecurityLakeResponse"/></returns>
+        public ModifyEnableShareSecurityLakeResponse ModifyEnableShareSecurityLakeSync(ModifyEnableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyEnableShareSecurityLakeResponse>(req, "ModifyEnableShareSecurityLake")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Update automatic cloud boundary tagging rules
         /// </summary>
         /// <param name="req"><see cref="ModifyExposureAutoTagRuleRequest"/></param>
@@ -15598,6 +15808,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetailSync(ModifyLogAnalysisCLSDeliveryDetailRequest req)
         {
             return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Modify the shipping switch for log categories (kafka / cls / splunk). All rule groups under each category take effect together.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisDeliverySwitchRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisDeliverySwitchResponse"/></returns>
+        public Task<ModifyLogAnalysisDeliverySwitchResponse> ModifyLogAnalysisDeliverySwitch(ModifyLogAnalysisDeliverySwitchRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisDeliverySwitchResponse>(req, "ModifyLogAnalysisDeliverySwitch");
+        }
+
+        /// <summary>
+        /// Modify the shipping switch for log categories (kafka / cls / splunk). All rule groups under each category take effect together.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisDeliverySwitchRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisDeliverySwitchResponse"/></returns>
+        public ModifyLogAnalysisDeliverySwitchResponse ModifyLogAnalysisDeliverySwitchSync(ModifyLogAnalysisDeliverySwitchRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisDeliverySwitchResponse>(req, "ModifyLogAnalysisDeliverySwitch")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -16274,6 +16505,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Modify exception login detection settings and save the configuration with full coverage by AppId.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyRiskLoginDetectConfigEDRResponse"/></returns>
+        public Task<ModifyRiskLoginDetectConfigEDRResponse> ModifyRiskLoginDetectConfigEDR(ModifyRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskLoginDetectConfigEDRResponse>(req, "ModifyRiskLoginDetectConfigEDR");
+        }
+
+        /// <summary>
+        /// Modify exception login detection settings and save the configuration with full coverage by AppId.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyRiskLoginDetectConfigEDRResponse"/></returns>
+        public ModifyRiskLoginDetectConfigEDRResponse ModifyRiskLoginDetectConfigEDRSync(ModifyRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskLoginDetectConfigEDRResponse>(req, "ModifyRiskLoginDetectConfigEDR")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to modify custom thresholds for risk rules.
         /// </summary>
         /// <param name="req"><see cref="ModifyRiskRuleParamsRequest"/></param>
@@ -16694,7 +16946,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to modify the vulnerability allowlist switch.
+        /// Modify the vulnerability allowlist switch
         /// </summary>
         /// <param name="req"><see cref="ModifyVulWhitelistSwitchRequest"/></param>
         /// <returns><see cref="ModifyVulWhitelistSwitchResponse"/></returns>
@@ -16704,7 +16956,7 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
-        /// This API is used to modify the vulnerability allowlist switch.
+        /// Modify the vulnerability allowlist switch
         /// </summary>
         /// <param name="req"><see cref="ModifyVulWhitelistSwitchRequest"/></param>
         /// <returns><see cref="ModifyVulWhitelistSwitchResponse"/></returns>

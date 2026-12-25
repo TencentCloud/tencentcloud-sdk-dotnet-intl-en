@@ -30,7 +30,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string InstanceID{ get; set; }
 
         /// <summary>
-        /// Host QUUID (CWP internal unique identifier)
+        /// Host QUUID (unique ID of CWP)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
@@ -56,9 +56,9 @@ namespace TencentCloud.Csip.V20221121.Models
         /// <summary>
         /// CWP Agent status
         /// Enumeration value:
-        /// ONLINE: Online
-        /// OFFLINE: Offline
-        /// UNINSTALLED: Not installed
+        /// ONLINE: online
+        /// OFFLINE: offline
+        /// UNINSTALLED: not installed
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
@@ -67,7 +67,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CVM instance status
         /// Enumeration value:
         /// RUNNING: running.
-        /// STOPPED: Stopped
+        /// STOPPED: stopped
         /// UNKNOWN: unknown
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceStatus")]
@@ -80,19 +80,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// Account information belonging to
+        /// Account information
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Account")]
         public AccountBriefInfo Account{ get; set; }
 
         /// <summary>
-        /// Asset tag list (CSIP internal assets)
+        /// List of asset tags (internal CSIP asset tags)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagItem")]
         public MiniTagItem[] TagItem{ get; set; }
 
         /// <summary>
-        /// Tag list on cloud (Tag on cloud asset)
+        /// Tag list on the cloud (cloud asset tag)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CloudTag")]
         public Tag[] CloudTag{ get; set; }

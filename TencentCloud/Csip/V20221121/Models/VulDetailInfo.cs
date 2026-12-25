@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Vulnerability ID</p>
+        /// <p>vulnerability ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
@@ -44,8 +44,8 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Vulnerability category
         /// Enumeration values:
         /// LINUX: Linux software vulnerability
-        /// WINDOWS: Windows systems patch
-        /// WEB_CMS: Web-CMS vulnerabilities
+        /// WINDOWS: Windows system patch
+        /// WEB_CMS: Web-CMS vulnerability
         /// APPLICATION: Application vulnerability
         /// EMERGENCY: Urgent vulnerability
         /// </summary>
@@ -60,7 +60,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string PublishTime{ get; set; }
 
         /// <summary>
-        /// <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+        /// <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
@@ -68,8 +68,8 @@ namespace TencentCloud.Csip.V20221121.Models
         /// <summary>
         /// Vulnerability defense status
         /// Enumeration values:
-        /// ENABLED: On
-        /// NOT_SUPPORTED: Not supported
+        /// ENABLED: enabled
+        /// NOT_SUPPORTED: Unsupported
         /// NOT_ENABLED: not enabled
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DefendStatus")]
@@ -78,14 +78,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// <summary>
         /// Whether one-click repair is supported
         /// Enumeration values:
-        /// true: Support
+        /// true: support
         /// false: Not supported
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
-        /// VPR rating information (including rating result, description, and phased score)
+        /// VPR rating information (including rating result, description, and staged score)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VRPRatingInfo")]
         public VPRRatingInfo VRPRatingInfo{ get; set; }
@@ -98,7 +98,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public float? CvssScore{ get; set; }
 
         /// <summary>
-        /// VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+        /// VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Label")]
         public VPRLabel[] Label{ get; set; }
@@ -122,7 +122,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? DefendHostCount{ get; set; }
 
         /// <summary>
-        /// Number of hosts with vulnerability defense disabled
+        /// Number of hosts for which vulnerability defense is not enabled
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NotDefendHostCount")]
         public ulong? NotDefendHostCount{ get; set; }
@@ -137,12 +137,12 @@ namespace TencentCloud.Csip.V20221121.Models
         /// <summary>
         /// CVSS severity level
         /// Enumeration values:
-        /// INVALID: Invalid
+        /// INVALID: invalid
         /// INFO: Notification
         /// LOW: low-risk
         /// MEDIUM: Medium risk
         /// HIGH: High risk
-        /// CRITICAL
+        /// CRITICAL: Critical
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CVSSLevel")]
         public string CVSSLevel{ get; set; }
@@ -154,23 +154,23 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] VulAffect{ get; set; }
 
         /// <summary>
-        /// Whether included in the KVE (Known Vulnerability Exploitation) library
+        /// Whether it is included in the KVE (known exploited vulnerability) library
         /// Enumeration values:
-        /// true: Recorded
-        /// false: Not recorded
+        /// true: Included
+        /// false: Not included
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KVERecord")]
         public bool? KVERecord{ get; set; }
 
         /// <summary>
-        /// KVE collection time
+        /// KVE ingestion time
         /// Parameter format: YYYY-MM-DD HH:mm:ss
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KVERecordTime")]
         public string KVERecordTime{ get; set; }
 
         /// <summary>
-        /// EPSS score (vulnerability type probability prediction)
+        /// EPSS score (vulnerability exploitation probability prediction)
         /// Valid values: [0.0, 1.0]
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EPSSScore")]
@@ -189,19 +189,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] AffectProduct{ get; set; }
 
         /// <summary>
-        /// Vulnerability type mechanism description
+        /// Explanation of vulnerability exploitation mechanisms
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Mechanism")]
         public string Mechanism{ get; set; }
 
         /// <summary>
-        /// Pre-deployment instructions for vulnerability type
+        /// Pre-deployment Instructions for vulnerability type
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Precondition")]
         public string Precondition{ get; set; }
 
         /// <summary>
-        /// Latest vulnerability spread trend data list (by date)
+        /// Data list of the latest vulnerability propagation trend by date.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LatestTrend")]
         public VulSpreadTrend[] LatestTrend{ get; set; }

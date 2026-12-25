@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>List of hosts affected by the component</p>
+        /// <p>List of affected hosts</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("List")]
         public HostVulComponent[] List{ get; set; }
 
         /// <summary>
-        /// <p>Total number of secrets.</p>
+        /// <p>Total number of secrets</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

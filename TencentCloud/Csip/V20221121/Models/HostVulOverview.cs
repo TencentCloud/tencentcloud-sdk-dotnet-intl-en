@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+        /// <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UrgentRepairCount")]
         public ulong? UrgentRepairCount{ get; set; }
@@ -35,19 +35,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? DefendHostCount{ get; set; }
 
         /// <summary>
-        /// <p>Total hosts</p>
+        /// <p>Total number of hosts</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalHostCount")]
         public ulong? TotalHostCount{ get; set; }
 
         /// <summary>
-        /// <p>Total number of times vulnerabilities have been fixed</p>
+        /// <p>Total number of fixed vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FixedVulCount")]
         public ulong? FixedVulCount{ get; set; }
 
         /// <summary>
-        /// <p>Linux software vulnerability count</p>
+        /// <p>Number of Linux software vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LinuxVulCount")]
         public ulong? LinuxVulCount{ get; set; }
@@ -77,19 +77,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? EmergencyCount{ get; set; }
 
         /// <summary>
-        /// <p>Total number of vulnerability knowledge base</p>
+        /// <p>Total vulnerabilities in the vulnerability knowledge base</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulItemCount")]
         public ulong? VulItemCount{ get; set; }
 
         /// <summary>
-        /// <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+        /// <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
-        /// <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+        /// <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnableTimingScan")]
         public ulong? EnableTimingScan{ get; set; }
@@ -101,25 +101,25 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? CriticalRepairCount{ get; set; }
 
         /// <summary>
-        /// <p>Critical Linux vulnerability fix count</p>
+        /// <p>Number of critically fixed Linux vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CriticalRepairLinuxVulCount")]
         public ulong? CriticalRepairLinuxVulCount{ get; set; }
 
         /// <summary>
-        /// <p>Severe application vulnerability fix count</p>
+        /// <p>Number of severely fixed application vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CriticalRepairAppVulCount")]
         public ulong? CriticalRepairAppVulCount{ get; set; }
 
         /// <summary>
-        /// <p>Critical fix for Web-CMS vulnerabilities</p>
+        /// <p>Number of critical Web-CMS vulnerabilities fixed</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CriticalRepairWebCMSVulCount")]
         public ulong? CriticalRepairWebCMSVulCount{ get; set; }
 
         /// <summary>
-        /// <p>Critical fix emergency vulnerability count</p>
+        /// <p>Number of critical fixes for emergency vulnerabilities</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CriticalRepairEmergencyCount")]
         public ulong? CriticalRepairEmergencyCount{ get; set; }

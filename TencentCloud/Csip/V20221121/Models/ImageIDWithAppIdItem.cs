@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Account ID</p>
+        /// <p>Account ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// <p>Container image ID</p>
+        /// <p>Container image ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }

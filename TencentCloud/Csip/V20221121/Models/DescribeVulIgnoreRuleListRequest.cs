@@ -29,31 +29,31 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+        /// <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
-        /// <p>Page size, default 10, maximum 100</p>
+        /// <p>Pagination size. Default: 10. Maximum: 100</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Pagination offset, starting from 0.</p>
+        /// <p>Pagination offset, starts from 0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+        /// <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+        /// <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }

@@ -29,13 +29,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? Timeout{ get; set; }
 
         /// <summary>
-        /// <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
+        /// <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
-        /// <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+        /// <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Method")]
         public string[] Method{ get; set; }
@@ -59,19 +59,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] KbNo{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+        /// <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string[] VulCategory{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
+        /// <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Level")]
         public string[] Level{ get; set; }
 
         /// <summary>
-        /// <p>Asset list (UUID list)</p>
+        /// <p>Asset list (Quuid list)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetList")]
         public string[] AssetList{ get; set; }

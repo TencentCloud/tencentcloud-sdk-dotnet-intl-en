@@ -23,39 +23,40 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Asset scope type (aligned with NotifyAssetRange)
-        /// Enumeration values:
-        /// 1: All hosts (removable)
-        /// 2: Specified hosts
-        /// 3: Select by tag
+        /// <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
-        /// quuid list of selected hosts. It takes effect only when AssetRange=2.
+        /// <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
-        /// Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
+        /// <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExcludedInstanceIds")]
         public string[] ExcludedInstanceIds{ get; set; }
 
         /// <summary>
-        /// Security center tag ID list. It takes effect only when AssetRange is 3.
+        /// <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagIds")]
         public long?[] TagIds{ get; set; }
 
         /// <summary>
-        /// List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-        /// Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+        /// <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CloudTags")]
         public string[] CloudTags{ get; set; }
+
+        /// <summary>
+        /// <p>Project ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
+        public ulong?[] ProjectIds{ get; set; }
 
 
         /// <summary>
@@ -68,6 +69,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArraySimple(map, prefix + "ExcludedInstanceIds.", this.ExcludedInstanceIds);
             this.SetParamArraySimple(map, prefix + "TagIds.", this.TagIds);
             this.SetParamArraySimple(map, prefix + "CloudTags.", this.CloudTags);
+            this.SetParamArraySimple(map, prefix + "ProjectIds.", this.ProjectIds);
         }
     }
 }

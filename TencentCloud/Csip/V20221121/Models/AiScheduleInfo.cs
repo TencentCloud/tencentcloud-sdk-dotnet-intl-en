@@ -35,13 +35,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Execute the prompt content. Maximum 2048 characters.</p>
+        /// <p>Execution prompt. Maximum 2048 characters.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
         /// <summary>
-        /// <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+        /// <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
@@ -59,40 +59,52 @@ namespace TencentCloud.Csip.V20221121.Models
         public long? MaxFireCount{ get; set; }
 
         /// <summary>
-        /// <p>Trigger count.</p>
+        /// <p>Triggered count.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentFireCount")]
         public long? CurrentFireCount{ get; set; }
 
         /// <summary>
-        /// <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+        /// <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
-        /// <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+        /// <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Creation time, Unix millisecond timestamp.</p>
+        /// <p>Creation time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
-        /// <p>Update time, Unix millisecond timestamp.</p>
+        /// <p>Update time, Unix timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
-        /// <p>Identity information</p>
+        /// <p>Identity information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Identity")]
         public AIScheduleUserIdentity Identity{ get; set; }
+
+        /// <summary>
+        /// <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
+        public string ScheduleType{ get; set; }
+
+        /// <summary>
+        /// <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
+        public string ConfigId{ get; set; }
 
 
         /// <summary>
@@ -112,6 +124,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamObj(map, prefix + "Identity.", this.Identity);
+            this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
+            this.SetParamSimple(map, prefix + "ConfigId", this.ConfigId);
         }
     }
 }

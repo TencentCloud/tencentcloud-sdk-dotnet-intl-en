@@ -191,6 +191,12 @@ namespace TencentCloud.Csip.V20221121.Models
         public string LogDeliveryDisableReason{ get; set; }
 
         /// <summary>
+        /// <p>Detailed explanation of why log audit cannot be enabled</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LogDeliveryDisableMessage")]
+        public string LogDeliveryDisableMessage{ get; set; }
+
+        /// <summary>
         /// <p>Start timestamp of online log, accurate to second</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OldestOnlineLogTimestamp")]
@@ -244,6 +250,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
+        /// <summary>
+        /// <p>Database version.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
+        public string DbVersion{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -278,6 +290,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "SecurityAnalyseStatus", this.SecurityAnalyseStatus);
             this.SetParamSimple(map, prefix + "TotalAuditLogs", this.TotalAuditLogs);
             this.SetParamSimple(map, prefix + "LogDeliveryDisableReason", this.LogDeliveryDisableReason);
+            this.SetParamSimple(map, prefix + "LogDeliveryDisableMessage", this.LogDeliveryDisableMessage);
             this.SetParamSimple(map, prefix + "OldestOnlineLogTimestamp", this.OldestOnlineLogTimestamp);
             this.SetParamSimple(map, prefix + "NewestOnlineLogTimestamp", this.NewestOnlineLogTimestamp);
             this.SetParamSimple(map, prefix + "OperationErrorMsg", this.OperationErrorMsg);
@@ -287,6 +300,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "IdentifyScanSupported", this.IdentifyScanSupported);
             this.SetParamSimple(map, prefix + "ClusterId", this.ClusterId);
             this.SetParamSimple(map, prefix + "ClusterName", this.ClusterName);
+            this.SetParamSimple(map, prefix + "DbVersion", this.DbVersion);
         }
     }
 }

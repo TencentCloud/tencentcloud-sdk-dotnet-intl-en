@@ -23,37 +23,37 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Alarm primary key ID</p>
+        /// <p>Primary key ID of the alert</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>Alarm account ID (across different accounts, required by frontend)</p>
+        /// <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// <p>Alarm unique ID</p>
+        /// <p>Unique alert ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
-        /// <p>Host UUID (Optional, returned from the list and passed through)</p>
+        /// <p>Host UUID (optional, passed through from the list)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
-        /// <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+        /// <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>Alarm sub-type</p>
+        /// <p>Alert subtype</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertSubType")]
         public string AlertSubType{ get; set; }

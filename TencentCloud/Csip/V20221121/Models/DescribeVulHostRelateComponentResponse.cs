@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>List of hosts affected by the component</p>
+        /// <p>Host list affected by this component</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("List")]
         public HostVulComponent[] List{ get; set; }

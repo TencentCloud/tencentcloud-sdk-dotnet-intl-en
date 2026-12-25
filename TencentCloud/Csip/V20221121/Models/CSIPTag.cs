@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Tag color</p>
+        /// <p>Tag color.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagColor")]
         public string TagColor{ get; set; }
 
         /// <summary>
-        /// <p>Tag ID</p>
+        /// <p>Tag ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagID")]
         public ulong? TagID{ get; set; }
 
         /// <summary>
-        /// <p>Tag key (returned in Chinese or English according to the language environment)</p>
+        /// <p>Tag key (returned in Chinese or English based on the language environment).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }

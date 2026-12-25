@@ -35,19 +35,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? AppId{ get; set; }
 
         /// <summary>
-        /// <p>Alarm unique ID</p>
+        /// <p>Unique alert ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
-        /// <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+        /// <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertCategory")]
         public string AlertCategory{ get; set; }
 
         /// <summary>
-        /// <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+        /// <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertSubType")]
         public string AlertSubType{ get; set; }
@@ -59,31 +59,31 @@ namespace TencentCloud.Csip.V20221121.Models
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// <p>Rule type: 0 - system rule; 1 - user-customized</p>
+        /// <p>Rule type: 0 - system rule, 1 - user-defined</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
-        /// <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+        /// <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
-        /// <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+        /// <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>ATT&amp;CK attack stages</p>
+        /// <p>ATT&amp;CK attack phase</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
-        /// <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+        /// <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DetectMode")]
         public string DetectMode{ get; set; }
@@ -101,25 +101,25 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Quuid{ get; set; }
 
         /// <summary>
-        /// <p>Number of aggregations</p>
+        /// <p>Number of aggregated events</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
-        /// <p>Whether it is a paid edition</p>
+        /// <p>Whether it is the paid edition</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public long? IsProVersion{ get; set; }
 
         /// <summary>
-        /// <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+        /// <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertSource")]
         public string AlertSource{ get; set; }
 
         /// <summary>
-        /// <p>Container image ID (reserved field, always an empty string).</p>
+        /// <p>Container image ID (reserved field, always an empty string)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
@@ -143,7 +143,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string FirstDetectTime{ get; set; }
 
         /// <summary>
-        /// <p>Most recent discovery time</p>
+        /// <p>Latest discovery time</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LatestDetectTime")]
         public string LatestDetectTime{ get; set; }
@@ -167,43 +167,43 @@ namespace TencentCloud.Csip.V20221121.Models
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// <p>Public IP address (asset enrichment)</p>
+        /// <p>Public IP (asset enrichment)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
-        /// <p>Private IP address (asset enrichment)</p>
+        /// <p>Private IP (asset enrichment)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
-        /// <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+        /// <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
-        /// <p>Alarm name (Chinese and English name of the sub-type)</p>
+        /// <p>Alert name (Chinese and English names of the subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlertName")]
         public string AlertName{ get; set; }
 
         /// <summary>
-        /// <p>Security center tag</p>
+        /// <p>Security Center tag</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CSIPTags")]
         public CSIPTag[] CSIPTags{ get; set; }
 
         /// <summary>
-        /// <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+        /// <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HarmDesc")]
         public string HarmDesc{ get; set; }
 
         /// <summary>
-        /// <p>Repair advice (unified field)</p>
+        /// <p>Repair suggestion (unified field)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
@@ -215,67 +215,67 @@ namespace TencentCloud.Csip.V20221121.Models
         public string HarmDescSource{ get; set; }
 
         /// <summary>
-        /// <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+        /// <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ThreatTags")]
         public string[] ThreatTags{ get; set; }
 
         /// <summary>
-        /// <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+        /// <p>Base64-decoded command (unique to the high-risk command subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BashCmdDecoded")]
         public string BashCmdDecoded{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability name (unique to network attack sub-type)</p>
+        /// <p>Vulnerability name (unique to the network attack subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetVulName")]
         public string NetVulName{ get; set; }
 
         /// <summary>
-        /// <p>CVE ID (unique to network attack sub-type)</p>
+        /// <p>CVE number (unique to the network attack subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetCVEId")]
         public string NetCVEId{ get; set; }
 
         /// <summary>
-        /// <p>Exception behavior (unique to network attack sub-type)</p>
+        /// <p>Abnormal behavior (unique to the network attack subtype)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetAbnormalAction")]
         public string NetAbnormalAction{ get; set; }
 
         /// <summary>
-        /// <p>IP intelligence information (do not return if empty)</p>
+        /// <p>IP intelligence information (not returned if empty)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IPIntel")]
         public IPIntelInfo IPIntel{ get; set; }
 
         /// <summary>
-        /// <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+        /// <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MultiBehaviorDetectionMode")]
         public string MultiBehaviorDetectionMode{ get; set; }
 
         /// <summary>
-        /// <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+        /// <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
-        /// <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+        /// <p>Processing time parameter format: 2026-05-26 19:45:48</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
-        /// <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+        /// <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IntelSource")]
         public string IntelSource{ get; set; }
 
         /// <summary>
-        /// <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+        /// <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Verdict")]
         public string Verdict{ get; set; }
@@ -299,13 +299,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string VirusFamily{ get; set; }
 
         /// <summary>
-        /// <p>NetResponsePayload response packet (base64 encoded string)</p>
+        /// <p>NetResponsePayload response packet (Base64-encoded string)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetResponsePayload")]
         public string NetResponsePayload{ get; set; }
 
         /// <summary>
-        /// <p>Service process information (JSON string after base64 encoding)</p>
+        /// <p>Service process information (Base64-encoded JSON string)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetSvcPs")]
         public string NetSvcPs{ get; set; }
@@ -329,13 +329,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string ClusterName{ get; set; }
 
         /// <summary>
-        /// <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+        /// <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
-        /// <p>POD Name</p>
+        /// <p>POD name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
@@ -359,16 +359,28 @@ namespace TencentCloud.Csip.V20221121.Models
         public string PodWorkloadType{ get; set; }
 
         /// <summary>
-        /// <p>Cluster ca cert md5</p>
+        /// <p>md5 of the cluster ca certificate</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
-        /// <p>POD Unique id</p>
+        /// <p>Unique POD id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PodUniqueId")]
         public string PodUniqueId{ get; set; }
+
+        /// <summary>
+        /// <p>Name of the application vulnerability/attack type</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RaspAttackType")]
+        public string RaspAttackType{ get; set; }
+
+        /// <summary>
+        /// <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemshellTypeName")]
+        public string MemshellTypeName{ get; set; }
 
 
         /// <summary>
@@ -434,6 +446,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "PodWorkloadType", this.PodWorkloadType);
             this.SetParamSimple(map, prefix + "ClusterCaMD5", this.ClusterCaMD5);
             this.SetParamSimple(map, prefix + "PodUniqueId", this.PodUniqueId);
+            this.SetParamSimple(map, prefix + "RaspAttackType", this.RaspAttackType);
+            this.SetParamSimple(map, prefix + "MemshellTypeName", this.MemshellTypeName);
         }
     }
 }

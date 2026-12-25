@@ -35,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string VpcName{ get; set; }
 
         /// <summary>
-        /// Asset name
+        /// Asset name.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
@@ -65,7 +65,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Region{ get; set; }
 
         /// <summary>
-        /// Asset type
+        /// Asset type.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }

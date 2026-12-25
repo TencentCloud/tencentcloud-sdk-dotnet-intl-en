@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>AI scheduled task list.</p>
+        /// <p>List of AI scheduled tasks.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScheduleSet")]
         public AiScheduleInfo[] ScheduleSet{ get; set; }
 
         /// <summary>
-        /// <p>Total quantity.</p>
+        /// <p>Total number of entries.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

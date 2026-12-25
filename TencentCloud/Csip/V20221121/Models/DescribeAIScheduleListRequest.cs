@@ -23,25 +23,25 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Pagination offset. Default: 0.</p>
+        /// <p>Pagination offset. Default value: 0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Pagination size. Default: 20. Maximum: 100.</p>
+        /// <p>Pagination size. Default value: 20. Maximum value: 100.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+        /// <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+        /// <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }

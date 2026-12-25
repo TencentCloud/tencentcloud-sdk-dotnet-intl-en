@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public VulDetailInfo[] List{ get; set; }
 
         /// <summary>
-        /// <p>Total number of secrets.</p>
+        /// <p>Total number of secrets</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

@@ -23,25 +23,25 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Current process</p>
+        /// <p>Current process.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
-        /// <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+        /// <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DstIP")]
         public string DstIP{ get; set; }
 
         /// <summary>
-        /// <p>Parent process</p>
+        /// <p>Parent process.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
-        /// <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+        /// <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DstPorts")]
         public ulong?[] DstPorts{ get; set; }

@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Domain name</p>
+        /// <p>Domain.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// <p>Analysis time</p>
+        /// <p>Analysis time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AnalysisTime")]
         public string AnalysisTime{ get; set; }

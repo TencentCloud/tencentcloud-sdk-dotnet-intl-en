@@ -23,16 +23,22 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// Asset instance ID
+        /// <p>Asset instance id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
-        /// Database name.
+        /// <p>Database name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
+
+        /// <summary>
+        /// <p>Schema name</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
+        public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
@@ -41,7 +47,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// Filter items.
+        /// <p>Filter item</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
@@ -54,6 +60,7 @@ namespace TencentCloud.Csip.V20221121.Models
         {
             this.SetParamSimple(map, prefix + "AssetId", this.AssetId);
             this.SetParamSimple(map, prefix + "DbName", this.DbName);
+            this.SetParamSimple(map, prefix + "SchemaName", this.SchemaName);
             this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamObj(map, prefix + "Filter.", this.Filter);
         }

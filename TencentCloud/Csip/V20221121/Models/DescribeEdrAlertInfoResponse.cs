@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Alert details</p>
+        /// <p>Alert details.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Alert")]
         public EdrAlertDetail Alert{ get; set; }

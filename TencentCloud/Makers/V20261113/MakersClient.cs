@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.intl.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1448";
+       private const string sdkVersion = "SDK_NET_3.0.1452";
 
         /// <summary>
         /// Client constructor.
@@ -404,6 +404,27 @@ namespace TencentCloud.Makers.V20261113
         public DeleteKVRecordResponse DeleteKVRecordSync(DeleteKVRecordRequest req)
         {
             return InternalRequestAsync<DeleteKVRecordResponse>(req, "DeleteKVRecord")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete the platform request middleware.
+        /// </summary>
+        /// <param name="req"><see cref="DeletePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DeletePlatformMiddlewareResponse"/></returns>
+        public Task<DeletePlatformMiddlewareResponse> DeletePlatformMiddleware(DeletePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DeletePlatformMiddlewareResponse>(req, "DeletePlatformMiddleware");
+        }
+
+        /// <summary>
+        /// This API is used to delete the platform request middleware.
+        /// </summary>
+        /// <param name="req"><see cref="DeletePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DeletePlatformMiddlewareResponse"/></returns>
+        public DeletePlatformMiddlewareResponse DeletePlatformMiddlewareSync(DeletePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DeletePlatformMiddlewareResponse>(req, "DeletePlatformMiddleware")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -870,6 +891,48 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to query the platform request middleware.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareResponse"/></returns>
+        public Task<DescribePlatformMiddlewareResponse> DescribePlatformMiddleware(DescribePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareResponse>(req, "DescribePlatformMiddleware");
+        }
+
+        /// <summary>
+        /// This API is used to query the platform request middleware.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareResponse"/></returns>
+        public DescribePlatformMiddlewareResponse DescribePlatformMiddlewareSync(DescribePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareResponse>(req, "DescribePlatformMiddleware")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the upload Token of the platform middleware.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareTokenResponse"/></returns>
+        public Task<DescribePlatformMiddlewareTokenResponse> DescribePlatformMiddlewareToken(DescribePlatformMiddlewareTokenRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareTokenResponse>(req, "DescribePlatformMiddlewareToken");
+        }
+
+        /// <summary>
+        /// This API is used to query the upload Token of the platform middleware.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareTokenResponse"/></returns>
+        public DescribePlatformMiddlewareTokenResponse DescribePlatformMiddlewareTokenSync(DescribePlatformMiddlewareTokenRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareTokenResponse>(req, "DescribePlatformMiddlewareToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
@@ -1118,6 +1181,41 @@ namespace TencentCloud.Makers.V20261113
         public ModifyEventSubscriptionsResponse ModifyEventSubscriptionsSync(ModifyEventSubscriptionsRequest req)
         {
             return InternalRequestAsync<ModifyEventSubscriptionsResponse>(req, "ModifyEventSubscriptions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the platform request middleware.
+        /// This API cannot be used to directly upload files or code content. The correct steps are as follows:
+        /// 
+        /// 1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
+        /// 2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+        /// 3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
+        /// 
+        /// Otherwise, this API reports an error.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareResponse"/></returns>
+        public Task<ModifyPlatformMiddlewareResponse> ModifyPlatformMiddleware(ModifyPlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareResponse>(req, "ModifyPlatformMiddleware");
+        }
+
+        /// <summary>
+        /// This API is used to modify the platform request middleware.
+        /// This API cannot be used to directly upload files or code content. The correct steps are as follows:
+        /// 
+        /// 1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
+        /// 2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+        /// 3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
+        /// 
+        /// Otherwise, this API reports an error.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareResponse"/></returns>
+        public ModifyPlatformMiddlewareResponse ModifyPlatformMiddlewareSync(ModifyPlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareResponse>(req, "ModifyPlatformMiddleware")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
