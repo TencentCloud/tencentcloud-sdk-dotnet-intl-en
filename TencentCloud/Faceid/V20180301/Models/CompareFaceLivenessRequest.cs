@@ -23,37 +23,37 @@ namespace TencentCloud.Faceid.V20180301.Models
     {
         
         /// <summary>
-        /// Base64 string of the image for face comparison.
-        /// - The size of the Base64-encoded image data can be up to 3 MB. JPG and PNG formats are supported.
-        /// - Please use the standard Base64 encoding method (with = padding). Refer to RFC4648 for the encoding specification.
+        /// Base64 value of the photo used for face comparison.
+        /// - The size of the Base64-encoded image data cannot exceed 3 MB. Only jpg and png formats are supported.
+        /// - Use standard Base64 encoding (with = padding). For encoding specifications, see RFC4648.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
-        /// Base64 string of the video for liveness detection.
-        /// - The size of the Base64-encoded video data can be up to 8 MB. MP4, AVI, and FLV formats are supported.
-        /// -Use standard Base64 encoding (with = padding), following RFC4648.
+        /// Base64 value of the video used for liveness detection.
+        /// - The size of the Base64-encoded video cannot exceed 8 MB. Only mp4, avi, and flv formats are supported.
+        /// - Use standard Base64 encoding (with = padding). For encoding specifications, see RFC4648.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoBase64")]
         public string VideoBase64{ get; set; }
 
         /// <summary>
         /// Liveness detection type.
-        /// -Values:
-        /// ACTION is action mode.
-        /// SILENT is silent mode.
-        /// -Choose one of the two modes to pass in.
+        /// - Valid values:
+        /// ACTION: action mode.
+        /// SILENT: silent mode.
+        /// - Pass in one of the two modes.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LivenessType")]
         public string LivenessType{ get; set; }
 
         /// <summary>
-        /// Control the action sequence. Action types include: 1 (open mouth), 2 (blink), 3 (nod), 4 (shake head). Supports one or two actions.
-        /// -Required when the LivenessType parameter is set to ACTION.
-        /// -Single action example: "1".
-        /// -Multiple actions parameter passing example: "4,2".
-        /// -When the LivenessType parameter is set to SILENT, leave it blank.
+        /// Controls the action sequence. Action types: 1 (open mouth), 2 (blink), 3 (nod), and 4 (shake head). You can select one or two of the four actions.
+        /// - Required when the value of `LivenessType` is `ACTION`.
+        /// - Example of passing a single action: "1".
+        /// - Example of passing multiple actions: "4,2".
+        /// - Leave this parameter empty when the value of `LivenessType` is `SILENT`.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ValidateData")]
         public string ValidateData{ get; set; }

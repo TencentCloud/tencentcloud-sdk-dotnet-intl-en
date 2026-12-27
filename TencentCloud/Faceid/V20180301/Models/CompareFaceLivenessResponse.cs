@@ -23,33 +23,30 @@ namespace TencentCloud.Faceid.V20180301.Models
     {
         
         /// <summary>
-        /// Business Error Codes.
-        /// -When the return value is "Success", it indicates that liveness detection and face comparison passed. Determined to be the same person.
-        /// -When the return value is "FailedOperation.CompareLowSimilarity", it indicates that liveness detection passed, but face comparison similarity is below 70. Determined not to be the same person.
-        /// -For other error cases, please refer to [Selfie Verification (Pure API) Error Codes](https://www.tencentcloud.com/document/product/1061/55390?lang=en&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
+        /// Business error code.
+        /// - If the returned value is "Success", liveness detection and face comparison are passed, and the person is determined to be the same.
+        /// - If the returned value is "FailedOperation.CompareLowSimilarity", liveness detection is passed, but the face comparison similarity is lower than 70, and the person is determined not to be the same.
+        /// - For other errors, see [Liveness face comparison (pure API) error codes](https://www.tencentcloud.com/zh/document/product/1061/55390?lang=zh&pg=#97df7537-87fe-4266-87e9-02c816d41ee2)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
-        /// The service result description
+        /// Business result description.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// This value indicates the similarity of face comparison. Value range: 0.00-100.00.
-        /// - The false acceptance rate for a threshold of 70 is 0.1%, and for a threshold of 80, it is 0.01%.
-        /// - This value is valid when the Result parameter is "Success" or "FailedOperation.CompareLowSimilarity".
+        /// This value indicates the face comparison similarity, with a value range of [0.00, 100.00].
+        /// - The false pass rate is one in a thousand at a threshold of 70 and one in ten thousand at a threshold of 80.
+        /// - This value is valid only when the value of `Result` is "Success" or "FailedOperation.CompareLowSimilarity".
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sim")]
         public float? Sim{ get; set; }
 
         /// <summary>
-        /// The best screenshot photo from the video after verification, encoded in BASE64, in jpg format.
-        /// The optimal screenshot of the video after verification is the value encoded by BASE64, jpg format. 
-        /// Note: This field may return "null", indicating that no valid value can be obtained. 
-        /// Example values: "/9j/4AAQSk... (total length:142036)s97n//2Q=="
+        /// Best screenshot of the video after verification passes. The image is a BASE64-encoded value in jpg format.
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BestFrameBase64")]
         public string BestFrameBase64{ get; set; }
