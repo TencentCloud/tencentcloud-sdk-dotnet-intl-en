@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, consisting of "makers-" plus 8 lowercase letters or digits.</p>
+        /// <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID, which consists of "makers-" plus 8 lowercase letters or digits.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }

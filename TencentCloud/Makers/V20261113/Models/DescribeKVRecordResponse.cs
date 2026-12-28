@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>true if the key exists; false only when the key is confirmed to not exist</p>
+        /// <p>true if the key exists; false only if the key is confirmed not to exist</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Found")]
         public bool? Found{ get; set; }
 
         /// <summary>
-        /// <p>Text if the key exists. Empty text is also considered a hit. null only when the key is confirmed to be missing</p>
+        /// <p>Text if the key exists, and empty text is also considered a hit; null only if the key is confirmed missing</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }

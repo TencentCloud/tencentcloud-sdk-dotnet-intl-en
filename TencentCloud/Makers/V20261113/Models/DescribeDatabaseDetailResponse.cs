@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database. It consists of "makers-" plus 8 lowercase letters or digits.</p>
+        /// <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Database name.</p><p>Database name.</p>
+        /// <p>Database name.</p><p>Database name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Display name of the database.</p><p>Display name.</p>
+        /// <p>Display name of the database.</p><p>Display name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
@@ -47,31 +47,31 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Plan{ get; set; }
 
         /// <summary>
-        /// <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+        /// <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// <p>Workspace to which the database belongs.</p><p>Site to which the database belongs.</p>
+        /// <p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
+        /// <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Failure code for database creation, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Failure code. It is empty when the operation succeeds.</p>
+        /// <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Error code. It is empty when the creation succeeds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
 
         /// <summary>
-        /// <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database is set to read-only. It is false when the query fails.</p>
+        /// <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageOverLimit")]
         public bool? StorageOverLimit{ get; set; }
@@ -83,7 +83,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DataApiHost{ get; set; }
 
         /// <summary>
-        /// <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
+        /// <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, in the format of https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataApiUrl")]
         public string DataApiUrl{ get; set; }
@@ -95,19 +95,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string PublishableKey{ get; set; }
 
         /// <summary>
-        /// <p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
+        /// <p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
-        /// <p>Last modification time.</p><p>Last modification time in ISO 8601 format.</p>
+        /// <p>Last modification time.</p><p>Last modification time, in ISO 8601 format</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
         /// <summary>
-        /// <p>Actual disk usage of the database in bytes. It is returned only when the database is READY and the usage is read. The default value is not equal to 0.</p>
+        /// <p>Actual disk usage of the database, in bytes. It is returned only when the database is READY and the usage is read. The default value is not 0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageUsedBytes")]
         public long? StorageUsedBytes{ get; set; }

@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>Project list</p>
+        /// <p>List of projects.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Projects")]
         public Project[] Projects{ get; set; }

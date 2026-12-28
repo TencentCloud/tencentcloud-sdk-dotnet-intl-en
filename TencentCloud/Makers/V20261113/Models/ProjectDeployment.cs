@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Deployment ID</p>
+        /// <p>Deployment ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Deployment state</p>
+        /// <p>Deployment status.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
@@ -53,37 +53,37 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ViaMeta{ get; set; }
 
         /// <summary>
-        /// <p>Environment slug</p>
+        /// <p>Environment slug.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
-        /// <p>Branch</p>
+        /// <p>Branch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
-        /// <p>Submit hash</p>
+        /// <p>Commit hash.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoCommitHash")]
         public string RepoCommitHash{ get; set; }
 
         /// <summary>
-        /// <p>Commit description</p>
+        /// <p>Commit message.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoCommitMsg")]
         public string RepoCommitMsg{ get; set; }
 
         /// <summary>
-        /// <p>Preview address</p>
+        /// <p>Preview URL.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
-        /// <p>Address of a cover</p>
+        /// <p>Cover URL.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
@@ -101,7 +101,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ModifiedOn{ get; set; }
 
         /// <summary>
-        /// <p>Repository address used for this deployment</p>
+        /// <p>Repository URL used for this deployment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DplRepoUrl")]
         public string DplRepoUrl{ get; set; }

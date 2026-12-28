@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Domain name.</p>
+        /// <p>Domain name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
@@ -35,13 +35,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string CertificateId{ get; set; }
 
         /// <summary>
-        /// <p>Verification status. Verify, Pass, Fail</p>
+        /// <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Whether not to apply for a certificate.</p>
+        /// <p>Whether to not apply for a certificate</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NoCertificate")]
         public bool? NoCertificate{ get; set; }

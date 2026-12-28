@@ -29,19 +29,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Start time in ISO 8601 format with a time zone</p>
+        /// <p>Start time, in ISO 8601 format with time zone</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>End time in ISO 8601 format with a time zone</p>
+        /// <p>End time, in ISO 8601 format with time zone</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Time granularity: min, 5min, hour, and day</p>
+        /// <p>Time granularity: min, 5min, hour, day</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
@@ -53,13 +53,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public AnalysisFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// <p>Statistical region: global, mainland, and overseas</p>
+        /// <p>Statistical region: global, mainland, overseas</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
-        /// <p>Project ID, used to filter by a single project</p>
+        /// <p>Project ID, filter by a single project</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
@@ -71,7 +71,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Env{ get; set; }
 
         /// <summary>
-        /// <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+        /// <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }

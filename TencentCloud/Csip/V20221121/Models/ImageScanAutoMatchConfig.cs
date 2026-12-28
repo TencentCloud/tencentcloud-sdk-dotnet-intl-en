@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+        /// <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Modes")]
         public string[] Modes{ get; set; }

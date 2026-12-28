@@ -23,25 +23,25 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+        /// <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
-        /// <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
+        /// <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleDays")]
         public ulong?[] CycleDays{ get; set; }
 
         /// <summary>
-        /// <p>Scan start time</p><p>Parameter format: hh:mm</p>
+        /// <p>Scan start time.</p><p>Parameter format: hh:mm</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>Time zone</p>
+        /// <p>Time zone.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }

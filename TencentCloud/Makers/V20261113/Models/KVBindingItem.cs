@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Name of the variable bound to this namespace in the project</p>
+        /// <p>Name of the variable bound to this namespace in the project.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VarName")]
         public string VarName{ get; set; }

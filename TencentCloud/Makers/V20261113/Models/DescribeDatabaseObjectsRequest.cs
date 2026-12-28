@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Database ID. The database must be READY.</p>
+        /// <p>Database ID. The database must be in the READY state.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }

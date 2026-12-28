@@ -23,79 +23,79 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
+        /// <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ViaMeta")]
         public string ViaMeta{ get; set; }
 
         /// <summary>
-        /// <p>Environment slug. Production, Preview, or custom environment</p>
+        /// <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
-        /// <p>Code source. For upload artifact, pass Upload.</p>
+        /// <p>Code source. Pass in Upload for uploaded artifacts.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
-        /// <p>Artifact type. Zip or Folder</p>
+        /// <p>Artifact type. Valid values: Zip and Folder.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DistType")]
         public string DistType{ get; set; }
 
         /// <summary>
-        /// <p>Object path of the uploaded artifact in the temporary bucket</p>
+        /// <p>Object path of the uploaded artifact in the temporary bucket.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TempBucketPath")]
         public string TempBucketPath{ get; set; }
 
         /// <summary>
-        /// <p>Build branch</p>
+        /// <p>Build branch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
-        /// <p>Submit hash</p>
+        /// <p>Commit hash.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoCommitHash")]
         public string RepoCommitHash{ get; set; }
 
         /// <summary>
-        /// <p>Commit description</p>
+        /// <p>Commit message.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoCommitMsg")]
         public string RepoCommitMsg{ get; set; }
 
         /// <summary>
-        /// <p>Build source</p>
+        /// <p>Build source.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BuildFrom")]
         public string BuildFrom{ get; set; }
 
         /// <summary>
-        /// <p>Template ID</p>
+        /// <p>Template ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
-        /// <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+        /// <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CiSpec")]
         public string CiSpec{ get; set; }

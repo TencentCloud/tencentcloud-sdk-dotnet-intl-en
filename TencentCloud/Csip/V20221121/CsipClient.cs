@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1452";
+       private const string sdkVersion = "SDK_NET_3.0.1454";
 
         /// <summary>
         /// Client constructor.
@@ -278,6 +278,111 @@ namespace TencentCloud.Csip.V20221121
         public BatchModifyImageVulWhitelistResponse BatchModifyImageVulWhitelistSync(BatchModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<BatchModifyImageVulWhitelistResponse>(req, "BatchModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the risk allowlist for local image build instructions in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageBuildRiskWhitelistResponse> BatchModifyLocalImageBuildRiskWhitelist(BatchModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageBuildRiskWhitelistResponse>(req, "BatchModifyLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the risk allowlist for local image build instructions in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public BatchModifyLocalImageBuildRiskWhitelistResponse BatchModifyLocalImageBuildRiskWhitelistSync(BatchModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageBuildRiskWhitelistResponse>(req, "BatchModifyLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the allowlist of sensitive files in local images in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageSensitiveFileWhitelistResponse> BatchModifyLocalImageSensitiveFileWhitelist(BatchModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageSensitiveFileWhitelistResponse>(req, "BatchModifyLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the allowlist of sensitive files in local images in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public BatchModifyLocalImageSensitiveFileWhitelistResponse BatchModifyLocalImageSensitiveFileWhitelistSync(BatchModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageSensitiveFileWhitelistResponse>(req, "BatchModifyLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the local image scheduled scan task configuration in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<BatchModifyLocalImageTimedScanTaskConfigResponse> BatchModifyLocalImageTimedScanTaskConfig(BatchModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageTimedScanTaskConfigResponse>(req, "BatchModifyLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// This API is used to modify the local image scheduled scan task configuration in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public BatchModifyLocalImageTimedScanTaskConfigResponse BatchModifyLocalImageTimedScanTaskConfigSync(BatchModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageTimedScanTaskConfigResponse>(req, "BatchModifyLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the trojan allowlist for local images in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVirusWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageVirusWhitelistResponse> BatchModifyLocalImageVirusWhitelist(BatchModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVirusWhitelistResponse>(req, "BatchModifyLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the trojan allowlist for local images in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVirusWhitelistResponse"/></returns>
+        public BatchModifyLocalImageVirusWhitelistResponse BatchModifyLocalImageVirusWhitelistSync(BatchModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVirusWhitelistResponse>(req, "BatchModifyLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the local image vulnerability allowlist in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVulWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageVulWhitelistResponse> BatchModifyLocalImageVulWhitelist(BatchModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVulWhitelistResponse>(req, "BatchModifyLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the local image vulnerability allowlist in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVulWhitelistResponse"/></returns>
+        public BatchModifyLocalImageVulWhitelistResponse BatchModifyLocalImageVulWhitelistSync(BatchModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVulWhitelistResponse>(req, "BatchModifyLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1819,6 +1924,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to create an export task for image build instruction risks.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskListExportJobResponse"/></returns>
+        public Task<CreateImageBuildRiskListExportJobResponse> CreateImageBuildRiskListExportJob(CreateImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskListExportJobResponse>(req, "CreateImageBuildRiskListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for image build instruction risks.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskListExportJobResponse"/></returns>
+        public CreateImageBuildRiskListExportJobResponse CreateImageBuildRiskListExportJobSync(CreateImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskListExportJobResponse>(req, "CreateImageBuildRiskListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a risk allowlist for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskWhitelistResponse"/></returns>
+        public Task<CreateImageBuildRiskWhitelistResponse> CreateImageBuildRiskWhitelist(CreateImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskWhitelistResponse>(req, "CreateImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to create a risk allowlist for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskWhitelistResponse"/></returns>
+        public CreateImageBuildRiskWhitelistResponse CreateImageBuildRiskWhitelistSync(CreateImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskWhitelistResponse>(req, "CreateImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Create an image component list export task.
         /// </summary>
         /// <param name="req"><see cref="CreateImageComponentListExportJobRequest"/></param>
@@ -1941,6 +2088,48 @@ namespace TencentCloud.Csip.V20221121
         public CreateImageRegistryTimedScanTaskConfigResponse CreateImageRegistryTimedScanTaskConfigSync(CreateImageRegistryTimedScanTaskConfigRequest req)
         {
             return InternalRequestAsync<CreateImageRegistryTimedScanTaskConfigResponse>(req, "CreateImageRegistryTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for the list of sensitive files in images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileListExportJobResponse"/></returns>
+        public Task<CreateImageSensitiveFileListExportJobResponse> CreateImageSensitiveFileListExportJob(CreateImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileListExportJobResponse>(req, "CreateImageSensitiveFileListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for the list of sensitive files in images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileListExportJobResponse"/></returns>
+        public CreateImageSensitiveFileListExportJobResponse CreateImageSensitiveFileListExportJobSync(CreateImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileListExportJobResponse>(req, "CreateImageSensitiveFileListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<CreateImageSensitiveFileWhitelistResponse> CreateImageSensitiveFileWhitelist(CreateImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileWhitelistResponse>(req, "CreateImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to create a sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileWhitelistResponse"/></returns>
+        public CreateImageSensitiveFileWhitelistResponse CreateImageSensitiveFileWhitelistSync(CreateImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileWhitelistResponse>(req, "CreateImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2088,6 +2277,426 @@ namespace TencentCloud.Csip.V20221121
         public CreateImageVulWhitelistResponse CreateImageVulWhitelistSync(CreateImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<CreateImageVulWhitelistResponse>(req, "CreateImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the component list from local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssetComponentListExportJobResponse> CreateLocalImageAssetComponentListExportJob(CreateLocalImageAssetComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentListExportJobResponse>(req, "CreateLocalImageAssetComponentListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the component list from local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentListExportJobResponse"/></returns>
+        public CreateLocalImageAssetComponentListExportJobResponse CreateLocalImageAssetComponentListExportJobSync(CreateLocalImageAssetComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentListExportJobResponse>(req, "CreateLocalImageAssetComponentListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the list of images associated with local image components.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssetComponentRelatedImageListExportJobResponse> CreateLocalImageAssetComponentRelatedImageListExportJob(CreateLocalImageAssetComponentRelatedImageListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentRelatedImageListExportJobResponse>(req, "CreateLocalImageAssetComponentRelatedImageListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the list of images associated with local image components.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobResponse"/></returns>
+        public CreateLocalImageAssetComponentRelatedImageListExportJobResponse CreateLocalImageAssetComponentRelatedImageListExportJobSync(CreateLocalImageAssetComponentRelatedImageListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentRelatedImageListExportJobResponse>(req, "CreateLocalImageAssetComponentRelatedImageListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for the local image asset list.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssetListExportJobResponse> CreateLocalImageAssetListExportJob(CreateLocalImageAssetListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetListExportJobResponse>(req, "CreateLocalImageAssetListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for the local image asset list.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetListExportJobResponse"/></returns>
+        public CreateLocalImageAssetListExportJobResponse CreateLocalImageAssetListExportJobSync(CreateLocalImageAssetListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetListExportJobResponse>(req, "CreateLocalImageAssetListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a local image associated cluster information export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedClusterListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedClusterListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedClusterListExportJobResponse> CreateLocalImageAssociatedClusterListExportJob(CreateLocalImageAssociatedClusterListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedClusterListExportJobResponse>(req, "CreateLocalImageAssociatedClusterListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a local image associated cluster information export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedClusterListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedClusterListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedClusterListExportJobResponse CreateLocalImageAssociatedClusterListExportJobSync(CreateLocalImageAssociatedClusterListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedClusterListExportJobResponse>(req, "CreateLocalImageAssociatedClusterListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for container assets associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedContainerListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedContainerListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedContainerListExportJobResponse> CreateLocalImageAssociatedContainerListExportJob(CreateLocalImageAssociatedContainerListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedContainerListExportJobResponse>(req, "CreateLocalImageAssociatedContainerListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for container assets associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedContainerListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedContainerListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedContainerListExportJobResponse CreateLocalImageAssociatedContainerListExportJobSync(CreateLocalImageAssociatedContainerListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedContainerListExportJobResponse>(req, "CreateLocalImageAssociatedContainerListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the list of host assets associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedHostListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedHostListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedHostListExportJobResponse> CreateLocalImageAssociatedHostListExportJob(CreateLocalImageAssociatedHostListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedHostListExportJobResponse>(req, "CreateLocalImageAssociatedHostListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the list of host assets associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedHostListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedHostListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedHostListExportJobResponse CreateLocalImageAssociatedHostListExportJobSync(CreateLocalImageAssociatedHostListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedHostListExportJobResponse>(req, "CreateLocalImageAssociatedHostListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for local images associated with super nodes.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedSuperNodeListExportJobResponse> CreateLocalImageAssociatedSuperNodeListExportJob(CreateLocalImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedSuperNodeListExportJobResponse>(req, "CreateLocalImageAssociatedSuperNodeListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create an export task for local images associated with super nodes.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedSuperNodeListExportJobResponse CreateLocalImageAssociatedSuperNodeListExportJobSync(CreateLocalImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedSuperNodeListExportJobResponse>(req, "CreateLocalImageAssociatedSuperNodeListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a local image build instruction risk list export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskListExportJobResponse"/></returns>
+        public Task<CreateLocalImageBuildRiskListExportJobResponse> CreateLocalImageBuildRiskListExportJob(CreateLocalImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskListExportJobResponse>(req, "CreateLocalImageBuildRiskListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a local image build instruction risk list export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskListExportJobResponse"/></returns>
+        public CreateLocalImageBuildRiskListExportJobResponse CreateLocalImageBuildRiskListExportJobSync(CreateLocalImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskListExportJobResponse>(req, "CreateLocalImageBuildRiskListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a risk allowlist for local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<CreateLocalImageBuildRiskWhitelistResponse> CreateLocalImageBuildRiskWhitelist(CreateLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskWhitelistResponse>(req, "CreateLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to create a risk allowlist for local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskWhitelistResponse"/></returns>
+        public CreateLocalImageBuildRiskWhitelistResponse CreateLocalImageBuildRiskWhitelistSync(CreateLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskWhitelistResponse>(req, "CreateLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a task for exporting the local image component list.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageComponentListExportJobResponse"/></returns>
+        public Task<CreateLocalImageComponentListExportJobResponse> CreateLocalImageComponentListExportJob(CreateLocalImageComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageComponentListExportJobResponse>(req, "CreateLocalImageComponentListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task for exporting the local image component list.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageComponentListExportJobResponse"/></returns>
+        public CreateLocalImageComponentListExportJobResponse CreateLocalImageComponentListExportJobSync(CreateLocalImageComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageComponentListExportJobResponse>(req, "CreateLocalImageComponentListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a local image scan task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageScanTaskResponse"/></returns>
+        public Task<CreateLocalImageScanTaskResponse> CreateLocalImageScanTask(CreateLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageScanTaskResponse>(req, "CreateLocalImageScanTask");
+        }
+
+        /// <summary>
+        /// This API is used to create a local image scan task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageScanTaskResponse"/></returns>
+        public CreateLocalImageScanTaskResponse CreateLocalImageScanTaskSync(CreateLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageScanTaskResponse>(req, "CreateLocalImageScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a task for exporting a list of sensitive files from a local image.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileListExportJobResponse"/></returns>
+        public Task<CreateLocalImageSensitiveFileListExportJobResponse> CreateLocalImageSensitiveFileListExportJob(CreateLocalImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileListExportJobResponse>(req, "CreateLocalImageSensitiveFileListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task for exporting a list of sensitive files from a local image.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileListExportJobResponse"/></returns>
+        public CreateLocalImageSensitiveFileListExportJobResponse CreateLocalImageSensitiveFileListExportJobSync(CreateLocalImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileListExportJobResponse>(req, "CreateLocalImageSensitiveFileListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to add sensitive files to the local image allowlist.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<CreateLocalImageSensitiveFileWhitelistResponse> CreateLocalImageSensitiveFileWhitelist(CreateLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileWhitelistResponse>(req, "CreateLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to add sensitive files to the local image allowlist.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public CreateLocalImageSensitiveFileWhitelistResponse CreateLocalImageSensitiveFileWhitelistSync(CreateLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileWhitelistResponse>(req, "CreateLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a local image sync task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSyncTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSyncTaskResponse"/></returns>
+        public Task<CreateLocalImageSyncTaskResponse> CreateLocalImageSyncTask(CreateLocalImageSyncTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSyncTaskResponse>(req, "CreateLocalImageSyncTask");
+        }
+
+        /// <summary>
+        /// This API is used to create a local image sync task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSyncTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSyncTaskResponse"/></returns>
+        public CreateLocalImageSyncTaskResponse CreateLocalImageSyncTaskSync(CreateLocalImageSyncTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSyncTaskResponse>(req, "CreateLocalImageSyncTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="CreateLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<CreateLocalImageTimedScanTaskConfigResponse> CreateLocalImageTimedScanTaskConfig(CreateLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageTimedScanTaskConfigResponse>(req, "CreateLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// This API is used to create a scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="CreateLocalImageTimedScanTaskConfigResponse"/></returns>
+        public CreateLocalImageTimedScanTaskConfigResponse CreateLocalImageTimedScanTaskConfigSync(CreateLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageTimedScanTaskConfigResponse>(req, "CreateLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the list of trojans and viruses in local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusListExportJobResponse"/></returns>
+        public Task<CreateLocalImageVirusListExportJobResponse> CreateLocalImageVirusListExportJob(CreateLocalImageVirusListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusListExportJobResponse>(req, "CreateLocalImageVirusListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task to export the list of trojans and viruses in local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusListExportJobResponse"/></returns>
+        public CreateLocalImageVirusListExportJobResponse CreateLocalImageVirusListExportJobSync(CreateLocalImageVirusListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusListExportJobResponse>(req, "CreateLocalImageVirusListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a trojan allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusWhitelistResponse"/></returns>
+        public Task<CreateLocalImageVirusWhitelistResponse> CreateLocalImageVirusWhitelist(CreateLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusWhitelistResponse>(req, "CreateLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to create a trojan allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusWhitelistResponse"/></returns>
+        public CreateLocalImageVirusWhitelistResponse CreateLocalImageVirusWhitelistSync(CreateLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusWhitelistResponse>(req, "CreateLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a local image vulnerability list export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulListExportJobResponse"/></returns>
+        public Task<CreateLocalImageVulListExportJobResponse> CreateLocalImageVulListExportJob(CreateLocalImageVulListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulListExportJobResponse>(req, "CreateLocalImageVulListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a local image vulnerability list export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulListExportJobResponse"/></returns>
+        public CreateLocalImageVulListExportJobResponse CreateLocalImageVulListExportJobSync(CreateLocalImageVulListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulListExportJobResponse>(req, "CreateLocalImageVulListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a local image vulnerability overview list export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulSummaryListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulSummaryListExportJobResponse"/></returns>
+        public Task<CreateLocalImageVulSummaryListExportJobResponse> CreateLocalImageVulSummaryListExportJob(CreateLocalImageVulSummaryListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulSummaryListExportJobResponse>(req, "CreateLocalImageVulSummaryListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a local image vulnerability overview list export task.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulSummaryListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulSummaryListExportJobResponse"/></returns>
+        public CreateLocalImageVulSummaryListExportJobResponse CreateLocalImageVulSummaryListExportJobSync(CreateLocalImageVulSummaryListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulSummaryListExportJobResponse>(req, "CreateLocalImageVulSummaryListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a vulnerability allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulWhitelistResponse"/></returns>
+        public Task<CreateLocalImageVulWhitelistResponse> CreateLocalImageVulWhitelist(CreateLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulWhitelistResponse>(req, "CreateLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to create a vulnerability allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulWhitelistResponse"/></returns>
+        public CreateLocalImageVulWhitelistResponse CreateLocalImageVulWhitelistSync(CreateLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulWhitelistResponse>(req, "CreateLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3188,6 +3797,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to delete risk allowlist entries for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DeleteImageBuildRiskWhitelistResponse> DeleteImageBuildRiskWhitelist(DeleteImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageBuildRiskWhitelistResponse>(req, "DeleteImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to delete risk allowlist entries for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageBuildRiskWhitelistResponse"/></returns>
+        public DeleteImageBuildRiskWhitelistResponse DeleteImageBuildRiskWhitelistSync(DeleteImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageBuildRiskWhitelistResponse>(req, "DeleteImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete the CICD access token for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="DeleteImageCICDAccessTokenResponse"/></returns>
+        public Task<DeleteImageCICDAccessTokenResponse> DeleteImageCICDAccessToken(DeleteImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<DeleteImageCICDAccessTokenResponse>(req, "DeleteImageCICDAccessToken");
+        }
+
+        /// <summary>
+        /// This API is used to delete the CICD access token for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="DeleteImageCICDAccessTokenResponse"/></returns>
+        public DeleteImageCICDAccessTokenResponse DeleteImageCICDAccessTokenSync(DeleteImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<DeleteImageCICDAccessTokenResponse>(req, "DeleteImageCICDAccessToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Delete image repository information.
         /// </summary>
         /// <param name="req"><see cref="DeleteImageRegistryRequest"/></param>
@@ -3251,6 +3902,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to delete the sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DeleteImageSensitiveFileWhitelistResponse> DeleteImageSensitiveFileWhitelist(DeleteImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageSensitiveFileWhitelistResponse>(req, "DeleteImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to delete the sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageSensitiveFileWhitelistResponse"/></returns>
+        public DeleteImageSensitiveFileWhitelistResponse DeleteImageSensitiveFileWhitelistSync(DeleteImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageSensitiveFileWhitelistResponse>(req, "DeleteImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to delete an allowlist for sensitive information from a container image.
         /// </summary>
         /// <param name="req"><see cref="DeleteImageSensitiveWhitelistRequest"/></param>
@@ -3310,6 +3982,132 @@ namespace TencentCloud.Csip.V20221121
         public DeleteImageVulWhitelistResponse DeleteImageVulWhitelistSync(DeleteImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<DeleteImageVulWhitelistResponse>(req, "DeleteImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete the local image build instruction risk allowlist.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageBuildRiskWhitelistResponse> DeleteLocalImageBuildRiskWhitelist(DeleteLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageBuildRiskWhitelistResponse>(req, "DeleteLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to delete the local image build instruction risk allowlist.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageBuildRiskWhitelistResponse"/></returns>
+        public DeleteLocalImageBuildRiskWhitelistResponse DeleteLocalImageBuildRiskWhitelistSync(DeleteLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageBuildRiskWhitelistResponse>(req, "DeleteLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a local image scan task.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageScanTaskResponse"/></returns>
+        public Task<DeleteLocalImageScanTaskResponse> DeleteLocalImageScanTask(DeleteLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageScanTaskResponse>(req, "DeleteLocalImageScanTask");
+        }
+
+        /// <summary>
+        /// This API is used to delete a local image scan task.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageScanTaskResponse"/></returns>
+        public DeleteLocalImageScanTaskResponse DeleteLocalImageScanTaskSync(DeleteLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageScanTaskResponse>(req, "DeleteLocalImageScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete sensitive files from the local image allowlist.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageSensitiveFileWhitelistResponse> DeleteLocalImageSensitiveFileWhitelist(DeleteLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageSensitiveFileWhitelistResponse>(req, "DeleteLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to delete sensitive files from the local image allowlist.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public DeleteLocalImageSensitiveFileWhitelistResponse DeleteLocalImageSensitiveFileWhitelistSync(DeleteLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageSensitiveFileWhitelistResponse>(req, "DeleteLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a scheduled scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<DeleteLocalImageTimedScanTaskConfigResponse> DeleteLocalImageTimedScanTaskConfig(DeleteLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageTimedScanTaskConfigResponse>(req, "DeleteLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// This API is used to delete a scheduled scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageTimedScanTaskConfigResponse"/></returns>
+        public DeleteLocalImageTimedScanTaskConfigResponse DeleteLocalImageTimedScanTaskConfigSync(DeleteLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageTimedScanTaskConfigResponse>(req, "DeleteLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a trojan allowlist entry for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVirusWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageVirusWhitelistResponse> DeleteLocalImageVirusWhitelist(DeleteLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVirusWhitelistResponse>(req, "DeleteLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to delete a trojan allowlist entry for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVirusWhitelistResponse"/></returns>
+        public DeleteLocalImageVirusWhitelistResponse DeleteLocalImageVirusWhitelistSync(DeleteLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVirusWhitelistResponse>(req, "DeleteLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete vulnerabilities from the allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVulWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageVulWhitelistResponse> DeleteLocalImageVulWhitelist(DeleteLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVulWhitelistResponse>(req, "DeleteLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to delete vulnerabilities from the allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVulWhitelistResponse"/></returns>
+        public DeleteLocalImageVulWhitelistResponse DeleteLocalImageVulWhitelistSync(DeleteLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVulWhitelistResponse>(req, "DeleteLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -6484,6 +7282,45 @@ namespace TencentCloud.Csip.V20221121
         public DescribeClusterContainerWebServiceListResponse DescribeClusterContainerWebServiceListSync(DescribeClusterContainerWebServiceListRequest req)
         {
             return InternalRequestAsync<DescribeClusterContainerWebServiceListResponse>(req, "DescribeClusterContainerWebServiceList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query cluster protection quota information, which displays the available host flagship edition licenses and container protection cores for each account before enabling container protection.
+        /// 
+        /// Returns results grouped by quota source: accounts that share the same host flagship edition license pool and the same container protection core pool are grouped together. For each group, the order account, purchased quantity, usage, remaining quantity, and shared account list of the two types of quotas are returned.
+        /// 
+        /// Additional notes:
+        /// 1. If an account has a valid order, its own order quota is used. Otherwise, the order quota shared with the account is used. Host flagship edition licenses and container protection cores are shared separately, and the two types of quotas for the same account may come from different order accounts;
+        /// 2. The usage is the total usage of the order account and all shared accounts, which is consistent with the quota verification scope when cluster protection is enabled;
+        /// 3. Accounts without valid orders for either type of quota are grouped separately, and `HasOrder` returns `false`;
+        /// 4. If `AppIDList` contains an account that the current account does not have permission to access, an `InvalidParameter` error is returned;
+        /// 5. For the two types of quotas, whether elastic scaling of orders is enabled (`ElasticEnabled`) is returned separately, regardless of the billing mode. For hosts, the value is taken from the general auto-scaling switch; for containers, it is taken from the container elastic scaling switch. A value of `true` only indicates that the switch is enabled for the order. Whether the excess quota can continue to be used and whether it is billed on a pay-as-you-go basis also depend on the order status, expiration time, and activation of postpaid resources, which are determined by the quota verification and billing process when protection is enabled.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeClusterDefendQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeClusterDefendQuotaInfoResponse"/></returns>
+        public Task<DescribeClusterDefendQuotaInfoResponse> DescribeClusterDefendQuotaInfo(DescribeClusterDefendQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeClusterDefendQuotaInfoResponse>(req, "DescribeClusterDefendQuotaInfo");
+        }
+
+        /// <summary>
+        /// This API is used to query cluster protection quota information, which displays the available host flagship edition licenses and container protection cores for each account before enabling container protection.
+        /// 
+        /// Returns results grouped by quota source: accounts that share the same host flagship edition license pool and the same container protection core pool are grouped together. For each group, the order account, purchased quantity, usage, remaining quantity, and shared account list of the two types of quotas are returned.
+        /// 
+        /// Additional notes:
+        /// 1. If an account has a valid order, its own order quota is used. Otherwise, the order quota shared with the account is used. Host flagship edition licenses and container protection cores are shared separately, and the two types of quotas for the same account may come from different order accounts;
+        /// 2. The usage is the total usage of the order account and all shared accounts, which is consistent with the quota verification scope when cluster protection is enabled;
+        /// 3. Accounts without valid orders for either type of quota are grouped separately, and `HasOrder` returns `false`;
+        /// 4. If `AppIDList` contains an account that the current account does not have permission to access, an `InvalidParameter` error is returned;
+        /// 5. For the two types of quotas, whether elastic scaling of orders is enabled (`ElasticEnabled`) is returned separately, regardless of the billing mode. For hosts, the value is taken from the general auto-scaling switch; for containers, it is taken from the container elastic scaling switch. A value of `true` only indicates that the switch is enabled for the order. Whether the excess quota can continue to be used and whether it is billed on a pay-as-you-go basis also depend on the order status, expiration time, and activation of postpaid resources, which are determined by the quota verification and billing process when protection is enabled.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeClusterDefendQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeClusterDefendQuotaInfoResponse"/></returns>
+        public DescribeClusterDefendQuotaInfoResponse DescribeClusterDefendQuotaInfoSync(DescribeClusterDefendQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeClusterDefendQuotaInfoResponse>(req, "DescribeClusterDefendQuotaInfo")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -9808,6 +10645,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the risk details of image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskDetailResponse"/></returns>
+        public Task<DescribeImageBuildRiskDetailResponse> DescribeImageBuildRiskDetail(DescribeImageBuildRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskDetailResponse>(req, "DescribeImageBuildRiskDetail");
+        }
+
+        /// <summary>
+        /// This API is used to query the risk details of image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskDetailResponse"/></returns>
+        public DescribeImageBuildRiskDetailResponse DescribeImageBuildRiskDetailSync(DescribeImageBuildRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskDetailResponse>(req, "DescribeImageBuildRiskDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of CICD access tokens for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageCICDAccessTokenListRequest"/></param>
+        /// <returns><see cref="DescribeImageCICDAccessTokenListResponse"/></returns>
+        public Task<DescribeImageCICDAccessTokenListResponse> DescribeImageCICDAccessTokenList(DescribeImageCICDAccessTokenListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageCICDAccessTokenListResponse>(req, "DescribeImageCICDAccessTokenList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of CICD access tokens for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageCICDAccessTokenListRequest"/></param>
+        /// <returns><see cref="DescribeImageCICDAccessTokenListResponse"/></returns>
+        public DescribeImageCICDAccessTokenListResponse DescribeImageCICDAccessTokenListSync(DescribeImageCICDAccessTokenListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageCICDAccessTokenListResponse>(req, "DescribeImageCICDAccessTokenList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Queries the image component list.
         /// </summary>
         /// <param name="req"><see cref="DescribeImageComponentListRequest"/></param>
@@ -10056,6 +10935,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeImageRegistryTimedScanTaskPreviewResponse DescribeImageRegistryTimedScanTaskPreviewSync(DescribeImageRegistryTimedScanTaskPreviewRequest req)
         {
             return InternalRequestAsync<DescribeImageRegistryTimedScanTaskPreviewResponse>(req, "DescribeImageRegistryTimedScanTaskPreview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DescribeImageSensitiveFileWhitelistResponse> DescribeImageSensitiveFileWhitelist(DescribeImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileWhitelistResponse>(req, "DescribeImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to query the sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileWhitelistResponse"/></returns>
+        public DescribeImageSensitiveFileWhitelistResponse DescribeImageSensitiveFileWhitelistSync(DescribeImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileWhitelistResponse>(req, "DescribeImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10438,6 +11338,90 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the component list in local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentListResponse"/></returns>
+        public Task<DescribeLocalImageAssetComponentListResponse> DescribeLocalImageAssetComponentList(DescribeLocalImageAssetComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentListResponse>(req, "DescribeLocalImageAssetComponentList");
+        }
+
+        /// <summary>
+        /// This API is used to query the component list in local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentListResponse"/></returns>
+        public DescribeLocalImageAssetComponentListResponse DescribeLocalImageAssetComponentListSync(DescribeLocalImageAssetComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentListResponse>(req, "DescribeLocalImageAssetComponentList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the number of assets associated with a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedAssetCountRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedAssetCountResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedAssetCountResponse> DescribeLocalImageAssociatedAssetCount(DescribeLocalImageAssociatedAssetCountRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedAssetCountResponse>(req, "DescribeLocalImageAssociatedAssetCount");
+        }
+
+        /// <summary>
+        /// This API is used to query the number of assets associated with a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedAssetCountRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedAssetCountResponse"/></returns>
+        public DescribeLocalImageAssociatedAssetCountResponse DescribeLocalImageAssociatedAssetCountSync(DescribeLocalImageAssociatedAssetCountRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedAssetCountResponse>(req, "DescribeLocalImageAssociatedAssetCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the container assets associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedContainerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedContainerListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedContainerListResponse> DescribeLocalImageAssociatedContainerList(DescribeLocalImageAssociatedContainerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedContainerListResponse>(req, "DescribeLocalImageAssociatedContainerList");
+        }
+
+        /// <summary>
+        /// This API is used to query the container assets associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedContainerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedContainerListResponse"/></returns>
+        public DescribeLocalImageAssociatedContainerListResponse DescribeLocalImageAssociatedContainerListSync(DescribeLocalImageAssociatedContainerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedContainerListResponse>(req, "DescribeLocalImageAssociatedContainerList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the sensitive file allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageSensitiveFileWhitelistResponse> DescribeLocalImageSensitiveFileWhitelist(DescribeLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileWhitelistResponse>(req, "DescribeLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to query the sensitive file allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public DescribeLocalImageSensitiveFileWhitelistResponse DescribeLocalImageSensitiveFileWhitelistSync(DescribeLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileWhitelistResponse>(req, "DescribeLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the automatic synchronization policy for the log storage configuration of the current group. After this feature is enabled, the log ingestion and storage configurations of the source account are automatically synchronized to existing and newly managed group member accounts.
         /// </summary>
         /// <param name="req"><see cref="DescribeLogAnalysisAccessAutoSyncConfigRequest"/></param>
@@ -10686,6 +11670,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfoSync(DescribeLogAnalysisPayInfoRequest req)
         {
             return InternalRequestAsync<DescribeLogAnalysisPayInfoResponse>(req, "DescribeLogAnalysisPayInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to search and analyze logs. v3
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSearchRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSearchResponse"/></returns>
+        public Task<DescribeLogAnalysisSearchResponse> DescribeLogAnalysisSearch(DescribeLogAnalysisSearchRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSearchResponse>(req, "DescribeLogAnalysisSearch");
+        }
+
+        /// <summary>
+        /// This API is used to search and analyze logs. v3
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSearchRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSearchResponse"/></returns>
+        public DescribeLogAnalysisSearchResponse DescribeLogAnalysisSearchSync(DescribeLogAnalysisSearchRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSearchResponse>(req, "DescribeLogAnalysisSearch")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12676,6 +13681,45 @@ namespace TencentCloud.Csip.V20221121
         public DescribeSecurityScoreRuleResponse DescribeSecurityScoreRuleSync(DescribeSecurityScoreRuleRequest req)
         {
             return InternalRequestAsync<DescribeSecurityScoreRuleResponse>(req, "DescribeSecurityScoreRule")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the shared quota information of each billing module under the current account, which is used to display the "Edit Shared Quota" dialog.
+        /// 
+        /// This API is used to return the list of accounts with which each module is currently shared, the set of accounts that can be shared with the selected account, the account information of the selected account, and the reason why the account cannot be shared in a single-account scenario. To query quota values (total and used), call DescribeCSCPayInfo.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a parameter error is returned;
+        /// 2. The target account set is the group member accounts converted from the common parameter MemberId (if MemberId is not passed, it degrades to the current logged-in account), which is used to calculate the set of accounts that can be shared with each module and must be within the organization member scope;
+        /// 3. The accounts that can be shared with have excluded the operator, accounts that have already purchased the module quota, and accounts that have already been shared the module quota by other accounts;
+        /// 4. For modules for which the operator has no valid orders, HasOrder returns false, the module cannot be shared (grayed out on the frontend), and the set of accounts that can be shared with is not calculated;
+        /// 5. When the target account is a single member, NonShareableReason returns the reason why the account cannot be shared with the corresponding module (NO_ORDER/SELF/SELF_BOUGHT/SHARED_BY_OTHER), and an empty string when sharing is allowed. When the target account consists of multiple members, per-account reasons are not returned, and this field is an empty string.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeShareQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeShareQuotaInfoResponse"/></returns>
+        public Task<DescribeShareQuotaInfoResponse> DescribeShareQuotaInfo(DescribeShareQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeShareQuotaInfoResponse>(req, "DescribeShareQuotaInfo");
+        }
+
+        /// <summary>
+        /// This API is used to query the shared quota information of each billing module under the current account, which is used to display the "Edit Shared Quota" dialog.
+        /// 
+        /// This API is used to return the list of accounts with which each module is currently shared, the set of accounts that can be shared with the selected account, the account information of the selected account, and the reason why the account cannot be shared in a single-account scenario. To query quota values (total and used), call DescribeCSCPayInfo.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a parameter error is returned;
+        /// 2. The target account set is the group member accounts converted from the common parameter MemberId (if MemberId is not passed, it degrades to the current logged-in account), which is used to calculate the set of accounts that can be shared with each module and must be within the organization member scope;
+        /// 3. The accounts that can be shared with have excluded the operator, accounts that have already purchased the module quota, and accounts that have already been shared the module quota by other accounts;
+        /// 4. For modules for which the operator has no valid orders, HasOrder returns false, the module cannot be shared (grayed out on the frontend), and the set of accounts that can be shared with is not calculated;
+        /// 5. When the target account is a single member, NonShareableReason returns the reason why the account cannot be shared with the corresponding module (NO_ORDER/SELF/SELF_BOUGHT/SHARED_BY_OTHER), and an empty string when sharing is allowed. When the target account consists of multiple members, per-account reasons are not returned, and this field is an empty string.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeShareQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeShareQuotaInfoResponse"/></returns>
+        public DescribeShareQuotaInfoResponse DescribeShareQuotaInfoSync(DescribeShareQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeShareQuotaInfoResponse>(req, "DescribeShareQuotaInfo")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15623,6 +16667,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify the CICD access Token for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="ModifyImageCICDAccessTokenResponse"/></returns>
+        public Task<ModifyImageCICDAccessTokenResponse> ModifyImageCICDAccessToken(ModifyImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<ModifyImageCICDAccessTokenResponse>(req, "ModifyImageCICDAccessToken");
+        }
+
+        /// <summary>
+        /// This API is used to modify the CICD access Token for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="ModifyImageCICDAccessTokenResponse"/></returns>
+        public ModifyImageCICDAccessTokenResponse ModifyImageCICDAccessTokenSync(ModifyImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<ModifyImageCICDAccessTokenResponse>(req, "ModifyImageCICDAccessToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Modify image repository information.
         /// </summary>
         /// <param name="req"><see cref="ModifyImageRegistryRequest"/></param>
@@ -15724,6 +16789,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageVulWhitelistResponse ModifyImageVulWhitelistSync(ModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<ModifyImageVulWhitelistResponse>(req, "ModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the sensitive file allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageSensitiveFileWhitelistResponse> ModifyLocalImageSensitiveFileWhitelist(ModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageSensitiveFileWhitelistResponse>(req, "ModifyLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the sensitive file allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public ModifyLocalImageSensitiveFileWhitelistResponse ModifyLocalImageSensitiveFileWhitelistSync(ModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageSensitiveFileWhitelistResponse>(req, "ModifyLocalImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

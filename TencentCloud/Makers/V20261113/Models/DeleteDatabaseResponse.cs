@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>DELETED on success.</p><p>DELETED on success</p>
+        /// <p>DELETED if the operation is successful.</p><p>DELETED if the operation is successful.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }

@@ -23,25 +23,25 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
+        /// <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>Variable name, up to 255 characters, and must be unique within the same request</p>
+        /// <p>Variable name, up to 255 characters, must be unique within the same request.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// <p>Variable value, up to 1,000 characters</p>
+        /// <p>Variable value, up to 1000 characters.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
-        /// <p>Remarks, up to 255 characters</p>
+        /// <p>Remarks, up to 255 characters.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }

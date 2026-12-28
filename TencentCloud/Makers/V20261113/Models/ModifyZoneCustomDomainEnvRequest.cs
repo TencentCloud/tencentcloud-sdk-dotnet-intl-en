@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Domain name.</p>
+        /// <p>Domain name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }

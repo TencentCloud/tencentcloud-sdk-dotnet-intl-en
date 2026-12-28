@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>ID of the production deployment after the switch</p>
+        /// <p>ID of the production deployment after the switch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }

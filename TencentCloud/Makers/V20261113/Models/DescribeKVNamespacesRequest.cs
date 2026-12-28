@@ -23,31 +23,31 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
+        /// <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
+        /// <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
-        /// <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
+        /// <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
+        /// <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+        /// <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }

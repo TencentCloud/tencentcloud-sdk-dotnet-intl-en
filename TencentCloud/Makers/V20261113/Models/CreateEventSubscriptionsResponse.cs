@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Subscription ID</p>
+        /// <p>Subscription ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubscriptionId")]
         public string SubscriptionId{ get; set; }
 
         /// <summary>
-        /// <p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs</p>
+        /// <p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WebhookToken")]
         public string WebhookToken{ get; set; }

@@ -23,43 +23,43 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
+        /// <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Slug")]
         public string Slug{ get; set; }
 
         /// <summary>
-        /// <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
+        /// <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
+        /// <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Branches")]
         public string[] Branches{ get; set; }
 
         /// <summary>
-        /// <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
+        /// <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoDeploy")]
         public bool? AutoDeploy{ get; set; }
 
         /// <summary>
-        /// <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+        /// <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvironmentVariableInput[] EnvVars{ get; set; }

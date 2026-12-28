@@ -53,7 +53,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public CloudFunctionStatusCodePoint[] StatusCode{ get; set; }
 
         /// <summary>
-        /// <p>Top list of request paths</p>
+        /// <p>Top request paths</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PathTop")]
         public CloudFunctionPathTopItem[] PathTop{ get; set; }

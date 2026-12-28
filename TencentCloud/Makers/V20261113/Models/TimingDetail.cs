@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Unix timestamp in seconds</p>
+        /// <p>Unix timestamp in seconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
-        /// <p>Metric value at this time point</p>
+        /// <p>Metric value at the time point.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }

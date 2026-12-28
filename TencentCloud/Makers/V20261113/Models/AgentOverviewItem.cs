@@ -23,37 +23,37 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
+        /// <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// <p>Metric display name</p>
+        /// <p>Metric display name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
-        /// <p>Metric value</p>
+        /// <p>Metric value.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
-        /// <p>Unit, such as % and s</p>
+        /// <p>Unit, such as % and s.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
-        /// <p>Percentage change compared to the previous period or the same period last year</p>
+        /// <p>Percentage change compared to the previous period or the same period last year.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Yoy")]
         public float? Yoy{ get; set; }
 
         /// <summary>
-        /// <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+        /// <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeltaSemantic")]
         public string DeltaSemantic{ get; set; }

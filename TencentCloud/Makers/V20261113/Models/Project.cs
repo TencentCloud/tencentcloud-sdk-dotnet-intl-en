@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
@@ -35,31 +35,31 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Project status. Normal, Ban, Unlink, Process, Pending, Offline</p>
+        /// <p>Project status. Valid values: Normal, Ban, Unlink, Process, Pending, and Offline.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Site ID</p>
+        /// <p>Site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Acceleration region. mainland, overseas, global</p>
+        /// <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
-        /// <p>Code source. Github, Gitee, Coding, Upload, Gitlab, Bitbucket, Cnb</p>
+        /// <p>Code source. Valid values: Github, Gitee, Coding, Upload, Gitlab, Bitbucket, and Cnb.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
-        /// <p>Create Source. Template, Custom, CLI, Guest</p>
+        /// <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
@@ -71,79 +71,79 @@ namespace TencentCloud.Makers.V20261113.Models
         public string PresetDomain{ get; set; }
 
         /// <summary>
-        /// <p>Preset domain name status</p>
+        /// <p>Preset domain name status.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PresetDomainStatus")]
         public string PresetDomainStatus{ get; set; }
 
         /// <summary>
-        /// <p>Project root directory</p>
+        /// <p>Project root directory.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RootDir")]
         public string RootDir{ get; set; }
 
         /// <summary>
-        /// <p>Build artifact directory</p>
+        /// <p>Build artifact directory.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
-        /// <p>Build command</p>
+        /// <p>Build command.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BuildCmd")]
         public string BuildCmd{ get; set; }
 
         /// <summary>
-        /// <p>Installation command</p>
+        /// <p>Install command.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstallCmd")]
         public string InstallCmd{ get; set; }
 
         /// <summary>
-        /// <p>Framework</p>
+        /// <p>Framework.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
-        /// <p>Node.js version</p>
+        /// <p>Node.js version.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NodejsVersion")]
         public string NodejsVersion{ get; set; }
 
         /// <summary>
-        /// <p>Repository address</p>
+        /// <p>Repository URL.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoUrl")]
         public string RepoUrl{ get; set; }
 
         /// <summary>
-        /// <p>Repository owner</p>
+        /// <p>Repository owner.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoOwner")]
         public string RepoOwner{ get; set; }
 
         /// <summary>
-        /// <p>Repository name</p>
+        /// <p>Repository name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
-        /// <p>Production branch</p>
+        /// <p>Production branch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
-        /// <p>Preview Branch</p>
+        /// <p>Preview branch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoPreBranches")]
         public string[] RepoPreBranches{ get; set; }
 
         /// <summary>
-        /// <p>Deployment region</p>
+        /// <p>Deployment region.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Regions")]
         public Regions Regions{ get; set; }
@@ -155,31 +155,31 @@ namespace TencentCloud.Makers.V20261113.Models
         public ProjectEnvVar[] EnvVars{ get; set; }
 
         /// <summary>
-        /// <p>Custom domain name</p>
+        /// <p>Custom domain.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public CustomDomainItem[] CustomDomains{ get; set; }
 
         /// <summary>
-        /// <p>Last deployment</p>
+        /// <p>Latest deployment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Deployment")]
         public ProjectDeployment Deployment{ get; set; }
 
         /// <summary>
-        /// <p>Whether it is an Agent project. 1: yes, 0: no</p>
+        /// <p>Whether it is an Agent project. 1: Yes; 0: No.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsAgent")]
         public long? IsAgent{ get; set; }
 
         /// <summary>
-        /// <p>Agent framework. Non-Agent project is empty</p>
+        /// <p>Agent framework. This field is empty for non-Agent projects.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AgentFramework")]
         public string AgentFramework{ get; set; }
 
         /// <summary>
-        /// <p>Whether it hits a user-level wildcard domain name. 1: yes, 0: no</p>
+        /// <p>Whether a user-level wildcard domain is matched. 1: Yes; 0: No.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsTld")]
         public long? IsTld{ get; set; }
@@ -195,6 +195,12 @@ namespace TencentCloud.Makers.V20261113.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
+
+        /// <summary>
+        /// <p>Build specification customer contract.</p><p>Enumeration values:</p><ul><li>standard: 4C6G, default tier, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower-tier plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul><p>Default value: standard.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BuildMachine")]
+        public string BuildMachine{ get; set; }
 
 
         /// <summary>
@@ -231,6 +237,7 @@ namespace TencentCloud.Makers.V20261113.Models
             this.SetParamSimple(map, prefix + "IsTld", this.IsTld);
             this.SetParamSimple(map, prefix + "CreatedOn", this.CreatedOn);
             this.SetParamSimple(map, prefix + "ModifiedOn", this.ModifiedOn);
+            this.SetParamSimple(map, prefix + "BuildMachine", this.BuildMachine);
         }
     }
 }

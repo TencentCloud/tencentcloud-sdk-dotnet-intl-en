@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+        /// <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

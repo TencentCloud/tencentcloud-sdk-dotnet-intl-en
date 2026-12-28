@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>ID of the platform-managed PostgreSQL database.</p>
+        /// <p>ID of the platform-hosted PostgreSQL database.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Actual execution scope. ADMIN is returned.</p>
+        /// <p>Actual execution scope. The value ADMIN is returned.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
@@ -53,7 +53,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Rows{ get; set; }
 
         /// <summary>
-        /// <p>Indicates whether the results of the last statement are truncated.</p>
+        /// <p>Whether the result of the last statement is truncated.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Truncated")]
         public bool? Truncated{ get; set; }

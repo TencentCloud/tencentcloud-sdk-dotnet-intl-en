@@ -23,37 +23,37 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Subscription ID</p>
+        /// <p>Subscription ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubscriptionId")]
         public string SubscriptionId{ get; set; }
 
         /// <summary>
-        /// <p>Site ID</p>
+        /// <p>Site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
+        /// <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
-        /// <p>List of subscribed event types</p>
+        /// <p>List of subscribed event types.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EventTypes")]
         public string[] EventTypes{ get; set; }
 
         /// <summary>
-        /// <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
+        /// <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NotificationType")]
         public string NotificationType{ get; set; }
 
         /// <summary>
-        /// <p>Webhook push URL. null for non-webhook methods</p>
+        /// <p>Webhook push URL. It is null for non-webhook methods.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TargetUrl")]
         public string TargetUrl{ get; set; }
@@ -65,13 +65,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public bool? IsActive{ get; set; }
 
         /// <summary>
-        /// <p>Creation time in ISO 8601 format (UTC)</p>
+        /// <p>Creation time in ISO 8601 format (UTC).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
-        /// <p>Update time in ISO 8601 format (UTC)</p>
+        /// <p>Update time in ISO 8601 format (UTC).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }

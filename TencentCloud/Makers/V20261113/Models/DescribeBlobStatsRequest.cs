@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+        /// <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }

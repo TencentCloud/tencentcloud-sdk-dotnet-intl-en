@@ -47,7 +47,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Last active time, in Unix seconds. It is empty if never used.</p>
+        /// <p>Last active time, in Unix seconds. Empty if never used.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Active")]
         public long? Active{ get; set; }

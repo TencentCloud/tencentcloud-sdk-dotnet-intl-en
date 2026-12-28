@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID.</p>
+        /// <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindingId")]
         public string BindingId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID.</p><p>Project ID.</p>
+        /// <p>Project ID.</p><p>Project ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }

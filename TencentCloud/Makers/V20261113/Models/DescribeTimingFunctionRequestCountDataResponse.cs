@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Three curves: Total requests/successful executions/failed executions</p>
+        /// <p>Three curves: total requests, successful executions, and abnormal executions.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public GroupedTypeValueItem[] Data{ get; set; }

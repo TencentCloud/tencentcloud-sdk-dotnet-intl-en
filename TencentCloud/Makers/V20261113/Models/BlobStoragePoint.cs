@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Snapshot time</p>
+        /// <p>Snapshot time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
-        /// <p>Total storage size (in bytes)</p>
+        /// <p>Total storage size, in bytes.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalSizeBytes")]
         public long? TotalSizeBytes{ get; set; }
 
         /// <summary>
-        /// <p>Total number of objects</p>
+        /// <p>Total number of objects.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ObjectCount")]
         public long? ObjectCount{ get; set; }

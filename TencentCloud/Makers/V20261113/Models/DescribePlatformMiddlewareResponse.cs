@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>List of middleware.</p>
+        /// <p>Middleware list.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scripts")]
         public MiddlewareScript[] Scripts{ get; set; }

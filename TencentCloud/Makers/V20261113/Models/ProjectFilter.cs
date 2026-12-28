@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Filter field. ProjectId, Name, Status, Provider</p>
+        /// <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

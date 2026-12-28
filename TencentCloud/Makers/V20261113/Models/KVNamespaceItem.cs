@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Namespace ID</p>
+        /// <p>Namespace ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
-        /// <p>Namespace name</p>
+        /// <p>Namespace name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

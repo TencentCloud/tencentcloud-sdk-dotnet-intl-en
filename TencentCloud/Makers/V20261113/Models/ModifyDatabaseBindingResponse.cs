@@ -41,7 +41,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Bound environment variable prefix.</p><p>Alias.</p>
+        /// <p>Prefix of the bound environment variable.</p><p>Alias.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }

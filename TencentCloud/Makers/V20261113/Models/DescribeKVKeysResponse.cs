@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>List of matched key names, excluding values. If no key is matched, an empty array is returned.</p>
+        /// <p>List of matched key names, excluding values. An empty array is returned if no key matches.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
         /// <summary>
-        /// <p>If there is a next page, pass this value as the Cursor for the next request. If this is the last page, this parameter is an empty string.</p>
+        /// <p>If there is a next page, pass this value as the Cursor for the next request. It is an empty string on the last page.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }

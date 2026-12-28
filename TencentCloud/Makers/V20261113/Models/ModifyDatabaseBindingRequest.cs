@@ -29,19 +29,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+        /// <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID.</p><p>Project ID</p>
+        /// <p>Project ID.</p><p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Environment variable prefix. It must start with a letter and can contain only letters, digits, and underscores, with a maximum length of 63 characters. It must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project</p>
+        /// <p>Environment variable prefix, which must start with a letter and can contain only letters, digits, and underscores. It can contain up to 63 characters and must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }

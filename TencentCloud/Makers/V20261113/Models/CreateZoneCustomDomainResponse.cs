@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Domain name.</p>
+        /// <p>Domain name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// <p>Domain configuration ID</p>
+        /// <p>Domain name configuration ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }

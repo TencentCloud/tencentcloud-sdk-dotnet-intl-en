@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+        /// <p>ID of the KV namespace under this site. It must contain at least one non-whitespace character.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }

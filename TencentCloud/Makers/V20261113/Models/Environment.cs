@@ -41,19 +41,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Associate a branch. Wildcards are supported.</p>
+        /// <p>Associated branch. Wildcards are supported.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Branches")]
         public string[] Branches{ get; set; }
 
         /// <summary>
-        /// <p>Whether to deploy automatically. Production is always true</p>
+        /// <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoDeploy")]
         public bool? AutoDeploy{ get; set; }
 
         /// <summary>
-        /// <p>Bound custom domain name</p>
+        /// <p>Bound custom domain name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public string[] CustomDomains{ get; set; }

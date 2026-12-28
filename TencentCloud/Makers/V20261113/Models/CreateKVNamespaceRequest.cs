@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Namespace name, 1–50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, and cannot be consecutive.</p>
+        /// <p>Namespace name. It must contain 1 to 50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, or appear consecutively.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

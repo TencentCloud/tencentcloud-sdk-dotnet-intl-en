@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// <p>context</p>
+        /// <p>Context</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }

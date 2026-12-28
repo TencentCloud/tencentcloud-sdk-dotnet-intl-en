@@ -29,19 +29,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Database name</p>
+        /// <p>Database name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Display name</p>
+        /// <p>Display name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
-        /// <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+        /// <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Plan")]
         public string Plan{ get; set; }
@@ -53,7 +53,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Region{ get; set; }
 
         /// <summary>
-        /// <p>Site to which the database belongs</p>
+        /// <p>Site to which the database belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
@@ -65,7 +65,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Failure code. Empty when the operation succeeds.</p>
+        /// <p>Failure code. Empty if the operation succeeds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
@@ -77,19 +77,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public bool? StorageOverLimit{ get; set; }
 
         /// <summary>
-        /// <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
+        /// <p>Data API hostname. Not returned if the region is unknown.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataApiHost")]
         public string DataApiHost{ get; set; }
 
         /// <summary>
-        /// <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
+        /// <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataApiUrl")]
         public string DataApiUrl{ get; set; }
 
         /// <summary>
-        /// <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+        /// <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublishableKey")]
         public string PublishableKey{ get; set; }

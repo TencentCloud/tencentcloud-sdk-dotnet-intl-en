@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Filter field name, such as domain, host, and functionName</p>
+        /// <p>Filter field name, such as domain, host, and functionName.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
+        /// <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
-        /// <p>List of filter values</p>
+        /// <p>List of filter values.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }

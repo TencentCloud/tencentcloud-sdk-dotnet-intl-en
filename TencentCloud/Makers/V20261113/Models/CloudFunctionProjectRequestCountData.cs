@@ -23,31 +23,31 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Site region: mainland or intl</p>
+        /// <p>Site region. Valid values: mainland and intl.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Site")]
         public string Site{ get; set; }
 
         /// <summary>
-        /// <p>Query scope</p>
+        /// <p>Query scope.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scope")]
         public CloudFunctionProjectRequestCountScope Scope{ get; set; }
 
         /// <summary>
-        /// <p>Aligned query start UTC millisecond timestamp</p>
+        /// <p>Aligned query start UTC timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
-        /// <p>Aligned query end UTC millisecond timestamp</p>
+        /// <p>Aligned query end UTC timestamp in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
-        /// <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+        /// <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Items")]
         public CloudFunctionProjectRequestCountItem[] Items{ get; set; }

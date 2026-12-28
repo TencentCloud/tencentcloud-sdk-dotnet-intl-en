@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Domain{ get; set; }
 
         /// <summary>
-        /// <p>Environment slug after toggling</p>
+        /// <p>slug of the environment after switching.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }

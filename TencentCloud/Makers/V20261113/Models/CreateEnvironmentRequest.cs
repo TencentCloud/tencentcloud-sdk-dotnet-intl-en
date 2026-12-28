@@ -35,31 +35,31 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Environment name, 2 to 32 characters</p>
+        /// <p>Environment name, 2–32 characters</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
+        /// <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Slug")]
         public string Slug{ get; set; }
 
         /// <summary>
-        /// <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
+        /// <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Branches")]
         public string[] Branches{ get; set; }
 
         /// <summary>
-        /// <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
+        /// <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoDeploy")]
         public bool? AutoDeploy{ get; set; }
 
         /// <summary>
-        /// <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+        /// <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvironmentVariableInput[] EnvVars{ get; set; }

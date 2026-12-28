@@ -29,19 +29,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public TenantTokenData TokenData{ get; set; }
 
         /// <summary>
-        /// <p>AppId of the account</p>
+        /// <p>Account AppId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
-        /// <p>Uin of the root account</p>
+        /// <p>Root account Uin</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// <p>Uin of the caller sub-account</p>
+        /// <p>Caller sub-account Uin</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }

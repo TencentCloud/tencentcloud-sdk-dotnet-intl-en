@@ -23,19 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Topic</p>
+        /// <p>Topic.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// <p>Time interval</p>
+        /// <p>Time interval.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
-        /// <p>context</p>
+        /// <p>Context.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }

@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+        /// <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubscriptionIds")]
         public string[] SubscriptionIds{ get; set; }

@@ -41,13 +41,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string SourceKey{ get; set; }
 
         /// <summary>
-        /// <p>Tencent Cloud COS bucket temporary secret ID.</p>
+        /// <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
-        /// <p>Tencent Cloud COS bucket temporary secret Key.</p>
+        /// <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }

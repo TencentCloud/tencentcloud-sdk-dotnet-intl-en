@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+        /// <p>Only query these domains. If not specified, all domains under the project are returned.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public CustomDomainInput[] CustomDomains{ get; set; }

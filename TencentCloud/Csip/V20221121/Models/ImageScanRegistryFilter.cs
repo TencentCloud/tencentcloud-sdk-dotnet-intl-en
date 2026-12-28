@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Repository type</p>
+        /// <p>Repository type.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string[] RegistryType{ get; set; }
 
         /// <summary>
-        /// <p>Repository namespace</p>
+        /// <p>Repository namespace.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Namespace")]
         public string[] Namespace{ get; set; }

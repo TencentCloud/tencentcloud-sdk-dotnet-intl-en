@@ -23,25 +23,25 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Site ID</p>
+        /// <p>Zone ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Custom domain name</p>
+        /// <p>Custom domain name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// <p>Environment slug. If not passed, it is determined by the backend.</p>
+        /// <p>Environment slug. If not specified, it is determined by the backend.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }

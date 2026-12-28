@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Request and traffic time series list</p>
+        /// <p>List of request and traffic time series.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeSeries")]
         public BlobTimeSeriesItem[] TimeSeries{ get; set; }
 
         /// <summary>
-        /// <p>Storage capacity snapshot curve</p>
+        /// <p>Storage capacity snapshot curve.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Storage")]
         public BlobStoragePoint[] Storage{ get; set; }

@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Variable ID</p>
+        /// <p>Variable ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>Variable name</p>
+        /// <p>Variable name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// <p>Variable value</p>
+        /// <p>Variable value.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Comment{ get; set; }
 
         /// <summary>
-        /// <p>Effective environment slug</p>
+        /// <p>slug of the environment where the variable takes effect.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string[] Env{ get; set; }

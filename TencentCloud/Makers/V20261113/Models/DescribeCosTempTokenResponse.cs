@@ -35,19 +35,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Region{ get; set; }
 
         /// <summary>
-        /// <p>Upload path, format: appId/projectName/timestamp</p>
+        /// <p>Upload path in the format of appId/projectName/timestamp</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
-        /// <p>Temporary key expiration time in Unix seconds</p>
+        /// <p>Expiration time of the temporary key, in Unix seconds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
-        /// <p>Time when the temporary key expires in ISO 8601</p>
+        /// <p>Expiration time of the temporary key, in ISO 8601 format</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Expiration")]
         public string Expiration{ get; set; }

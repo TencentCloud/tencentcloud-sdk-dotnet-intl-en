@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public Database[] Databases{ get; set; }
 
         /// <summary>
-        /// <p>Total number of filtered entries, ignoring pagination</p>
+        /// <p>Total number of filtered records, ignoring pagination</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

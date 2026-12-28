@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Bucket start UTC millisecond timestamp</p>
+        /// <p>Bucket start time in UTC milliseconds timestamp.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ts")]
         public long? Ts{ get; set; }
 
         /// <summary>
-        /// <p>Resource usage (MB·ms)</p>
+        /// <p>Resource usage (MB·ms).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sum")]
         public float? Sum{ get; set; }
 
         /// <summary>
-        /// <p>Billing metric GB·s</p>
+        /// <p>Billing unit: GB·s.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GbSeconds")]
         public float? GbSeconds{ get; set; }

@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Variable name, up to 255 characters.</p>
+        /// <p>Variable name, up to 255 characters</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// <p>Variable value, up to 1000 characters.</p>
+        /// <p>Variable value, up to 1000 characters</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
@@ -41,13 +41,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>Remarks, up to 255 characters.</p>
+        /// <p>Remarks, up to 255 characters</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
-        /// <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+        /// <p>slug of the environment where the variable takes effect, such as Production and Preview. Environments of multiple lines with the same Key cannot overlap.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string[] Env{ get; set; }

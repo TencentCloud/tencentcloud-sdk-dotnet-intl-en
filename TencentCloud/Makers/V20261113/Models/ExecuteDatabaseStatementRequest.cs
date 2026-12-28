@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+        /// <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Parameters{ get; set; }
 
         /// <summary>
-        /// <p>Workspace ID. It must belong to the current account.</p>
+        /// <p>Workspace ID, which must belong to the current account.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }

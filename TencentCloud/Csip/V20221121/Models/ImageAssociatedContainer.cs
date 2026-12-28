@@ -47,19 +47,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string PodIp{ get; set; }
 
         /// <summary>
-        /// <p>Account name to which the pod belongs</p>
+        /// <p>Account name to which the pod belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
-        /// <p>appid of the account associated with the pod</p>
+        /// <p>appid of the account to which the pod belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
-        /// <p>uin of the account to which the pod belongs</p>
+        /// <p>uin of the account to which the pod belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
@@ -77,19 +77,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string ClusterName{ get; set; }
 
         /// <summary>
-        /// <p>Cluster status.</p><p>Enumeration values: </p><ul><li>Running: Running, </li><li>Exception: Exception, </li><li>Unknown: Unknown, </li><li>Creating: Creating.</li></ul>
+        /// <p>Cluster status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Exception: Exceptional</li><li>Unknown: Unknown</li><li>Creating: Creating</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
-        /// <p>Image cmd</p>
+        /// <p>Image cmd.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
-        /// <p>Pod unique id</p>
+        /// <p>Unique Pod id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
@@ -99,6 +99,12 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterCaMd5")]
         public string ClusterCaMd5{ get; set; }
+
+        /// <summary>
+        /// <p>Container asset status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Unknown: Unknown</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
+        public string ContainerStatus{ get; set; }
 
 
         /// <summary>
@@ -119,6 +125,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "Cmd", this.Cmd);
             this.SetParamSimple(map, prefix + "PodId", this.PodId);
             this.SetParamSimple(map, prefix + "ClusterCaMd5", this.ClusterCaMd5);
+            this.SetParamSimple(map, prefix + "ContainerStatus", this.ContainerStatus);
         }
     }
 }

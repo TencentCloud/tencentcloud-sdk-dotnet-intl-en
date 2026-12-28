@@ -29,25 +29,25 @@ namespace TencentCloud.Makers.V20261113.Models
         public string MetricName{ get; set; }
 
         /// <summary>
-        /// <p>Cumulative value over the interval</p>
+        /// <p>Cumulative value over the interval.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sum")]
         public float? Sum{ get; set; }
 
         /// <summary>
-        /// <p>Maximum value over the interval</p>
+        /// <p>Maximum value over the interval.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
-        /// <p>Average value over the interval</p>
+        /// <p>Average value over the interval.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Avg")]
         public float? Avg{ get; set; }
 
         /// <summary>
-        /// <p>Time series detail points</p>
+        /// <p>Time series data points.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Detail")]
         public TimingDetail[] Detail{ get; set; }

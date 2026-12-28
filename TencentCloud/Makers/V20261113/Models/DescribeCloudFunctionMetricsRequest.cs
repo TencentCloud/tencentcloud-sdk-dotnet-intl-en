@@ -23,49 +23,49 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
+        /// <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>End time in the same format as StartTime</p>
+        /// <p>End time in the same format as StartTime.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
+        /// <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
-        /// <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
+        /// <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
-        /// <p>Project ID, filter by single project</p>
+        /// <p>Project ID. Filters by a single project.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Project type: cloud_function, agent</p>
+        /// <p>Project type: cloud_function, agent.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectType")]
         public string ProjectType{ get; set; }
 
         /// <summary>
-        /// <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+        /// <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }

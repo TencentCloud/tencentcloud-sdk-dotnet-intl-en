@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+        /// <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
@@ -41,25 +41,25 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
+        /// <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeRange")]
         public string TimeRange{ get; set; }
 
         /// <summary>
-        /// <p>Environment filter: all, production, preview. Default: all</p>
+        /// <p>Environment filter: all, production, preview. Default value: all.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
-        /// <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
+        /// <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+        /// <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }

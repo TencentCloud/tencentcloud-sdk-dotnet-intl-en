@@ -29,13 +29,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+        /// <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
-        /// <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+        /// <p>UTF-8 text, 1–512 bytes. Spaces are retained. C0/C1 control characters (including DEL) or unpaired UTF-16 surrogates are not allowed.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }

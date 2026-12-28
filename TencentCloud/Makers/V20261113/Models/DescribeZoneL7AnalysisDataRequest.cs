@@ -29,19 +29,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+        /// <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// <p>End time in ISO 8601 format with a time zone</p>
+        /// <p>End time in ISO 8601 format with time zone</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Time granularity: min, 5min, hour, and day</p>
+        /// <p>Time granularity: min, 5min, hour, day</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }

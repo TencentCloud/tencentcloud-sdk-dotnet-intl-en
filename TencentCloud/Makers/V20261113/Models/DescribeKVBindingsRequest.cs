@@ -29,13 +29,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
+        /// <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
-        /// <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+        /// <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+        /// <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }

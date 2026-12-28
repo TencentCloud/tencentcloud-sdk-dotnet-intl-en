@@ -23,37 +23,37 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Fixed to authenticator.</p><p>Fixed authenticator.</p>
+        /// <p>Fixed value: authenticator.</p><p>Fixed value: authenticator</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
-        /// <p>Public key of the Data API, starting with pk_. If it does not exist, this parameter is not returned.</p><p>Starts with pk_. If it does not exist in the ledger, this parameter is not returned.</p>
+        /// <p>Public key of Data API, starting with pk_. This field is not returned if it does not exist.</p><p>Starts with pk_. This field is not returned if it does not exist in the ledger.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublishableKey")]
         public string PublishableKey{ get; set; }
 
         /// <summary>
-        /// <p>Used only on the server, starting with sk_. If it does not exist, this parameter is not returned.</p><p>Starts with sk_. Can only be placed on the server. If it does not exist in the ledger, this parameter is not returned.</p>
+        /// <p>Used only on the server side, starting with sk_. This field is not returned if it does not exist.</p><p>Starts with sk_. It can only be stored on the server side. This field is not returned if it does not exist in the ledger.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
-        /// <p>Hostname of the Data API. If it is unavailable, this parameter is not returned.</p><p>Hostname of the Data API.</p>
+        /// <p>Hostname of Data API. This field is not returned if it is unavailable.</p><p>Hostname of Data API</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataApiHost")]
         public string DataApiHost{ get; set; }
 
         /// <summary>
-        /// <p>Address of the Data API. If it is unavailable, this parameter is not returned.</p><p>https://{DataApiHost}/rest/v1</p>
+        /// <p>Data API URL. This field is not returned if it is unavailable.</p><p>https://{DataApiHost}/rest/v1</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataApiUrl")]
         public string DataApiUrl{ get; set; }

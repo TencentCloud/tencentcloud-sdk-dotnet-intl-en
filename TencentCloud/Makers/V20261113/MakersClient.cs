@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.intl.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1452";
+       private const string sdkVersion = "SDK_NET_3.0.1454";
 
         /// <summary>
         /// Client constructor.
@@ -51,7 +51,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to bind a READY database to a project in the same site. In the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
+        /// This API is used to bind a READY database to a project in the same site. On the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
         /// </summary>
         /// <param name="req"><see cref="BindDatabaseRequest"/></param>
         /// <returns><see cref="BindDatabaseResponse"/></returns>
@@ -61,7 +61,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to bind a READY database to a project in the same site. In the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
+        /// This API is used to bind a READY database to a project in the same site. On the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
         /// </summary>
         /// <param name="req"><see cref="BindDatabaseRequest"/></param>
         /// <returns><see cref="BindDatabaseResponse"/></returns>
@@ -72,7 +72,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to bind the new KV namespaces under the current account and site to live projects in the same site by variable name. Old KV namespaces are not accepted. No business fields are returned upon success.
+        /// This API is used to bind a new KV namespace under the current account and site to a live project at the same site by variable name. Old KV namespaces are not accepted. No business fields are returned on success.
         /// </summary>
         /// <param name="req"><see cref="BindKVNamespaceToProjectRequest"/></param>
         /// <returns><see cref="BindKVNamespaceToProjectResponse"/></returns>
@@ -82,7 +82,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to bind the new KV namespaces under the current account and site to live projects in the same site by variable name. Old KV namespaces are not accepted. No business fields are returned upon success.
+        /// This API is used to bind a new KV namespace under the current account and site to a live project at the same site by variable name. Old KV namespaces are not accepted. No business fields are returned on success.
         /// </summary>
         /// <param name="req"><see cref="BindKVNamespaceToProjectRequest"/></param>
         /// <returns><see cref="BindKVNamespaceToProjectResponse"/></returns>
@@ -114,7 +114,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to cancel a deployment in the Pending or Process state.
+        /// This API is used to cancel a deployment in the `Pending` or `Process` state.
         /// </summary>
         /// <param name="req"><see cref="CancelDeploymentRequest"/></param>
         /// <returns><see cref="CancelDeploymentResponse"/></returns>
@@ -124,7 +124,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to cancel a deployment in the Pending or Process state.
+        /// This API is used to cancel a deployment in the `Pending` or `Process` state.
         /// </summary>
         /// <param name="req"><see cref="CancelDeploymentRequest"/></param>
         /// <returns><see cref="CancelDeploymentResponse"/></returns>
@@ -135,7 +135,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a platform-managed PostgreSQL database. It is synchronous, and Status is READY when successful. Use DatabaseRegion for the database region instead of the common Region parameter. You can optionally bind it to a project after it is ready.
+        /// This API is used to create a platform-managed PostgreSQL instance. It is completed synchronously, and Status is READY on success. Use DatabaseRegion instead of the common parameter Region for the database region. You can optionally bind it to a project after it is ready.
         /// </summary>
         /// <param name="req"><see cref="CreateDatabaseRequest"/></param>
         /// <returns><see cref="CreateDatabaseResponse"/></returns>
@@ -145,7 +145,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a platform-managed PostgreSQL database. It is synchronous, and Status is READY when successful. Use DatabaseRegion for the database region instead of the common Region parameter. You can optionally bind it to a project after it is ready.
+        /// This API is used to create a platform-managed PostgreSQL instance. It is completed synchronously, and Status is READY on success. Use DatabaseRegion instead of the common parameter Region for the database region. You can optionally bind it to a project after it is ready.
         /// </summary>
         /// <param name="req"><see cref="CreateDatabaseRequest"/></param>
         /// <returns><see cref="CreateDatabaseResponse"/></returns>
@@ -156,7 +156,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a deployment. When uploading an artifact, pass Upload for ViaMeta and Provider, and pass the path of the uploaded object for TempBucketPath.
+        /// This API is used to create a deployment. When uploading artifacts, pass `Upload` for `ViaMeta` and `Provider`, and pass the path of the uploaded object for `TempBucketPath`.
         /// </summary>
         /// <param name="req"><see cref="CreateDeploymentRequest"/></param>
         /// <returns><see cref="CreateDeploymentResponse"/></returns>
@@ -166,7 +166,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a deployment. When uploading an artifact, pass Upload for ViaMeta and Provider, and pass the path of the uploaded object for TempBucketPath.
+        /// This API is used to create a deployment. When uploading artifacts, pass `Upload` for `ViaMeta` and `Provider`, and pass the path of the uploaded object for `TempBucketPath`.
         /// </summary>
         /// <param name="req"><see cref="CreateDeploymentRequest"/></param>
         /// <returns><see cref="CreateDeploymentResponse"/></returns>
@@ -177,7 +177,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+        /// This API is used to create a custom environment (Custom type) for a project. You can specify the environment Slug, associated Git branch, auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
         /// </summary>
         /// <param name="req"><see cref="CreateEnvironmentRequest"/></param>
         /// <returns><see cref="CreateEnvironmentResponse"/></returns>
@@ -187,7 +187,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+        /// This API is used to create a custom environment (Custom type) for a project. You can specify the environment Slug, associated Git branch, auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
         /// </summary>
         /// <param name="req"><see cref="CreateEnvironmentRequest"/></param>
         /// <returns><see cref="CreateEnvironmentResponse"/></returns>
@@ -198,7 +198,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+        /// This API is used to create an event subscription at a site. When events such as project deployment, project changes, and domain changes occur, notifications are pushed according to the notification method. Only one subscription can be created for each notification method at each site. For the Webhook method, you need to provide a push URL. When pushing, the WebhookToken is used by the receiver to verify the source. If it is not specified, it is automatically generated.
         /// </summary>
         /// <param name="req"><see cref="CreateEventSubscriptionsRequest"/></param>
         /// <returns><see cref="CreateEventSubscriptionsResponse"/></returns>
@@ -208,7 +208,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+        /// This API is used to create an event subscription at a site. When events such as project deployment, project changes, and domain changes occur, notifications are pushed according to the notification method. Only one subscription can be created for each notification method at each site. For the Webhook method, you need to provide a push URL. When pushing, the WebhookToken is used by the receiver to verify the source. If it is not specified, it is automatically generated.
         /// </summary>
         /// <param name="req"><see cref="CreateEventSubscriptionsRequest"/></param>
         /// <returns><see cref="CreateEventSubscriptionsResponse"/></returns>
@@ -219,7 +219,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a new KV namespace in an explicitly specified site and return its NamespaceId. NamespaceId cannot be passed in during creation.
+        /// This API is used to create a new KV namespace in an explicitly specified site and return its `NamespaceId`. `NamespaceId` cannot be passed in during creation.
         /// </summary>
         /// <param name="req"><see cref="CreateKVNamespaceRequest"/></param>
         /// <returns><see cref="CreateKVNamespaceResponse"/></returns>
@@ -229,7 +229,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a new KV namespace in an explicitly specified site and return its NamespaceId. NamespaceId cannot be passed in during creation.
+        /// This API is used to create a new KV namespace in an explicitly specified site and return its `NamespaceId`. `NamespaceId` cannot be passed in during creation.
         /// </summary>
         /// <param name="req"><see cref="CreateKVNamespaceRequest"/></param>
         /// <returns><see cref="CreateKVNamespaceResponse"/></returns>
@@ -261,7 +261,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to issue a sub-API token for a tenant (Type is tenant). A sub-token can only access projects with the same TenantId. A tenant can have only one sub-token. Issuing it again renews the same token with the new Expired value and returns the same token. You can delete it by TenantId using the DeleteTokens API.
+        /// This API is used to issue a sub API Token for a tenant (Type is tenant). A sub Token can only access projects with the same TenantId. A tenant can have only one sub Token. Issuing it again renews it based on the new Expired value and returns the same Token. You can delete it by TenantId using the DeleteTokens API.
         /// </summary>
         /// <param name="req"><see cref="CreateTenantTokenRequest"/></param>
         /// <returns><see cref="CreateTenantTokenResponse"/></returns>
@@ -271,7 +271,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to issue a sub-API token for a tenant (Type is tenant). A sub-token can only access projects with the same TenantId. A tenant can have only one sub-token. Issuing it again renews the same token with the new Expired value and returns the same token. You can delete it by TenantId using the DeleteTokens API.
+        /// This API is used to issue a sub API Token for a tenant (Type is tenant). A sub Token can only access projects with the same TenantId. A tenant can have only one sub Token. Issuing it again renews it based on the new Expired value and returns the same Token. You can delete it by TenantId using the DeleteTokens API.
         /// </summary>
         /// <param name="req"><see cref="CreateTenantTokenRequest"/></param>
         /// <returns><see cref="CreateTenantTokenResponse"/></returns>
@@ -282,7 +282,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Bind a custom domain name to a specified environment of a project.
+        /// This API is used to bind a custom domain to a specified environment of a project.
         /// </summary>
         /// <param name="req"><see cref="CreateZoneCustomDomainRequest"/></param>
         /// <returns><see cref="CreateZoneCustomDomainResponse"/></returns>
@@ -292,7 +292,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Bind a custom domain name to a specified environment of a project.
+        /// This API is used to bind a custom domain to a specified environment of a project.
         /// </summary>
         /// <param name="req"><see cref="CreateZoneCustomDomainRequest"/></param>
         /// <returns><see cref="CreateZoneCustomDomainResponse"/></returns>
@@ -303,7 +303,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the API returns success directly. If the database is in the MIGRATING state, the API rejects the request.
+        /// This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the deletion succeeds directly. If it is in the MIGRATING state, the deletion is rejected.
         /// </summary>
         /// <param name="req"><see cref="DeleteDatabaseRequest"/></param>
         /// <returns><see cref="DeleteDatabaseResponse"/></returns>
@@ -313,7 +313,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the API returns success directly. If the database is in the MIGRATING state, the API rejects the request.
+        /// This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the deletion succeeds directly. If it is in the MIGRATING state, the deletion is rejected.
         /// </summary>
         /// <param name="req"><see cref="DeleteDatabaseRequest"/></param>
         /// <returns><see cref="DeleteDatabaseResponse"/></returns>
@@ -324,7 +324,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+        /// This API is used to delete a custom environment of a project. Built-in environments (Production and Preview) cannot be deleted. After deletion, the deployment records under this environment are moved to the Preview environment. Environment variables that apply only to this environment are deleted, and for variables shared by multiple environments, only the scope of this environment is removed.
         /// </summary>
         /// <param name="req"><see cref="DeleteEnvironmentRequest"/></param>
         /// <returns><see cref="DeleteEnvironmentResponse"/></returns>
@@ -334,7 +334,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+        /// This API is used to delete a custom environment of a project. Built-in environments (Production and Preview) cannot be deleted. After deletion, the deployment records under this environment are moved to the Preview environment. Environment variables that apply only to this environment are deleted, and for variables shared by multiple environments, only the scope of this environment is removed.
         /// </summary>
         /// <param name="req"><see cref="DeleteEnvironmentRequest"/></param>
         /// <returns><see cref="DeleteEnvironmentResponse"/></returns>
@@ -345,7 +345,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+        /// This API is used to delete event subscriptions under a site in batches. A maximum of 100 subscriptions can be deleted at a time, and duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
         /// </summary>
         /// <param name="req"><see cref="DeleteEventSubscriptionsRequest"/></param>
         /// <returns><see cref="DeleteEventSubscriptionsResponse"/></returns>
@@ -355,7 +355,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+        /// This API is used to delete event subscriptions under a site in batches. A maximum of 100 subscriptions can be deleted at a time, and duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
         /// </summary>
         /// <param name="req"><see cref="DeleteEventSubscriptionsRequest"/></param>
         /// <returns><see cref="DeleteEventSubscriptionsResponse"/></returns>
@@ -366,7 +366,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a new KV namespace that is not bound to any project in the specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
+        /// This API is used to delete a new KV namespace that is no longer bound to any project in a specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
         /// </summary>
         /// <param name="req"><see cref="DeleteKVNamespaceRequest"/></param>
         /// <returns><see cref="DeleteKVNamespaceResponse"/></returns>
@@ -376,7 +376,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a new KV namespace that is not bound to any project in the specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
+        /// This API is used to delete a new KV namespace that is no longer bound to any project in a specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
         /// </summary>
         /// <param name="req"><see cref="DeleteKVNamespaceRequest"/></param>
         /// <returns><see cref="DeleteKVNamespaceResponse"/></returns>
@@ -387,7 +387,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed to not exist, the deletion is also considered successful. If the namespace does not exist, you do not have the required permissions, or a service error occurs, the deletion is not considered successful.
+        /// This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed not to exist, the operation is also considered successful. However, if the namespace does not exist, you do not have the required permissions, or a service error occurs, the operation is not considered successful.
         /// </summary>
         /// <param name="req"><see cref="DeleteKVRecordRequest"/></param>
         /// <returns><see cref="DeleteKVRecordResponse"/></returns>
@@ -397,7 +397,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed to not exist, the deletion is also considered successful. If the namespace does not exist, you do not have the required permissions, or a service error occurs, the deletion is not considered successful.
+        /// This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed not to exist, the operation is also considered successful. However, if the namespace does not exist, you do not have the required permissions, or a service error occurs, the operation is not considered successful.
         /// </summary>
         /// <param name="req"><see cref="DeleteKVRecordRequest"/></param>
         /// <returns><see cref="DeleteKVRecordResponse"/></returns>
@@ -408,7 +408,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete the platform request middleware.
+        /// This API is used to delete platform request middleware.
         /// </summary>
         /// <param name="req"><see cref="DeletePlatformMiddlewareRequest"/></param>
         /// <returns><see cref="DeletePlatformMiddlewareResponse"/></returns>
@@ -418,7 +418,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete the platform request middleware.
+        /// This API is used to delete platform request middleware.
         /// </summary>
         /// <param name="req"><see cref="DeletePlatformMiddlewareRequest"/></param>
         /// <returns><see cref="DeletePlatformMiddlewareResponse"/></returns>
@@ -429,7 +429,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Delete a project. In-progress builds prevent deletion.
+        /// This API is used to delete a project. In-progress builds prevent the deletion.
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectRequest"/></param>
         /// <returns><see cref="DeleteProjectResponse"/></returns>
@@ -439,7 +439,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Delete a project. In-progress builds prevent deletion.
+        /// This API is used to delete a project. In-progress builds prevent the deletion.
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectRequest"/></param>
         /// <returns><see cref="DeleteProjectResponse"/></returns>
@@ -450,7 +450,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Unbind a custom domain name from a project by domain name.
+        /// This API is used to unbind a custom domain from a project by domain.
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectCustomDomainsRequest"/></param>
         /// <returns><see cref="DeleteProjectCustomDomainsResponse"/></returns>
@@ -460,7 +460,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Unbind a custom domain name from a project by domain name.
+        /// This API is used to unbind a custom domain from a project by domain.
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectCustomDomainsRequest"/></param>
         /// <returns><see cref="DeleteProjectCustomDomainsResponse"/></returns>
@@ -471,7 +471,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Delete environment variables by EnvVars. Match by Id or Key. Value is required but not used for matching. You can pass any value.
+        /// This API is used to delete environment variables by EnvVars. Matching is performed by Id or Key. Value is required but not used for matching, and any value can be passed.
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectEnvsRequest"/></param>
         /// <returns><see cref="DeleteProjectEnvsResponse"/></returns>
@@ -481,7 +481,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Delete environment variables by EnvVars. Match by Id or Key. Value is required but not used for matching. You can pass any value.
+        /// This API is used to delete environment variables by EnvVars. Matching is performed by Id or Key. Value is required but not used for matching, and any value can be passed.
         /// </summary>
         /// <param name="req"><see cref="DeleteProjectEnvsRequest"/></param>
         /// <returns><see cref="DeleteProjectEnvsResponse"/></returns>
@@ -492,7 +492,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete an API token by TokenId, or invalidate all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
+        /// This API is used to delete an API token by TokenId, or revoke all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
         /// </summary>
         /// <param name="req"><see cref="DeleteTokensRequest"/></param>
         /// <returns><see cref="DeleteTokensResponse"/></returns>
@@ -502,7 +502,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to delete an API token by TokenId, or invalidate all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
+        /// This API is used to delete an API token by TokenId, or revoke all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
         /// </summary>
         /// <param name="req"><see cref="DeleteTokensRequest"/></param>
         /// <returns><see cref="DeleteTokensResponse"/></returns>
@@ -513,7 +513,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+        /// This API is used to query site-level KPI overviews, time series charts, and project-based paginated details for Agent calls, model calls, error rates, average latency, and Token consumption.
         /// </summary>
         /// <param name="req"><see cref="DescribeAgentMetricsByZoneRequest"/></param>
         /// <returns><see cref="DescribeAgentMetricsByZoneResponse"/></returns>
@@ -523,7 +523,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+        /// This API is used to query site-level KPI overviews, time series charts, and project-based paginated details for Agent calls, model calls, error rates, average latency, and Token consumption.
         /// </summary>
         /// <param name="req"><see cref="DescribeAgentMetricsByZoneRequest"/></param>
         /// <returns><see cref="DescribeAgentMetricsByZoneResponse"/></returns>
@@ -534,7 +534,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+        /// This API is used to query the read/write request counts, upstream/downstream traffic time series, and storage capacity snapshot curves of blobs under a site or a specified project.
         /// </summary>
         /// <param name="req"><see cref="DescribeBlobStatsRequest"/></param>
         /// <returns><see cref="DescribeBlobStatsResponse"/></returns>
@@ -544,7 +544,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+        /// This API is used to query the read/write request counts, upstream/downstream traffic time series, and storage capacity snapshot curves of blobs under a site or a specified project.
         /// </summary>
         /// <param name="req"><see cref="DescribeBlobStatsRequest"/></param>
         /// <returns><see cref="DescribeBlobStatsResponse"/></returns>
@@ -555,7 +555,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+        /// This API is used to query the time series data of cloud function or Agent invocations, execution duration, memory usage, resource usage, status code distribution, error rate, and Top paths.
         /// </summary>
         /// <param name="req"><see cref="DescribeCloudFunctionMetricsRequest"/></param>
         /// <returns><see cref="DescribeCloudFunctionMetricsResponse"/></returns>
@@ -565,7 +565,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+        /// This API is used to query the time series data of cloud function or Agent invocations, execution duration, memory usage, resource usage, status code distribution, error rate, and Top paths.
         /// </summary>
         /// <param name="req"><see cref="DescribeCloudFunctionMetricsRequest"/></param>
         /// <returns><see cref="DescribeCloudFunctionMetricsResponse"/></returns>
@@ -597,7 +597,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Get the COS bucket, region, target path, and temporary key for uploading artifacts.
+        /// This API is used to obtain the COS bucket, region, target path, and temporary credentials for uploading artifacts.
         /// </summary>
         /// <param name="req"><see cref="DescribeCosTempTokenRequest"/></param>
         /// <returns><see cref="DescribeCosTempTokenResponse"/></returns>
@@ -607,7 +607,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Get the COS bucket, region, target path, and temporary key for uploading artifacts.
+        /// This API is used to obtain the COS bucket, region, target path, and temporary credentials for uploading artifacts.
         /// </summary>
         /// <param name="req"><see cref="DescribeCosTempTokenRequest"/></param>
         /// <returns><see cref="DescribeCosTempTokenResponse"/></returns>
@@ -618,7 +618,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list the projects bound to a database in descending order by binding time.
+        /// This API is used to list the projects bound to a library in descending order by binding time.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabaseBindingsRequest"/></param>
         /// <returns><see cref="DescribeDatabaseBindingsResponse"/></returns>
@@ -628,7 +628,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list the projects bound to a database in descending order by binding time.
+        /// This API is used to list the projects bound to a library in descending order by binding time.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabaseBindingsRequest"/></param>
         /// <returns><see cref="DescribeDatabaseBindingsResponse"/></returns>
@@ -660,7 +660,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list tables and views under the public schema. The database must be in the READY state.
+        /// This API is used to list tables and views under `public`. The database must be `READY`.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabaseObjectsRequest"/></param>
         /// <returns><see cref="DescribeDatabaseObjectsResponse"/></returns>
@@ -670,7 +670,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list tables and views under the public schema. The database must be in the READY state.
+        /// This API is used to list tables and views under `public`. The database must be `READY`.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabaseObjectsRequest"/></param>
         /// <returns><see cref="DescribeDatabaseObjectsResponse"/></returns>
@@ -681,7 +681,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the account database quota. Used counts the undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
+        /// This API is used to query the account database quota. Used counts undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabaseQuotaRequest"/></param>
         /// <returns><see cref="DescribeDatabaseQuotaResponse"/></returns>
@@ -691,7 +691,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the account database quota. Used counts the undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
+        /// This API is used to query the account database quota. Used counts undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabaseQuotaRequest"/></param>
         /// <returns><see cref="DescribeDatabaseQuotaResponse"/></returns>
@@ -702,7 +702,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list the undeleted databases under the specified AppId in descending order by creation time. If PageSize is not specified, all databases are returned.
+        /// This API is used to list the databases that are not deleted under the specified AppId, in descending order by creation time. If PageSize is not specified, all databases are returned.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabasesRequest"/></param>
         /// <returns><see cref="DescribeDatabasesResponse"/></returns>
@@ -712,7 +712,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list the undeleted databases under the specified AppId in descending order by creation time. If PageSize is not specified, all databases are returned.
+        /// This API is used to list the databases that are not deleted under the specified AppId, in descending order by creation time. If PageSize is not specified, all databases are returned.
         /// </summary>
         /// <param name="req"><see cref="DescribeDatabasesRequest"/></param>
         /// <returns><see cref="DescribeDatabasesResponse"/></returns>
@@ -723,7 +723,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Return the access address of the build log.
+        /// This API is used to return the access URL of build logs.
         /// </summary>
         /// <param name="req"><see cref="DescribeDeploymentLogRequest"/></param>
         /// <returns><see cref="DescribeDeploymentLogResponse"/></returns>
@@ -733,7 +733,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Return the access address of the build log.
+        /// This API is used to return the access URL of build logs.
         /// </summary>
         /// <param name="req"><see cref="DescribeDeploymentLogRequest"/></param>
         /// <returns><see cref="DescribeDeploymentLogResponse"/></returns>
@@ -744,7 +744,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Query deployment records of a project.
+        /// This API is used to query the deployment records of a project.
         /// </summary>
         /// <param name="req"><see cref="DescribeDeploymentsRequest"/></param>
         /// <returns><see cref="DescribeDeploymentsResponse"/></returns>
@@ -754,7 +754,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Query deployment records of a project.
+        /// This API is used to query the deployment records of a project.
         /// </summary>
         /// <param name="req"><see cref="DescribeDeploymentsRequest"/></param>
         /// <returns><see cref="DescribeDeploymentsResponse"/></returns>
@@ -765,7 +765,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Query environments in a project, including built-in Production, Preview, and custom environments.
+        /// This API is used to query environments in a project, including the built-in Production and Preview environments and custom environments.
         /// </summary>
         /// <param name="req"><see cref="DescribeEnvironmentsRequest"/></param>
         /// <returns><see cref="DescribeEnvironmentsResponse"/></returns>
@@ -775,7 +775,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Query environments in a project, including built-in Production, Preview, and custom environments.
+        /// This API is used to query environments in a project, including the built-in Production and Preview environments and custom environments.
         /// </summary>
         /// <param name="req"><see cref="DescribeEnvironmentsRequest"/></param>
         /// <returns><see cref="DescribeEnvironmentsResponse"/></returns>
@@ -786,7 +786,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+        /// This API is used to paginate event subscriptions under a site. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
         /// </summary>
         /// <param name="req"><see cref="DescribeEventSubscriptionsRequest"/></param>
         /// <returns><see cref="DescribeEventSubscriptionsResponse"/></returns>
@@ -796,7 +796,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+        /// This API is used to paginate event subscriptions under a site. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
         /// </summary>
         /// <param name="req"><see cref="DescribeEventSubscriptionsRequest"/></param>
         /// <returns><see cref="DescribeEventSubscriptionsResponse"/></returns>
@@ -807,7 +807,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the new KV project bindings of the current account in the specified site. If all filter conditions are omitted, all new KV bindings in the site are listed. If both `NamespaceId` and `ProjectId` are specified, the intersection is returned. When querying by `ProjectId`, project validation may return `ResourceNotFound`.
+        /// This API is used to query the new KV project bindings of the current account in a specified site. If all filter conditions are omitted, all new KV bindings of the site are listed. If both NamespaceId and ProjectId are passed in, the intersection is returned. When querying by ProjectId, project validation may return ResourceNotFound.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVBindingsRequest"/></param>
         /// <returns><see cref="DescribeKVBindingsResponse"/></returns>
@@ -817,7 +817,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the new KV project bindings of the current account in the specified site. If all filter conditions are omitted, all new KV bindings in the site are listed. If both `NamespaceId` and `ProjectId` are specified, the intersection is returned. When querying by `ProjectId`, project validation may return `ResourceNotFound`.
+        /// This API is used to query the new KV project bindings of the current account in a specified site. If all filter conditions are omitted, all new KV bindings of the site are listed. If both NamespaceId and ProjectId are passed in, the intersection is returned. When querying by ProjectId, project validation may return ResourceNotFound.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVBindingsRequest"/></param>
         /// <returns><see cref="DescribeKVBindingsResponse"/></returns>
@@ -828,7 +828,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list key names by page in a specified namespace, with optional prefix filtering. Values are not returned. Stop paging when `NextCursor` is an empty string.
+        /// This API is used to list key names by page in a specified namespace, with optional prefix filtering. It does not return values. Stop paging when NextCursor is an empty string.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVKeysRequest"/></param>
         /// <returns><see cref="DescribeKVKeysResponse"/></returns>
@@ -838,7 +838,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list key names by page in a specified namespace, with optional prefix filtering. Values are not returned. Stop paging when `NextCursor` is an empty string.
+        /// This API is used to list key names by page in a specified namespace, with optional prefix filtering. It does not return values. Stop paging when NextCursor is an empty string.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVKeysRequest"/></param>
         /// <returns><see cref="DescribeKVKeysResponse"/></returns>
@@ -849,7 +849,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the new KV namespaces of the current account in the specified site. If all filter conditions are omitted, all new KV namespaces in the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name is matched exactly, and fuzzy matching with LIKE is not supported.
+        /// This API is used to query the new KV namespaces of the current account under a specified site. If all filters are omitted, all new KV namespaces under the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name must be an exact match, and LIKE fuzzy matching is not supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVNamespacesRequest"/></param>
         /// <returns><see cref="DescribeKVNamespacesResponse"/></returns>
@@ -859,7 +859,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the new KV namespaces of the current account in the specified site. If all filter conditions are omitted, all new KV namespaces in the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name is matched exactly, and fuzzy matching with LIKE is not supported.
+        /// This API is used to query the new KV namespaces of the current account under a specified site. If all filters are omitted, all new KV namespaces under the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name must be an exact match, and LIKE fuzzy matching is not supported.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVNamespacesRequest"/></param>
         /// <returns><see cref="DescribeKVNamespacesResponse"/></returns>
@@ -870,7 +870,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed to not exist. Lack of permissions, a nonexistent namespace, or a service error are not considered as a missing key.
+        /// This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed not to exist. A lack of permissions, a nonexistent namespace, or a service error is not considered a missing key.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVRecordRequest"/></param>
         /// <returns><see cref="DescribeKVRecordResponse"/></returns>
@@ -880,7 +880,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed to not exist. Lack of permissions, a nonexistent namespace, or a service error are not considered as a missing key.
+        /// This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed not to exist. A lack of permissions, a nonexistent namespace, or a service error is not considered a missing key.
         /// </summary>
         /// <param name="req"><see cref="DescribeKVRecordRequest"/></param>
         /// <returns><see cref="DescribeKVRecordResponse"/></returns>
@@ -891,7 +891,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the platform request middleware.
+        /// This API is used to query platform request middleware.
         /// </summary>
         /// <param name="req"><see cref="DescribePlatformMiddlewareRequest"/></param>
         /// <returns><see cref="DescribePlatformMiddlewareResponse"/></returns>
@@ -901,7 +901,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the platform request middleware.
+        /// This API is used to query platform request middleware.
         /// </summary>
         /// <param name="req"><see cref="DescribePlatformMiddlewareRequest"/></param>
         /// <returns><see cref="DescribePlatformMiddlewareResponse"/></returns>
@@ -912,7 +912,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the upload Token of the platform middleware.
+        /// This API is used to query the upload Token for platform middleware.
         /// </summary>
         /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
         /// <returns><see cref="DescribePlatformMiddlewareTokenResponse"/></returns>
@@ -922,7 +922,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the upload Token of the platform middleware.
+        /// This API is used to query the upload Token for platform middleware.
         /// </summary>
         /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
         /// <returns><see cref="DescribePlatformMiddlewareTokenResponse"/></returns>
@@ -933,7 +933,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
+        /// This API is used to list the libraries bound to a project in descending order by binding time. Deleted libraries are not displayed.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
         /// <returns><see cref="DescribeProjectDatabasesResponse"/></returns>
@@ -943,7 +943,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
+        /// This API is used to list the libraries bound to a project in descending order by binding time. Deleted libraries are not displayed.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
         /// <returns><see cref="DescribeProjectDatabasesResponse"/></returns>
@@ -954,7 +954,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Query project environment variables. If Env is not specified, return all application scopes.
+        /// This API is used to query project environment variables. If `Env` is not passed in, variables in all scopes are returned.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectEnvsRequest"/></param>
         /// <returns><see cref="DescribeProjectEnvsResponse"/></returns>
@@ -964,7 +964,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Query project environment variables. If Env is not specified, return all application scopes.
+        /// This API is used to query project environment variables. If `Env` is not passed in, variables in all scopes are returned.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectEnvsRequest"/></param>
         /// <returns><see cref="DescribeProjectEnvsResponse"/></returns>
@@ -975,7 +975,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query projects under a site by page. Offset is the page number offset, and the backend skips Offset * Limit items.
+        /// This API is used to query projects under a site by page. Offset is the page offset, and the backend skips Offset * Limit items.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectsRequest"/></param>
         /// <returns><see cref="DescribeProjectsResponse"/></returns>
@@ -985,7 +985,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query projects under a site by page. Offset is the page number offset, and the backend skips Offset * Limit items.
+        /// This API is used to query projects under a site by page. Offset is the page offset, and the backend skips Offset * Limit items.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectsRequest"/></param>
         /// <returns><see cref="DescribeProjectsResponse"/></returns>
@@ -996,7 +996,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+        /// This API is used to query the execution count, CPU time, wall-clock time, and percentile time series data of edge functions under a site or project.
         /// </summary>
         /// <param name="req"><see cref="DescribeTimingFunctionAnalysisDataRequest"/></param>
         /// <returns><see cref="DescribeTimingFunctionAnalysisDataResponse"/></returns>
@@ -1006,7 +1006,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+        /// This API is used to query the execution count, CPU time, wall-clock time, and percentile time series data of edge functions under a site or project.
         /// </summary>
         /// <param name="req"><see cref="DescribeTimingFunctionAnalysisDataRequest"/></param>
         /// <returns><see cref="DescribeTimingFunctionAnalysisDataResponse"/></returns>
@@ -1059,7 +1059,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Queries the custom and preset domain names of a project under a site.
+        /// This API is used to query the custom domain names and preset domain names of a project under a site.
         /// </summary>
         /// <param name="req"><see cref="DescribeZoneCustomDomainsRequest"/></param>
         /// <returns><see cref="DescribeZoneCustomDomainsResponse"/></returns>
@@ -1069,7 +1069,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Queries the custom and preset domain names of a project under a site.
+        /// This API is used to query the custom domain names and preset domain names of a project under a site.
         /// </summary>
         /// <param name="req"><see cref="DescribeZoneCustomDomainsRequest"/></param>
         /// <returns><see cref="DescribeZoneCustomDomainsResponse"/></returns>
@@ -1080,7 +1080,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+        /// This API is used to query Makers site-level L7 access time series data (traffic, requests, and bandwidth). The usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
         /// </summary>
         /// <param name="req"><see cref="DescribeZoneL7AnalysisDataRequest"/></param>
         /// <returns><see cref="DescribeZoneL7AnalysisDataResponse"/></returns>
@@ -1090,7 +1090,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+        /// This API is used to query Makers site-level L7 access time series data (traffic, requests, and bandwidth). The usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
         /// </summary>
         /// <param name="req"><see cref="DescribeZoneL7AnalysisDataRequest"/></param>
         /// <returns><see cref="DescribeZoneL7AnalysisDataResponse"/></returns>
@@ -1122,7 +1122,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, ResourceNotFound is returned.
+        /// This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, `ResourceNotFound` is returned.
         /// </summary>
         /// <param name="req"><see cref="ModifyDatabaseBindingRequest"/></param>
         /// <returns><see cref="ModifyDatabaseBindingResponse"/></returns>
@@ -1132,7 +1132,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, ResourceNotFound is returned.
+        /// This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, `ResourceNotFound` is returned.
         /// </summary>
         /// <param name="req"><see cref="ModifyDatabaseBindingRequest"/></param>
         /// <returns><see cref="ModifyDatabaseBindingResponse"/></returns>
@@ -1143,7 +1143,28 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+        /// This API is used to modify the HTTP configuration of a domain name, including IPv6, HTTP/2, OCSP stapling, forced HTTPS redirect, and HSTS. Configuration items that are not passed in remain unchanged.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDomainHttpConfigRequest"/></param>
+        /// <returns><see cref="ModifyDomainHttpConfigResponse"/></returns>
+        public Task<ModifyDomainHttpConfigResponse> ModifyDomainHttpConfig(ModifyDomainHttpConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyDomainHttpConfigResponse>(req, "ModifyDomainHttpConfig");
+        }
+
+        /// <summary>
+        /// This API is used to modify the HTTP configuration of a domain name, including IPv6, HTTP/2, OCSP stapling, forced HTTPS redirect, and HSTS. Configuration items that are not passed in remain unchanged.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDomainHttpConfigRequest"/></param>
+        /// <returns><see cref="ModifyDomainHttpConfigResponse"/></returns>
+        public ModifyDomainHttpConfigResponse ModifyDomainHttpConfigSync(ModifyDomainHttpConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyDomainHttpConfigResponse>(req, "ModifyDomainHttpConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The names of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always automatically deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible in this environment are replaced.
         /// </summary>
         /// <param name="req"><see cref="ModifyEnvironmentRequest"/></param>
         /// <returns><see cref="ModifyEnvironmentResponse"/></returns>
@@ -1153,7 +1174,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+        /// This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The names of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always automatically deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible in this environment are replaced.
         /// </summary>
         /// <param name="req"><see cref="ModifyEnvironmentRequest"/></param>
         /// <returns><see cref="ModifyEnvironmentResponse"/></returns>
@@ -1164,7 +1185,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+        /// This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by SubscriptionId, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If ProjectIds or EventTypes are passed in, they are replaced as a whole. At least one modifiable field must be passed in.
         /// </summary>
         /// <param name="req"><see cref="ModifyEventSubscriptionsRequest"/></param>
         /// <returns><see cref="ModifyEventSubscriptionsResponse"/></returns>
@@ -1174,7 +1195,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+        /// This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by SubscriptionId, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If ProjectIds or EventTypes are passed in, they are replaced as a whole. At least one modifiable field must be passed in.
         /// </summary>
         /// <param name="req"><see cref="ModifyEventSubscriptionsRequest"/></param>
         /// <returns><see cref="ModifyEventSubscriptionsResponse"/></returns>
@@ -1185,11 +1206,11 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the platform request middleware.
+        /// This API is used to modify platform request middleware.
         /// This API cannot be used to directly upload files or code content. The correct steps are as follows:
         /// 
-        /// 1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
-        /// 2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+        /// 1. Use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary key.
+        /// 2. Use the temporary key obtained in step 1 to upload the middleware content to the platform COS bucket.
         /// 3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
         /// 
         /// Otherwise, this API reports an error.
@@ -1202,11 +1223,11 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to modify the platform request middleware.
+        /// This API is used to modify platform request middleware.
         /// This API cannot be used to directly upload files or code content. The correct steps are as follows:
         /// 
-        /// 1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
-        /// 2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+        /// 1. Use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary key.
+        /// 2. Use the temporary key obtained in step 1 to upload the middleware content to the platform COS bucket.
         /// 3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
         /// 
         /// Otherwise, this API reports an error.
@@ -1241,7 +1262,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Write environment variables based on the passed-in EnvVars.
+        /// This API is used to write environment variables based on the passed-in `EnvVars`.
         /// </summary>
         /// <param name="req"><see cref="ModifyProjectEnvsRequest"/></param>
         /// <returns><see cref="ModifyProjectEnvsResponse"/></returns>
@@ -1251,7 +1272,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Write environment variables based on the passed-in EnvVars.
+        /// This API is used to write environment variables based on the passed-in `EnvVars`.
         /// </summary>
         /// <param name="req"><see cref="ModifyProjectEnvsRequest"/></param>
         /// <returns><see cref="ModifyProjectEnvsResponse"/></returns>
@@ -1262,7 +1283,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Switch a bound custom domain name to another environment.
+        /// This API is used to switch a bound custom domain to another environment.
         /// </summary>
         /// <param name="req"><see cref="ModifyZoneCustomDomainEnvRequest"/></param>
         /// <returns><see cref="ModifyZoneCustomDomainEnvResponse"/></returns>
@@ -1272,7 +1293,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Switch a bound custom domain name to another environment.
+        /// This API is used to switch a bound custom domain to another environment.
         /// </summary>
         /// <param name="req"><see cref="ModifyZoneCustomDomainEnvRequest"/></param>
         /// <returns><see cref="ModifyZoneCustomDomainEnvResponse"/></returns>
@@ -1283,7 +1304,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only prevent writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned upon success.
+        /// This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only block writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned on success.
         /// </summary>
         /// <param name="req"><see cref="PutKVRecordRequest"/></param>
         /// <returns><see cref="PutKVRecordResponse"/></returns>
@@ -1293,7 +1314,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only prevent writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned upon success.
+        /// This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only block writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned on success.
         /// </summary>
         /// <param name="req"><see cref="PutKVRecordRequest"/></param>
         /// <returns><see cref="PutKVRecordResponse"/></returns>
@@ -1304,7 +1325,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
+        /// This API is used to deliver the pk_, sk_, and URL of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
         /// </summary>
         /// <param name="req"><see cref="RevealDatabaseCredentialRequest"/></param>
         /// <returns><see cref="RevealDatabaseCredentialResponse"/></returns>
@@ -1314,7 +1335,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
+        /// This API is used to deliver the pk_, sk_, and URL of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
         /// </summary>
         /// <param name="req"><see cref="RevealDatabaseCredentialRequest"/></param>
         /// <returns><see cref="RevealDatabaseCredentialResponse"/></returns>
@@ -1325,7 +1346,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to switch the production environment to a specified historical deployment. The default domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
+        /// This API is used to switch the production environment to a specified historical deployment. The preset domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
         /// </summary>
         /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
         /// <returns><see cref="RevertDeploymentResponse"/></returns>
@@ -1335,7 +1356,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to switch the production environment to a specified historical deployment. The default domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
+        /// This API is used to switch the production environment to a specified historical deployment. The preset domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
         /// </summary>
         /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
         /// <returns><see cref="RevertDeploymentResponse"/></returns>
@@ -1346,7 +1367,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to update the key information PUBLISHABLE_KEY and SECRET_KEY. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
+        /// This API is used to update the key information `PUBLISHABLE_KEY` and `SECRET_KEY`. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
         /// </summary>
         /// <param name="req"><see cref="RotateDatabaseCredentialRequest"/></param>
         /// <returns><see cref="RotateDatabaseCredentialResponse"/></returns>
@@ -1356,7 +1377,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to update the key information PUBLISHABLE_KEY and SECRET_KEY. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
+        /// This API is used to update the key information `PUBLISHABLE_KEY` and `SECRET_KEY`. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
         /// </summary>
         /// <param name="req"><see cref="RotateDatabaseCredentialRequest"/></param>
         /// <returns><see cref="RotateDatabaseCredentialResponse"/></returns>
@@ -1388,7 +1409,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to unbind a new KV namespace from a project in the specified site. If both the namespace and the project are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return `ResourceNotFound`. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned upon success.
+        /// This API is used to unbind a new KV namespace from a project under a specified site. If both are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return ResourceNotFound. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned on success.
         /// </summary>
         /// <param name="req"><see cref="UnbindKVNamespaceFromProjectRequest"/></param>
         /// <returns><see cref="UnbindKVNamespaceFromProjectResponse"/></returns>
@@ -1398,7 +1419,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to unbind a new KV namespace from a project in the specified site. If both the namespace and the project are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return `ResourceNotFound`. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned upon success.
+        /// This API is used to unbind a new KV namespace from a project under a specified site. If both are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return ResourceNotFound. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned on success.
         /// </summary>
         /// <param name="req"><see cref="UnbindKVNamespaceFromProjectRequest"/></param>
         /// <returns><see cref="UnbindKVNamespaceFromProjectResponse"/></returns>

@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Chinese mainland</p>
+        /// <p>Chinese mainland region</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Mainland")]
         public string[] Mainland{ get; set; }

@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Aggregation granularity: 5min, hour, and day</p>
+        /// <p>Aggregation granularity: 5min, hour, and day.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
-        /// <p>Site region: mainland or intl</p>
+        /// <p>Site region: mainland or intl.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Site")]
         public string Site{ get; set; }
 
         /// <summary>
-        /// <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+        /// <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectType")]
         public string ProjectType{ get; set; }
@@ -47,13 +47,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public CloudFunctionMetricsScope Scope{ get; set; }
 
         /// <summary>
-        /// <p>Aligned query start UTC millisecond timestamp</p>
+        /// <p>Aligned query start UTC timestamp in milliseconds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
-        /// <p>Aligned query end UTC millisecond timestamp</p>
+        /// <p>Aligned query end UTC timestamp in milliseconds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }

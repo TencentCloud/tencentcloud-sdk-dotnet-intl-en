@@ -35,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string[] Values{ get; set; }
 
         /// <summary>
-        /// Defined in the middle platform:
+        /// Definition in the middle platform:
         /// 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
         /// Enter 7 for exact match and 9 for fuzzy match. 
         /// </summary>

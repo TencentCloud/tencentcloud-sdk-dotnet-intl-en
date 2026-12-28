@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
+        /// <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Curve legend name</p>
+        /// <p>Legend name of the curve.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Legend")]
         public string Legend{ get; set; }
 
         /// <summary>
-        /// <p>List of metric time series in this group</p>
+        /// <p>List of metric time series in this group.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TypeValue")]
         public MetricTypeValue[] TypeValue{ get; set; }

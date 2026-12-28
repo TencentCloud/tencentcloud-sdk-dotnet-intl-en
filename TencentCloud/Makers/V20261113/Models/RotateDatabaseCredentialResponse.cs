@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Scope of this rotation, which is the same as the requested value.</p>
+        /// <p>Scope of this rotation, consistent with the requested value.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CredentialType")]
         public string CredentialType{ get; set; }

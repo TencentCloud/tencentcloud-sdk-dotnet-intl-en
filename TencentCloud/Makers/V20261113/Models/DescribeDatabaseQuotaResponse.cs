@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Echoes the input plan. Default value: plan-free.</p>
+        /// <p>Echoes the input plan. Defaults to plan-free.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Plan")]
         public string Plan{ get; set; }
@@ -35,13 +35,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Number of undeleted databases under this AppId.</p>
+        /// <p>Number of undeleted databases under this AppId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Used")]
         public long? Used{ get; set; }
 
         /// <summary>
-        /// <p>Maximum storage per database for the plan (MB).</p><p>Default value: 100.</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
+        /// <p>Maximum storage per database for the plan (MB)</p><p>Default value: 100</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageQuotaMb")]
         public ulong? StorageQuotaMb{ get; set; }

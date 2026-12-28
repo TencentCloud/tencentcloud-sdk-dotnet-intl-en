@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Build log address</p>
+        /// <p>Build log URL.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogUrl")]
         public string LogUrl{ get; set; }

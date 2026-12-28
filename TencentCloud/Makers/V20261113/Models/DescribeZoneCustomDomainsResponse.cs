@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>Domain name list.</p>
+        /// <p>Domain list.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PagesDomains")]
         public ZoneDomain[] PagesDomains{ get; set; }

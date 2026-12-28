@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Identifier of the created environment</p>
+        /// <p>ID of the created environment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Slug")]
         public string Slug{ get; set; }

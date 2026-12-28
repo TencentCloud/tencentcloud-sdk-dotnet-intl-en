@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string[] TokenIds{ get; set; }
 
         /// <summary>
-        /// <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+        /// <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }

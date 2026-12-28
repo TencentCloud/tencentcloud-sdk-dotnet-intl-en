@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+        /// <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }

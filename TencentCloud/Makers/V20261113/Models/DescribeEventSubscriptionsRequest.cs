@@ -23,43 +23,43 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Page number, starting from 1</p>
+        /// <p>Page number, starting from 1.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Number of entries per page. Valid values: 1 to 100</p>
+        /// <p>Number of entries per page. Valid range: 1–100.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
+        /// <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
+        /// <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
-        /// <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+        /// <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NotificationType")]
         public string NotificationType{ get; set; }
 
         /// <summary>
-        /// <p>Filter by enabled status</p>
+        /// <p>Filters by enablement status.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsActive")]
         public bool? IsActive{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Binding record ID, starting with pgbind-.</p>
+        /// <p>Binding record ID, starting with pgbind-</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindingId")]
         public string BindingId{ get; set; }
@@ -53,7 +53,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+        /// <p>Whether the storage is set to read-only due to exceeding the limit</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageOverLimit")]
         public bool? StorageOverLimit{ get; set; }
@@ -65,7 +65,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Alias{ get; set; }
 
         /// <summary>
-        /// <p>Data API address. This parameter is not returned if it does not exist.</p>
+        /// <p>Data API address. It is not returned if it does not exist.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataApiUrl")]
         public string DataApiUrl{ get; set; }

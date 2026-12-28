@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Bucket start UTC millisecond timestamp</p>
+        /// <p>Bucket start UTC timestamp in milliseconds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ts")]
         public long? Ts{ get; set; }

@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string FileName{ get; set; }
 
         /// <summary>
-        /// <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to use the above API to query the COS temporary secret key and then upload the middleware content to the platform COS bucket.</p>
+        /// <p>SourceKey returned by DescribePlatformMiddlewareToken.<br>Before calling this API, make sure to query the COS temporary key using the above API and then upload the middleware content to the platform COS bucket.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceKey")]
         public string SourceKey{ get; set; }

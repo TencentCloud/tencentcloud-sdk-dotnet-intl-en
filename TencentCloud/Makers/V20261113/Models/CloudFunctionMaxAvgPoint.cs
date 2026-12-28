@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Bucket start UTC timestamp in milliseconds</p>
+        /// <p>Bucket start time in UTC milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ts")]
         public long? Ts{ get; set; }
 
         /// <summary>
-        /// <p>Peak value in the interval</p>
+        /// <p>Peak value in the interval.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
-        /// <p>Average value in the interval. If there is no invocation, the value is null.</p>
+        /// <p>Average value in the interval. If there are no invocations, the value is null.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Avg")]
         public float? Avg{ get; set; }

@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Project name. The temporary path is concatenated based on it.</p>
+        /// <p>Project name. Temporary paths are concatenated based on it.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
-        /// <p>Project ID. Used to reverse-check the project name when ProjectName is not passed in.</p>
+        /// <p>Project ID. If ProjectName is not passed, it is used to look up the project name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }

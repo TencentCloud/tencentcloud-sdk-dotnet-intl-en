@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Total number of rows that meet all filter criteria, unaffected by Offset and Limit.</p>
+        /// <p>Total number of rows that meet all filter conditions, unaffected by Offset and Limit.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>List of namespaces on this page. If there are no results on this page, it is an empty array.</p>
+        /// <p>List of namespaces on this page. If there are no results on this page, an empty array is returned.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Namespaces")]
         public KVNamespaceItem[] Namespaces{ get; set; }

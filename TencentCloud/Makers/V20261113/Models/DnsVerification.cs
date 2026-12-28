@@ -23,19 +23,19 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Record type, TXT</p>
+        /// <p>Record type. Valid value: TXT.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
-        /// <p>Host record</p>
+        /// <p>Host record.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Subdomain")]
         public string Subdomain{ get; set; }
 
         /// <summary>
-        /// <p>Record value</p>
+        /// <p>Record value.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordValue")]
         public string RecordValue{ get; set; }

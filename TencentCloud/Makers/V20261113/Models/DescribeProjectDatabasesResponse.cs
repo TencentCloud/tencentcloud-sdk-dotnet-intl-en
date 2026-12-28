@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public ProjectDatabase[] Databases{ get; set; }
 
         /// <summary>
-        /// <p>Total number of matched entries.</p><p>Total number of entries</p>
+        /// <p>Total number of matched entries.</p><p>Total count</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

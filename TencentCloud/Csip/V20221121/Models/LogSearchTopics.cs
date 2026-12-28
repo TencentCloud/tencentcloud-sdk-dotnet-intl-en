@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public LogSearchErrors[] Errors{ get; set; }
 
         /// <summary>
-        /// <p>Normal information</p>
+        /// <p>Normal information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Infos")]
         public LogSearchInfos[] Infos{ get; set; }

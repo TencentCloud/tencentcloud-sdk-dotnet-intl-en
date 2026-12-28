@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Tables and views under public.</p>
+        /// <p>Tables and views in the public schema.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tables")]
         public DatabaseTable[] Tables{ get; set; }

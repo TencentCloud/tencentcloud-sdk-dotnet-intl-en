@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Total number of requests within the time range</p>
+        /// <p>Total number of requests within the time range.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestCount")]
         public long? RequestCount{ get; set; }

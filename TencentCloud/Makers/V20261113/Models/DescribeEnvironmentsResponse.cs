@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>Environment list</p>
+        /// <p>List of environments.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Environments")]
         public Environment[] Environments{ get; set; }

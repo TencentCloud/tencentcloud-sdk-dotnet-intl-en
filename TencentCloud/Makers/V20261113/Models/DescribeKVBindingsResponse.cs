@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Total number of rows that meet all filter criteria, unaffected by Offset and Limit.</p>
+        /// <p>Total number of rows that meet all filter criteria, unaffected by Offset and Limit</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>List of bindings on this page. If there are no results on this page, an empty array is returned.</p>
+        /// <p>List of bindings on this page. If there are no results on this page, it is an empty array.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Bindings")]
         public KVBindingItem[] Bindings{ get; set; }

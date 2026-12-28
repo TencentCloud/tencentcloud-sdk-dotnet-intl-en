@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Bucket start UTC millisecond timestamp</p>
+        /// <p>Bucket start time, UTC timestamp in milliseconds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ts")]
         public long? Ts{ get; set; }
 
         /// <summary>
-        /// <p>Number of error requests</p>
+        /// <p>Number of failed requests</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ErrorCount")]
         public long? ErrorCount{ get; set; }

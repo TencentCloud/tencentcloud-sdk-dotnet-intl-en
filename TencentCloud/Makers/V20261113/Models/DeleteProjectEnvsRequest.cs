@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+        /// <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }

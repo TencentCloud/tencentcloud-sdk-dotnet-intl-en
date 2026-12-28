@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>NS server</p>
+        /// <p>NS server.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }

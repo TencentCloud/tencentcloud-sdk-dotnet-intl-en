@@ -35,13 +35,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectName{ get; set; }
 
         /// <summary>
-        /// <p>Number of Agent invocations</p>
+        /// <p>Number of Agent calls.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AgentCall")]
         public long? AgentCall{ get; set; }
 
         /// <summary>
-        /// <p>Number of model invocations</p>
+        /// <p>Number of model calls.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModelCall")]
         public long? ModelCall{ get; set; }

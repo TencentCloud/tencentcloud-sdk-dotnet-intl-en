@@ -125,7 +125,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string RepoBranch{ get; set; }
 
         /// <summary>
-        /// <p>Initial environment variable.</p>
+        /// <p>Initial environment variables.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
@@ -143,7 +143,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public long? CodingProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+        /// <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BuildMachine")]
         public string BuildMachine{ get; set; }

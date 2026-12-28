@@ -23,31 +23,31 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Time bucket ID</p>
+        /// <p>Time bucket identifier.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeBucket")]
         public string TimeBucket{ get; set; }
 
         /// <summary>
-        /// <p>Number of simple operations (reads)</p>
+        /// <p>Number of simple (read) operations.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SimpleOps")]
         public long? SimpleOps{ get; set; }
 
         /// <summary>
-        /// <p>Number of complex operations (writes)</p>
+        /// <p>Number of complex (write) operations.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ComplexOps")]
         public long? ComplexOps{ get; set; }
 
         /// <summary>
-        /// <p>Outbound public traffic (bytes)</p>
+        /// <p>Public network outbound traffic (bytes).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EgressBytes")]
         public long? EgressBytes{ get; set; }
 
         /// <summary>
-        /// <p>Inbound traffic (bytes)</p>
+        /// <p>Inbound traffic (bytes).</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IngressBytes")]
         public long? IngressBytes{ get; set; }

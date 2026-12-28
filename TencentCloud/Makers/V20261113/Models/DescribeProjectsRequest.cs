@@ -29,19 +29,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
+        /// <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Number of items per page. Maximum value: 100.</p>
+        /// <p>Number of entries per page. Maximum value: 100.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+        /// <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public ProjectFilter[] Filters{ get; set; }
@@ -53,19 +53,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
-        /// <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
+        /// <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
-        /// <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
+        /// <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
-        /// <p>Source. Only return the Upload project on drop</p>
+        /// <p>Source. Only Upload projects are returned when the value is drop.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }

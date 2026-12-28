@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1452</VersionPrefix>
+    <VersionPrefix>3.0.1454</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -163,6 +163,16 @@
     <Compile Include="V20221121\Models\BatchModifyImageVirusWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\BatchModifyImageVulWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\BatchModifyImageVulWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageBuildRiskWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageBuildRiskWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageSensitiveFileWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageTimedScanTaskConfigRequest.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageTimedScanTaskConfigResponse.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageVirusWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageVirusWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageVulWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\BatchModifyLocalImageVulWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\BehaviorInfo.cs" />
     <Compile Include="V20221121\Models\BehaviorSummary.cs" />
     <Compile Include="V20221121\Models\BruteAttackConfigRuleEDR.cs" />
@@ -212,6 +222,9 @@
     <Compile Include="V20221121\Models\ClusterBaselinePolicy.cs" />
     <Compile Include="V20221121\Models\ClusterContainerListItem.cs" />
     <Compile Include="V20221121\Models\ClusterCustomParameters.cs" />
+    <Compile Include="V20221121\Models\ClusterDefendQuotaGroup.cs" />
+    <Compile Include="V20221121\Models\ClusterDefendQuotaPool.cs" />
+    <Compile Include="V20221121\Models\ClusterDefendQuotaShareApp.cs" />
     <Compile Include="V20221121\Models\ClusterIDWithAppIdItem.cs" />
     <Compile Include="V20221121\Models\ClusterListItem.cs" />
     <Compile Include="V20221121\Models\ClusterNamespaceListItem.cs" />
@@ -410,6 +423,10 @@
     <Compile Include="V20221121\Models\CreateImageAssociatedContainerListExportJobResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageAssociatedHostListExportJobRequest.cs" />
     <Compile Include="V20221121\Models\CreateImageAssociatedHostListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateImageBuildRiskListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateImageBuildRiskListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateImageBuildRiskWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\CreateImageBuildRiskWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageComponentListExportJobRequest.cs" />
     <Compile Include="V20221121\Models\CreateImageComponentListExportJobResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageLayerVulListExportJobRequest.cs" />
@@ -422,6 +439,10 @@
     <Compile Include="V20221121\Models\CreateImageRegistryScanTaskResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageRegistryTimedScanTaskConfigRequest.cs" />
     <Compile Include="V20221121\Models\CreateImageRegistryTimedScanTaskConfigResponse.cs" />
+    <Compile Include="V20221121\Models\CreateImageSensitiveFileListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateImageSensitiveFileListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\CreateImageSensitiveFileWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageSensitiveInfoListExportJobRequest.cs" />
     <Compile Include="V20221121\Models\CreateImageSensitiveInfoListExportJobResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageSensitiveWhitelistRequest.cs" />
@@ -436,6 +457,46 @@
     <Compile Include="V20221121\Models\CreateImageVulSummaryListExportJobResponse.cs" />
     <Compile Include="V20221121\Models\CreateImageVulWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\CreateImageVulWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssetComponentListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssetComponentListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssetComponentRelatedImageListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssetComponentRelatedImageListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssetListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssetListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedClusterListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedClusterListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedContainerListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedContainerListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedHostListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedHostListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedSuperNodeListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageAssociatedSuperNodeListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageBuildRiskListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageBuildRiskListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageBuildRiskWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageBuildRiskWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageComponentListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageComponentListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageScanTaskRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageScanTaskResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageSensitiveFileListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageSensitiveFileListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageSensitiveFileWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageSyncTaskRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageSyncTaskResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageTimedScanTaskConfigRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageTimedScanTaskConfigResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVirusListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVirusListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVirusWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVirusWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVulListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVulListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVulSummaryListExportJobRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVulSummaryListExportJobResponse.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVulWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\CreateLocalImageVulWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\CreatePodContainerListExportJobRequest.cs" />
     <Compile Include="V20221121\Models\CreatePodContainerListExportJobResponse.cs" />
     <Compile Include="V20221121\Models\CreatePodServiceListExportJobRequest.cs" />
@@ -555,18 +616,36 @@
     <Compile Include="V20221121\Models\DeleteIaCAccessTokenResponse.cs" />
     <Compile Include="V20221121\Models\DeleteIaCFileRequest.cs" />
     <Compile Include="V20221121\Models\DeleteIaCFileResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteImageBuildRiskWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteImageBuildRiskWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteImageCICDAccessTokenRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteImageCICDAccessTokenResponse.cs" />
     <Compile Include="V20221121\Models\DeleteImageRegistryRequest.cs" />
     <Compile Include="V20221121\Models\DeleteImageRegistryResponse.cs" />
     <Compile Include="V20221121\Models\DeleteImageRegistryScanTaskRequest.cs" />
     <Compile Include="V20221121\Models\DeleteImageRegistryScanTaskResponse.cs" />
     <Compile Include="V20221121\Models\DeleteImageRegistryTimedScanTaskConfigRequest.cs" />
     <Compile Include="V20221121\Models\DeleteImageRegistryTimedScanTaskConfigResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteImageSensitiveFileWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\DeleteImageSensitiveWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\DeleteImageSensitiveWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\DeleteImageVirusWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\DeleteImageVirusWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\DeleteImageVulWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\DeleteImageVulWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageBuildRiskWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageBuildRiskWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageScanTaskRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageScanTaskResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageSensitiveFileWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageTimedScanTaskConfigRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageTimedScanTaskConfigResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageVirusWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageVirusWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageVulWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DeleteLocalImageVulWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\DeleteLoginWhiteCustomEDRRequest.cs" />
     <Compile Include="V20221121\Models\DeleteLoginWhiteCustomEDRResponse.cs" />
     <Compile Include="V20221121\Models\DeleteLoginWhiteLearnEDRRequest.cs" />
@@ -867,6 +946,8 @@
     <Compile Include="V20221121\Models\DescribeClusterContainerProcessListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeClusterContainerWebServiceListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeClusterContainerWebServiceListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeClusterDefendQuotaInfoRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeClusterDefendQuotaInfoResponse.cs" />
     <Compile Include="V20221121\Models\DescribeClusterDetailRequest.cs" />
     <Compile Include="V20221121\Models\DescribeClusterDetailResponse.cs" />
     <Compile Include="V20221121\Models\DescribeClusterInstallCommandRequest.cs" />
@@ -1185,6 +1266,10 @@
     <Compile Include="V20221121\Models\DescribeImageAssociatedContainerListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeImageAssociatedHostListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeImageAssociatedHostListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeImageBuildRiskDetailRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeImageBuildRiskDetailResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeImageCICDAccessTokenListRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeImageCICDAccessTokenListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeImageComponentListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeImageComponentListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeImageExportJobListRequest.cs" />
@@ -1209,6 +1294,8 @@
     <Compile Include="V20221121\Models\DescribeImageRegistryTimedScanTaskConfigResponse.cs" />
     <Compile Include="V20221121\Models\DescribeImageRegistryTimedScanTaskPreviewRequest.cs" />
     <Compile Include="V20221121\Models\DescribeImageRegistryTimedScanTaskPreviewResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeImageSensitiveFileWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\DescribeImageSensitiveInfoListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeImageSensitiveInfoListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeImageSensitiveWhitelistRequest.cs" />
@@ -1245,6 +1332,14 @@
     <Compile Include="V20221121\Models\DescribeLighthouseFirewallRulesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeListenerListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeListenerListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageAssetComponentListRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageAssetComponentListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageAssociatedAssetCountRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageAssociatedAssetCountResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageAssociatedContainerListRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageAssociatedContainerListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLocalImageSensitiveFileWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisAccessAutoSyncConfigRequest.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisAccessAutoSyncConfigResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisAccessConfigRequest.cs" />
@@ -1269,6 +1364,8 @@
     <Compile Include="V20221121\Models\DescribeLogAnalysisKafkaTopicsResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisPayInfoRequest.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisPayInfoResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisSearchRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeLogAnalysisSearchResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisSplunkDeliveryRequest.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisSplunkDeliveryResponse.cs" />
     <Compile Include="V20221121\Models\DescribeLogAnalysisStorageLanguageRequest.cs" />
@@ -1457,6 +1554,8 @@
     <Compile Include="V20221121\Models\DescribeSecurityScoreOverviewResponse.cs" />
     <Compile Include="V20221121\Models\DescribeSecurityScoreRuleRequest.cs" />
     <Compile Include="V20221121\Models\DescribeSecurityScoreRuleResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeShareQuotaInfoRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeShareQuotaInfoResponse.cs" />
     <Compile Include="V20221121\Models\DescribeSkillScanAlertDetailRequest.cs" />
     <Compile Include="V20221121\Models\DescribeSkillScanAlertDetailResponse.cs" />
     <Compile Include="V20221121\Models\DescribeSkillScanAlertListRequest.cs" />
@@ -1696,6 +1795,8 @@
     <Compile Include="V20221121\Models\ImageAssociatedAssetCount.cs" />
     <Compile Include="V20221121\Models\ImageAssociatedContainer.cs" />
     <Compile Include="V20221121\Models\ImageAssociatedHostAsset.cs" />
+    <Compile Include="V20221121\Models\ImageBuildRiskDetail.cs" />
+    <Compile Include="V20221121\Models\ImageCICDAccessToken.cs" />
     <Compile Include="V20221121\Models\ImageComponent.cs" />
     <Compile Include="V20221121\Models\ImageIDWithAppIdItem.cs" />
     <Compile Include="V20221121\Models\ImageLayer.cs" />
@@ -1713,6 +1814,7 @@
     <Compile Include="V20221121\Models\ImageScanAutoMatchConfig.cs" />
     <Compile Include="V20221121\Models\ImageScanRegistryFilter.cs" />
     <Compile Include="V20221121\Models\ImageScanScheduleConfig.cs" />
+    <Compile Include="V20221121\Models\ImageSensitiveFileWhitelist.cs" />
     <Compile Include="V20221121\Models\ImageSensitiveInfo.cs" />
     <Compile Include="V20221121\Models\ImageSensitiveWhitelist.cs" />
     <Compile Include="V20221121\Models\ImageVirus.cs" />
@@ -1748,6 +1850,8 @@
     <Compile Include="V20221121\Models\LicenseStatusItem.cs" />
     <Compile Include="V20221121\Models\LicenseUnbindFailedItem.cs" />
     <Compile Include="V20221121\Models\LighthouseFirewallRule.cs" />
+    <Compile Include="V20221121\Models\LocalAssetComponent.cs" />
+    <Compile Include="V20221121\Models\LocalImageAssociatedAssetCount.cs" />
     <Compile Include="V20221121\Models\Location.cs" />
     <Compile Include="V20221121\Models\LogAccessSourceEntry.cs" />
     <Compile Include="V20221121\Models\LogAccessSyncResult.cs" />
@@ -1965,6 +2069,8 @@
     <Compile Include="V20221121\Models\ModifyExposureTagResponse.cs" />
     <Compile Include="V20221121\Models\ModifyIaCTokenPeriodRequest.cs" />
     <Compile Include="V20221121\Models\ModifyIaCTokenPeriodResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyImageCICDAccessTokenRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyImageCICDAccessTokenResponse.cs" />
     <Compile Include="V20221121\Models\ModifyImageRegistryRequest.cs" />
     <Compile Include="V20221121\Models\ModifyImageRegistryResponse.cs" />
     <Compile Include="V20221121\Models\ModifyImageRegistryTimedScanTaskConfigRequest.cs" />
@@ -1975,6 +2081,8 @@
     <Compile Include="V20221121\Models\ModifyImageVirusWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\ModifyImageVulWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\ModifyImageVulWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyLocalImageSensitiveFileWhitelistRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyLocalImageSensitiveFileWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisAccessAutoSyncConfigRequest.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisAccessAutoSyncConfigResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisAccessConfigRequest.cs" />
@@ -2208,6 +2316,8 @@
     <Compile Include="V20221121\Models\ServerRiskSuggestion.cs" />
     <Compile Include="V20221121\Models\ServiceSupport.cs" />
     <Compile Include="V20221121\Models\SeverityItem.cs" />
+    <Compile Include="V20221121\Models\ShareQuotaAppInfo.cs" />
+    <Compile Include="V20221121\Models\ShareQuotaModuleInfo.cs" />
     <Compile Include="V20221121\Models\SkillCapabilityTag.cs" />
     <Compile Include="V20221121\Models\SkillHostStat.cs" />
     <Compile Include="V20221121\Models\SkillRuleCatalogItem.cs" />

@@ -23,31 +23,31 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-.</p>
+        /// <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindingId")]
         public string BindingId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+        /// <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID.</p><p>Project ID.</p>
+        /// <p>Project ID.</p><p>Project ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Prefix of the bound environment variable.</p><p>Alias.</p>
+        /// <p>Prefix of the bound environment variable.</p><p>Alias</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
-        /// <p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
+        /// <p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }

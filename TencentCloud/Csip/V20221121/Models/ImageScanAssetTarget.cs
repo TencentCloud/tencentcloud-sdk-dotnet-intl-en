@@ -23,25 +23,25 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
+        /// <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
-        /// <p>Image id excluded from scan in mirror mode for all</p>
+        /// <p>IDs of images excluded from scanning in all-image mode</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExcludeImages")]
         public string[] ExcludeImages{ get; set; }
 
         /// <summary>
-        /// <p>id of the mirror that needs to be scanned in manual selection mode</p>
+        /// <p>IDs of images to scan in manual selection mode</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
-        /// <p>Matching configuration in auto-match mode</p>
+        /// <p>Match configuration in auto match mode</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoMatch")]
         public ImageScanAutoMatchConfig AutoMatch{ get; set; }

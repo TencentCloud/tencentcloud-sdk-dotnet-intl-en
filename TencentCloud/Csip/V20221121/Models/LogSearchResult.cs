@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Time</p>
+        /// <p>Time.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
-        /// <p>Topic</p>
+        /// <p>Topic.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Source{ get; set; }
 
         /// <summary>
-        /// <p>File name</p>
+        /// <p>File name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
@@ -65,7 +65,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string PkgLogId{ get; set; }
 
         /// <summary>
-        /// <p>json data</p>
+        /// <p>json data.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogJson")]
         public string LogJson{ get; set; }
@@ -77,7 +77,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string HostName{ get; set; }
 
         /// <summary>
-        /// <p>log message</p>
+        /// <p>log information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RawLog")]
         public string RawLog{ get; set; }
@@ -89,7 +89,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string IndexStatus{ get; set; }
 
         /// <summary>
-        /// <p>Highlighted Information</p>
+        /// <p>Highlighted information.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HighLights")]
         public LogHighLightItem[] HighLights{ get; set; }

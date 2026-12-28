@@ -35,7 +35,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>Query by deployment ID</p>
+        /// <p>Query by deployment ID.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeploymentIds")]
         public string[] DeploymentIds{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Aggregated request count result by project</p>
+        /// <p>Aggregated request count of the project</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public CloudFunctionProjectRequestCountData Data{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>ID of the modified subscription</p>
+        /// <p>ID of the modified subscription.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubscriptionId")]
         public string SubscriptionId{ get; set; }

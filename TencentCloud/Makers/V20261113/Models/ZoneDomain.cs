@@ -29,7 +29,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Domain name.</p>
+        /// <p>Domain name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
@@ -65,7 +65,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Cname{ get; set; }
 
         /// <summary>
-        /// <p>Primary domain name.</p>
+        /// <p>Main domain name</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }

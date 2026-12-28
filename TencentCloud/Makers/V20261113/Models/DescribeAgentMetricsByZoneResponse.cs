@@ -47,7 +47,7 @@ namespace TencentCloud.Makers.V20261113.Models
         public AgentZoneProjectMetric[] Projects{ get; set; }
 
         /// <summary>
-        /// <p>Whether the APM single-return limit is reached</p>
+        /// <p>Indicates whether the APM single-return limit is reached</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HitLimit")]
         public bool? HitLimit{ get; set; }

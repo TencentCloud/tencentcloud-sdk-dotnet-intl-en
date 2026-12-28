@@ -23,13 +23,13 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Verification file path</p>
+        /// <p>Verification file path.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// <p>Verify file content</p>
+        /// <p>Verification file content.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }

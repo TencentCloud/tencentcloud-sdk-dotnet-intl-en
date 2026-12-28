@@ -41,13 +41,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string DisplayName{ get; set; }
 
         /// <summary>
-        /// <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+        /// <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Plan")]
         public string Plan{ get; set; }
 
         /// <summary>
-        /// <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+        /// <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
@@ -65,13 +65,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
+        /// <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FailureCode")]
         public string FailureCode{ get; set; }
 
         /// <summary>
-        /// <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
+        /// <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageOverLimit")]
         public bool? StorageOverLimit{ get; set; }
@@ -95,13 +95,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string PublishableKey{ get; set; }
 
         /// <summary>
-        /// <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
+        /// <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
-        /// <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
+        /// <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }

@@ -35,13 +35,13 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
+        /// <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
-        /// <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+        /// <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Expired")]
         public long? Expired{ get; set; }

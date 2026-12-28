@@ -41,19 +41,19 @@ namespace TencentCloud.Makers.V20261113.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Original status before deployment removal</p>
+        /// <p>Original status of the deployment before removal</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OriginalStatus")]
         public string OriginalStatus{ get; set; }
 
         /// <summary>
-        /// <p>Build exit code. 0 indicates success</p>
+        /// <p>Build exit code. 0 indicates success.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
-        /// <p>Build duration, in milliseconds.</p>
+        /// <p>Build duration in milliseconds.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BuildCost")]
         public string BuildCost{ get; set; }
@@ -65,61 +65,61 @@ namespace TencentCloud.Makers.V20261113.Models
         public string ViaMeta{ get; set; }
 
         /// <summary>
-        /// <p>Environment slug</p>
+        /// <p>Environment slug.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
-        /// <p>Branch</p>
+        /// <p>Branch.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
-        /// <p>Submit hash</p>
+        /// <p>Commit hash.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoCommitHash")]
         public string RepoCommitHash{ get; set; }
 
         /// <summary>
-        /// <p>Commit description</p>
+        /// <p>Commit message.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoCommitMsg")]
         public string RepoCommitMsg{ get; set; }
 
         /// <summary>
-        /// <p>Access address of this deployment</p>
+        /// <p>Access URL of this deployment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
-        /// <p>Default domain address of the project</p>
+        /// <p>Default domain URL of the project.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectUrl")]
         public string ProjectUrl{ get; set; }
 
         /// <summary>
-        /// <p>Whether it is the current production version</p>
+        /// <p>Indicates whether it is the current production version.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UsedInProd")]
         public bool? UsedInProd{ get; set; }
 
         /// <summary>
-        /// <p>Address of a cover</p>
+        /// <p>Cover URL.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
-        /// <p>Routing configuration, JSON string</p>
+        /// <p>Route configuration, a JSON string.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MetaData")]
         public string MetaData{ get; set; }
 
         /// <summary>
-        /// <p>Repository address used for this deployment</p>
+        /// <p>Repository URL used for this deployment.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DplRepoUrl")]
         public string DplRepoUrl{ get; set; }

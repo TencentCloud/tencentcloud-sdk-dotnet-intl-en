@@ -23,7 +23,7 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>Binding list.</p>
+        /// <p>Binding list</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Bindings")]
         public DatabaseBinding[] Bindings{ get; set; }

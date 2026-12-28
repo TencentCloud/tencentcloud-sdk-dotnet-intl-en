@@ -25,7 +25,7 @@ namespace TencentCloud.Teo.V20220901
 
        private const string endpoint = "teo.intl.tencentcloudapi.com";
        private const string version = "2022-09-01";
-       private const string sdkVersion = "SDK_NET_3.0.1450";
+       private const string sdkVersion = "SDK_NET_3.0.1454";
 
         /// <summary>
         /// Client constructor.
@@ -197,6 +197,27 @@ namespace TencentCloud.Teo.V20220901
         public CheckFreeCertificateVerificationResponse CheckFreeCertificateVerificationSync(CheckFreeCertificateVerificationRequest req)
         {
             return InternalRequestAsync<CheckFreeCertificateVerificationResponse>(req, "CheckFreeCertificateVerification")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to check whether a resource exists.
+        /// </summary>
+        /// <param name="req"><see cref="CheckResourceRequest"/></param>
+        /// <returns><see cref="CheckResourceResponse"/></returns>
+        public Task<CheckResourceResponse> CheckResource(CheckResourceRequest req)
+        {
+            return InternalRequestAsync<CheckResourceResponse>(req, "CheckResource");
+        }
+
+        /// <summary>
+        /// This API is used to check whether a resource exists.
+        /// </summary>
+        /// <param name="req"><see cref="CheckResourceRequest"/></param>
+        /// <returns><see cref="CheckResourceResponse"/></returns>
+        public CheckResourceResponse CheckResourceSync(CheckResourceRequest req)
+        {
+            return InternalRequestAsync<CheckResourceResponse>(req, "CheckResource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
