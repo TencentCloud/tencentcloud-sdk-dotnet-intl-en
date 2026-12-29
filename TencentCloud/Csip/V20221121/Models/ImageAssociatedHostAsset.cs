@@ -29,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Uuid{ get; set; }
 
         /// <summary>
-        /// <p>Host quuid</p>
+        /// <p>Host quuid.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QUuid")]
         public string QUuid{ get; set; }
@@ -41,37 +41,37 @@ namespace TencentCloud.Csip.V20221121.Models
         public string HostName{ get; set; }
 
         /// <summary>
-        /// <p>Account name associated with the host</p>
+        /// <p>Account name to which the host belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
-        /// <p>appid of the account associated with the host</p>
+        /// <p>appid of the account to which the host belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
-        /// <p>uin of the account associated with the host</p>
+        /// <p>uin of the account to which the host belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
-        /// <p>Host private network address</p>
+        /// <p>Private IP address of the host.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InnerIp")]
         public string InnerIp{ get; set; }
 
         /// <summary>
-        /// <p>Host public network address</p>
+        /// <p>Public IP address of the host.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
-        /// <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+        /// <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
@@ -83,7 +83,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string InstanceID{ get; set; }
 
         /// <summary>
-        /// <p>Host status</p>
+        /// <p>Host status.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Teo.V20220901
 
        private const string endpoint = "teo.intl.tencentcloudapi.com";
        private const string version = "2022-09-01";
-       private const string sdkVersion = "SDK_NET_3.0.1454";
+       private const string sdkVersion = "SDK_NET_3.0.1455";
 
         /// <summary>
         /// Client constructor.
@@ -2751,6 +2751,27 @@ namespace TencentCloud.Teo.V20220901
         public DescribeInferenceServiceDeploymentRecordsResponse DescribeInferenceServiceDeploymentRecordsSync(DescribeInferenceServiceDeploymentRecordsRequest req)
         {
             return InternalRequestAsync<DescribeInferenceServiceDeploymentRecordsResponse>(req, "DescribeInferenceServiceDeploymentRecords")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the instance list of a specified inference service. It is commonly used to view the deployed instances of an inference service and their running status.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeInferenceServiceInstancesRequest"/></param>
+        /// <returns><see cref="DescribeInferenceServiceInstancesResponse"/></returns>
+        public Task<DescribeInferenceServiceInstancesResponse> DescribeInferenceServiceInstances(DescribeInferenceServiceInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeInferenceServiceInstancesResponse>(req, "DescribeInferenceServiceInstances");
+        }
+
+        /// <summary>
+        /// This API is used to query the instance list of a specified inference service. It is commonly used to view the deployed instances of an inference service and their running status.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeInferenceServiceInstancesRequest"/></param>
+        /// <returns><see cref="DescribeInferenceServiceInstancesResponse"/></returns>
+        public DescribeInferenceServiceInstancesResponse DescribeInferenceServiceInstancesSync(DescribeInferenceServiceInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeInferenceServiceInstancesResponse>(req, "DescribeInferenceServiceInstances")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

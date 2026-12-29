@@ -23,31 +23,31 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Component id</p>
+        /// <p>Component id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ComponentId")]
         public ulong? ComponentId{ get; set; }
 
         /// <summary>
-        /// <p>Image layer id</p>
+        /// <p>Image layer id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LayerId")]
         public string LayerId{ get; set; }
 
         /// <summary>
-        /// <p>Component name</p>
+        /// <p>Component name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Component version number</p>
+        /// <p>Component version.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// <p>Version number of the vulnerability fix</p>
+        /// <p>Version that fixes the vulnerability.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FixedVersion")]
         public string FixedVersion{ get; set; }

@@ -23,31 +23,31 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Query quantity limit</p>
+        /// <p>Query quantity limit.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// <p>Query offset</p>
+        /// <p>Query offset.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>Sort order: asc for ascending or desc for descending.</p>
+        /// <p>Sorting order: asc for ascending, desc for descending.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// <p>Field to sort by</p>
+        /// <p>Field to sort by.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
-        /// <p>Columns and content to filter</p>
+        /// <p>Filter columns and content.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public WhereFilter[] Filters{ get; set; }

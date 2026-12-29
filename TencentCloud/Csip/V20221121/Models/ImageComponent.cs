@@ -29,19 +29,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Component version</p>
+        /// <p>Component version.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// <p>Component path</p>
+        /// <p>Path of the component.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+        /// <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
@@ -53,19 +53,19 @@ namespace TencentCloud.Csip.V20221121.Models
         public string ImageID{ get; set; }
 
         /// <summary>
-        /// <p>Number of vulnerabilities</p>
+        /// <p>Number of vulnerabilities.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
-        /// <p>Image component Id</p>
+        /// <p>Image component Id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
-        /// <p>Component Id</p>
+        /// <p>Component Id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ComponentId")]
         public ulong? ComponentId{ get; set; }

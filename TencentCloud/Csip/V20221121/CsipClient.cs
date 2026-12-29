@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1454";
+       private const string sdkVersion = "SDK_NET_3.0.1455";
 
         /// <summary>
         /// Client constructor.
@@ -198,6 +198,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify the risk allowlist for container image build instructions in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageBuildRiskWhitelistResponse"/></returns>
+        public Task<BatchModifyImageBuildRiskWhitelistResponse> BatchModifyImageBuildRiskWhitelist(BatchModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageBuildRiskWhitelistResponse>(req, "BatchModifyImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the risk allowlist for container image build instructions in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageBuildRiskWhitelistResponse"/></returns>
+        public BatchModifyImageBuildRiskWhitelistResponse BatchModifyImageBuildRiskWhitelistSync(BatchModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageBuildRiskWhitelistResponse>(req, "BatchModifyImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Batch modify the scheduled scan task configurations of image repositories.
         /// </summary>
         /// <param name="req"><see cref="BatchModifyImageRegistryTimedScanTaskConfigRequest"/></param>
@@ -215,6 +236,27 @@ namespace TencentCloud.Csip.V20221121
         public BatchModifyImageRegistryTimedScanTaskConfigResponse BatchModifyImageRegistryTimedScanTaskConfigSync(BatchModifyImageRegistryTimedScanTaskConfigRequest req)
         {
             return InternalRequestAsync<BatchModifyImageRegistryTimedScanTaskConfigResponse>(req, "BatchModifyImageRegistryTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the sensitive file allowlist for container images in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<BatchModifyImageSensitiveFileWhitelistResponse> BatchModifyImageSensitiveFileWhitelist(BatchModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageSensitiveFileWhitelistResponse>(req, "BatchModifyImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the sensitive file allowlist for container images in batches.
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public BatchModifyImageSensitiveFileWhitelistResponse BatchModifyImageSensitiveFileWhitelistSync(BatchModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageSensitiveFileWhitelistResponse>(req, "BatchModifyImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1924,6 +1966,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to create a task of exporting the super nodes associated with an image.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public Task<CreateImageAssociatedSuperNodeListExportJobResponse> CreateImageAssociatedSuperNodeListExportJob(CreateImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageAssociatedSuperNodeListExportJobResponse>(req, "CreateImageAssociatedSuperNodeListExportJob");
+        }
+
+        /// <summary>
+        /// This API is used to create a task of exporting the super nodes associated with an image.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public CreateImageAssociatedSuperNodeListExportJobResponse CreateImageAssociatedSuperNodeListExportJobSync(CreateImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageAssociatedSuperNodeListExportJobResponse>(req, "CreateImageAssociatedSuperNodeListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to create an export task for image build instruction risks.
         /// </summary>
         /// <param name="req"><see cref="CreateImageBuildRiskListExportJobRequest"/></param>
@@ -1962,6 +2025,27 @@ namespace TencentCloud.Csip.V20221121
         public CreateImageBuildRiskWhitelistResponse CreateImageBuildRiskWhitelistSync(CreateImageBuildRiskWhitelistRequest req)
         {
             return InternalRequestAsync<CreateImageBuildRiskWhitelistResponse>(req, "CreateImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a CICD access Token for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="CreateImageCICDAccessTokenResponse"/></returns>
+        public Task<CreateImageCICDAccessTokenResponse> CreateImageCICDAccessToken(CreateImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<CreateImageCICDAccessTokenResponse>(req, "CreateImageCICDAccessToken");
+        }
+
+        /// <summary>
+        /// This API is used to create a CICD access Token for image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="CreateImageCICDAccessTokenResponse"/></returns>
+        public CreateImageCICDAccessTokenResponse CreateImageCICDAccessTokenSync(CreateImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<CreateImageCICDAccessTokenResponse>(req, "CreateImageCICDAccessToken")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10330,6 +10414,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the local image list and return basic image information and associated container/host statistics. When ClusterCaMD5 is empty, all images are queried without risk information enrichment. When it is not empty, images are filtered by cluster and enriched with scan status, vulnerability/Trojan/sensitive information counts, and scan time. Filter supports 4 types: Host, ImageId, ImageName, and HasRunningContainer. Sorting field allowlist: CreateTime, ContainerCount, HostCount, and ImageName.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeHostImageListRequest"/></param>
+        /// <returns><see cref="DescribeHostImageListResponse"/></returns>
+        public Task<DescribeHostImageListResponse> DescribeHostImageList(DescribeHostImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeHostImageListResponse>(req, "DescribeHostImageList");
+        }
+
+        /// <summary>
+        /// This API is used to query the local image list and return basic image information and associated container/host statistics. When ClusterCaMD5 is empty, all images are queried without risk information enrichment. When it is not empty, images are filtered by cluster and enriched with scan status, vulnerability/Trojan/sensitive information counts, and scan time. Filter supports 4 types: Host, ImageId, ImageName, and HasRunningContainer. Sorting field allowlist: CreateTime, ContainerCount, HostCount, and ImageName.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeHostImageListRequest"/></param>
+        /// <returns><see cref="DescribeHostImageListResponse"/></returns>
+        public DescribeHostImageListResponse DescribeHostImageListSync(DescribeHostImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeHostImageListResponse>(req, "DescribeHostImageList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Search the host kb risk list.
         /// </summary>
         /// <param name="req"><see cref="DescribeHostKBRiskListRequest"/></param>
@@ -10645,6 +10750,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Query the super node associated with the image
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeImageAssociatedSuperNodeListResponse"/></returns>
+        public Task<DescribeImageAssociatedSuperNodeListResponse> DescribeImageAssociatedSuperNodeList(DescribeImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageAssociatedSuperNodeListResponse>(req, "DescribeImageAssociatedSuperNodeList");
+        }
+
+        /// <summary>
+        /// Query the super node associated with the image
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeImageAssociatedSuperNodeListResponse"/></returns>
+        public DescribeImageAssociatedSuperNodeListResponse DescribeImageAssociatedSuperNodeListSync(DescribeImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageAssociatedSuperNodeListResponse>(req, "DescribeImageAssociatedSuperNodeList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the risk details of image build instructions.
         /// </summary>
         /// <param name="req"><see cref="DescribeImageBuildRiskDetailRequest"/></param>
@@ -10662,6 +10788,48 @@ namespace TencentCloud.Csip.V20221121
         public DescribeImageBuildRiskDetailResponse DescribeImageBuildRiskDetailSync(DescribeImageBuildRiskDetailRequest req)
         {
             return InternalRequestAsync<DescribeImageBuildRiskDetailResponse>(req, "DescribeImageBuildRiskDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the risk list for image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskListResponse"/></returns>
+        public Task<DescribeImageBuildRiskListResponse> DescribeImageBuildRiskList(DescribeImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskListResponse>(req, "DescribeImageBuildRiskList");
+        }
+
+        /// <summary>
+        /// This API is used to query the risk list for image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskListResponse"/></returns>
+        public DescribeImageBuildRiskListResponse DescribeImageBuildRiskListSync(DescribeImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskListResponse>(req, "DescribeImageBuildRiskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the risk allowlist for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DescribeImageBuildRiskWhitelistResponse> DescribeImageBuildRiskWhitelist(DescribeImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskWhitelistResponse>(req, "DescribeImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to query the risk allowlist for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskWhitelistResponse"/></returns>
+        public DescribeImageBuildRiskWhitelistResponse DescribeImageBuildRiskWhitelistSync(DescribeImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskWhitelistResponse>(req, "DescribeImageBuildRiskWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10935,6 +11103,69 @@ namespace TencentCloud.Csip.V20221121
         public DescribeImageRegistryTimedScanTaskPreviewResponse DescribeImageRegistryTimedScanTaskPreviewSync(DescribeImageRegistryTimedScanTaskPreviewRequest req)
         {
             return InternalRequestAsync<DescribeImageRegistryTimedScanTaskPreviewResponse>(req, "DescribeImageRegistryTimedScanTaskPreview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of sensitive file categories in images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileCategoryListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileCategoryListResponse"/></returns>
+        public Task<DescribeImageSensitiveFileCategoryListResponse> DescribeImageSensitiveFileCategoryList(DescribeImageSensitiveFileCategoryListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileCategoryListResponse>(req, "DescribeImageSensitiveFileCategoryList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of sensitive file categories in images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileCategoryListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileCategoryListResponse"/></returns>
+        public DescribeImageSensitiveFileCategoryListResponse DescribeImageSensitiveFileCategoryListSync(DescribeImageSensitiveFileCategoryListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileCategoryListResponse>(req, "DescribeImageSensitiveFileCategoryList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the details of sensitive files in images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileDetailResponse"/></returns>
+        public Task<DescribeImageSensitiveFileDetailResponse> DescribeImageSensitiveFileDetail(DescribeImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileDetailResponse>(req, "DescribeImageSensitiveFileDetail");
+        }
+
+        /// <summary>
+        /// This API is used to query the details of sensitive files in images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileDetailResponse"/></returns>
+        public DescribeImageSensitiveFileDetailResponse DescribeImageSensitiveFileDetailSync(DescribeImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileDetailResponse>(req, "DescribeImageSensitiveFileDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of sensitive files in images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileListResponse"/></returns>
+        public Task<DescribeImageSensitiveFileListResponse> DescribeImageSensitiveFileList(DescribeImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileListResponse>(req, "DescribeImageSensitiveFileList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of sensitive files in images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileListResponse"/></returns>
+        public DescribeImageSensitiveFileListResponse DescribeImageSensitiveFileListSync(DescribeImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileListResponse>(req, "DescribeImageSensitiveFileList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11359,6 +11590,90 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the list of images associated with a local image component.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentRelatedImageListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentRelatedImageListResponse"/></returns>
+        public Task<DescribeLocalImageAssetComponentRelatedImageListResponse> DescribeLocalImageAssetComponentRelatedImageList(DescribeLocalImageAssetComponentRelatedImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentRelatedImageListResponse>(req, "DescribeLocalImageAssetComponentRelatedImageList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of images associated with a local image component.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentRelatedImageListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentRelatedImageListResponse"/></returns>
+        public DescribeLocalImageAssetComponentRelatedImageListResponse DescribeLocalImageAssetComponentRelatedImageListSync(DescribeLocalImageAssetComponentRelatedImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentRelatedImageListResponse>(req, "DescribeLocalImageAssetComponentRelatedImageList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the details of local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetDetailResponse"/></returns>
+        public Task<DescribeLocalImageAssetDetailResponse> DescribeLocalImageAssetDetail(DescribeLocalImageAssetDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetDetailResponse>(req, "DescribeLocalImageAssetDetail");
+        }
+
+        /// <summary>
+        /// This API is used to query the details of local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetDetailResponse"/></returns>
+        public DescribeLocalImageAssetDetailResponse DescribeLocalImageAssetDetailSync(DescribeLocalImageAssetDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetDetailResponse>(req, "DescribeLocalImageAssetDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetListResponse"/></returns>
+        public Task<DescribeLocalImageAssetListResponse> DescribeLocalImageAssetList(DescribeLocalImageAssetListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetListResponse>(req, "DescribeLocalImageAssetList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of local image assets.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetListResponse"/></returns>
+        public DescribeLocalImageAssetListResponse DescribeLocalImageAssetListSync(DescribeLocalImageAssetListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetListResponse>(req, "DescribeLocalImageAssetList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the local image asset overview.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetOverviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetOverviewResponse"/></returns>
+        public Task<DescribeLocalImageAssetOverviewResponse> DescribeLocalImageAssetOverview(DescribeLocalImageAssetOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetOverviewResponse>(req, "DescribeLocalImageAssetOverview");
+        }
+
+        /// <summary>
+        /// This API is used to query the local image asset overview.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetOverviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetOverviewResponse"/></returns>
+        public DescribeLocalImageAssetOverviewResponse DescribeLocalImageAssetOverviewSync(DescribeLocalImageAssetOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetOverviewResponse>(req, "DescribeLocalImageAssetOverview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the number of assets associated with a local image.
         /// </summary>
         /// <param name="req"><see cref="DescribeLocalImageAssociatedAssetCountRequest"/></param>
@@ -11376,6 +11691,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeLocalImageAssociatedAssetCountResponse DescribeLocalImageAssociatedAssetCountSync(DescribeLocalImageAssociatedAssetCountRequest req)
         {
             return InternalRequestAsync<DescribeLocalImageAssociatedAssetCountResponse>(req, "DescribeLocalImageAssociatedAssetCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the information of clusters associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedClusterListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedClusterListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedClusterListResponse> DescribeLocalImageAssociatedClusterList(DescribeLocalImageAssociatedClusterListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedClusterListResponse>(req, "DescribeLocalImageAssociatedClusterList");
+        }
+
+        /// <summary>
+        /// This API is used to query the information of clusters associated with local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedClusterListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedClusterListResponse"/></returns>
+        public DescribeLocalImageAssociatedClusterListResponse DescribeLocalImageAssociatedClusterListSync(DescribeLocalImageAssociatedClusterListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedClusterListResponse>(req, "DescribeLocalImageAssociatedClusterList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11401,6 +11737,237 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the list of host assets associated with a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedHostListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedHostListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedHostListResponse> DescribeLocalImageAssociatedHostList(DescribeLocalImageAssociatedHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedHostListResponse>(req, "DescribeLocalImageAssociatedHostList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of host assets associated with a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedHostListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedHostListResponse"/></returns>
+        public DescribeLocalImageAssociatedHostListResponse DescribeLocalImageAssociatedHostListSync(DescribeLocalImageAssociatedHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedHostListResponse>(req, "DescribeLocalImageAssociatedHostList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the super nodes associated with a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedSuperNodeListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedSuperNodeListResponse> DescribeLocalImageAssociatedSuperNodeList(DescribeLocalImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedSuperNodeListResponse>(req, "DescribeLocalImageAssociatedSuperNodeList");
+        }
+
+        /// <summary>
+        /// This API is used to query the super nodes associated with a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedSuperNodeListResponse"/></returns>
+        public DescribeLocalImageAssociatedSuperNodeListResponse DescribeLocalImageAssociatedSuperNodeListSync(DescribeLocalImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedSuperNodeListResponse>(req, "DescribeLocalImageAssociatedSuperNodeList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the risk list of local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskListResponse"/></returns>
+        public Task<DescribeLocalImageBuildRiskListResponse> DescribeLocalImageBuildRiskList(DescribeLocalImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskListResponse>(req, "DescribeLocalImageBuildRiskList");
+        }
+
+        /// <summary>
+        /// This API is used to query the risk list of local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskListResponse"/></returns>
+        public DescribeLocalImageBuildRiskListResponse DescribeLocalImageBuildRiskListSync(DescribeLocalImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskListResponse>(req, "DescribeLocalImageBuildRiskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the risk allowlist for local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageBuildRiskWhitelistResponse> DescribeLocalImageBuildRiskWhitelist(DescribeLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskWhitelistResponse>(req, "DescribeLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to query the risk allowlist for local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskWhitelistResponse"/></returns>
+        public DescribeLocalImageBuildRiskWhitelistResponse DescribeLocalImageBuildRiskWhitelistSync(DescribeLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskWhitelistResponse>(req, "DescribeLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Query the local image component list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageComponentListResponse"/></returns>
+        public Task<DescribeLocalImageComponentListResponse> DescribeLocalImageComponentList(DescribeLocalImageComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageComponentListResponse>(req, "DescribeLocalImageComponentList");
+        }
+
+        /// <summary>
+        /// Query the local image component list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageComponentListResponse"/></returns>
+        public DescribeLocalImageComponentListResponse DescribeLocalImageComponentListSync(DescribeLocalImageComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageComponentListResponse>(req, "DescribeLocalImageComponentList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the last sync time of local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLastSyncTimeRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLastSyncTimeResponse"/></returns>
+        public Task<DescribeLocalImageLastSyncTimeResponse> DescribeLocalImageLastSyncTime(DescribeLocalImageLastSyncTimeRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLastSyncTimeResponse>(req, "DescribeLocalImageLastSyncTime");
+        }
+
+        /// <summary>
+        /// This API is used to query the last sync time of local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLastSyncTimeRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLastSyncTimeResponse"/></returns>
+        public DescribeLocalImageLastSyncTimeResponse DescribeLocalImageLastSyncTimeSync(DescribeLocalImageLastSyncTimeRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLastSyncTimeResponse>(req, "DescribeLocalImageLastSyncTime")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of local image layer information.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLayerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLayerListResponse"/></returns>
+        public Task<DescribeLocalImageLayerListResponse> DescribeLocalImageLayerList(DescribeLocalImageLayerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLayerListResponse>(req, "DescribeLocalImageLayerList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of local image layer information.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLayerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLayerListResponse"/></returns>
+        public DescribeLocalImageLayerListResponse DescribeLocalImageLayerListSync(DescribeLocalImageLayerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLayerListResponse>(req, "DescribeLocalImageLayerList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the subtask information of local image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanSubTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanSubTaskListResponse"/></returns>
+        public Task<DescribeLocalImageScanSubTaskListResponse> DescribeLocalImageScanSubTaskList(DescribeLocalImageScanSubTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanSubTaskListResponse>(req, "DescribeLocalImageScanSubTaskList");
+        }
+
+        /// <summary>
+        /// This API is used to query the subtask information of local image scanning.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanSubTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanSubTaskListResponse"/></returns>
+        public DescribeLocalImageScanSubTaskListResponse DescribeLocalImageScanSubTaskListSync(DescribeLocalImageScanSubTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanSubTaskListResponse>(req, "DescribeLocalImageScanSubTaskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of local image scan tasks.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanTaskListResponse"/></returns>
+        public Task<DescribeLocalImageScanTaskListResponse> DescribeLocalImageScanTaskList(DescribeLocalImageScanTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanTaskListResponse>(req, "DescribeLocalImageScanTaskList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of local image scan tasks.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanTaskListResponse"/></returns>
+        public DescribeLocalImageScanTaskListResponse DescribeLocalImageScanTaskListSync(DescribeLocalImageScanTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanTaskListResponse>(req, "DescribeLocalImageScanTaskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the details of sensitive files in a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileDetailResponse"/></returns>
+        public Task<DescribeLocalImageSensitiveFileDetailResponse> DescribeLocalImageSensitiveFileDetail(DescribeLocalImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileDetailResponse>(req, "DescribeLocalImageSensitiveFileDetail");
+        }
+
+        /// <summary>
+        /// This API is used to query the details of sensitive files in a local image.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileDetailResponse"/></returns>
+        public DescribeLocalImageSensitiveFileDetailResponse DescribeLocalImageSensitiveFileDetailSync(DescribeLocalImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileDetailResponse>(req, "DescribeLocalImageSensitiveFileDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of sensitive files in local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileListResponse"/></returns>
+        public Task<DescribeLocalImageSensitiveFileListResponse> DescribeLocalImageSensitiveFileList(DescribeLocalImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileListResponse>(req, "DescribeLocalImageSensitiveFileList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of sensitive files in local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileListResponse"/></returns>
+        public DescribeLocalImageSensitiveFileListResponse DescribeLocalImageSensitiveFileListSync(DescribeLocalImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileListResponse>(req, "DescribeLocalImageSensitiveFileList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the sensitive file allowlist for local images.
         /// </summary>
         /// <param name="req"><see cref="DescribeLocalImageSensitiveFileWhitelistRequest"/></param>
@@ -11418,6 +11985,153 @@ namespace TencentCloud.Csip.V20221121
         public DescribeLocalImageSensitiveFileWhitelistResponse DescribeLocalImageSensitiveFileWhitelistSync(DescribeLocalImageSensitiveFileWhitelistRequest req)
         {
             return InternalRequestAsync<DescribeLocalImageSensitiveFileWhitelistResponse>(req, "DescribeLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to view the scheduled scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<DescribeLocalImageTimedScanTaskConfigResponse> DescribeLocalImageTimedScanTaskConfig(DescribeLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskConfigResponse>(req, "DescribeLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// This API is used to view the scheduled scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskConfigResponse"/></returns>
+        public DescribeLocalImageTimedScanTaskConfigResponse DescribeLocalImageTimedScanTaskConfigSync(DescribeLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskConfigResponse>(req, "DescribeLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the preview of scheduled local image scan tasks.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskPreviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskPreviewResponse"/></returns>
+        public Task<DescribeLocalImageTimedScanTaskPreviewResponse> DescribeLocalImageTimedScanTaskPreview(DescribeLocalImageTimedScanTaskPreviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskPreviewResponse>(req, "DescribeLocalImageTimedScanTaskPreview");
+        }
+
+        /// <summary>
+        /// This API is used to query the preview of scheduled local image scan tasks.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskPreviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskPreviewResponse"/></returns>
+        public DescribeLocalImageTimedScanTaskPreviewResponse DescribeLocalImageTimedScanTaskPreviewSync(DescribeLocalImageTimedScanTaskPreviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskPreviewResponse>(req, "DescribeLocalImageTimedScanTaskPreview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of trojans and viruses in local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusListResponse"/></returns>
+        public Task<DescribeLocalImageVirusListResponse> DescribeLocalImageVirusList(DescribeLocalImageVirusListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusListResponse>(req, "DescribeLocalImageVirusList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of trojans and viruses in local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusListResponse"/></returns>
+        public DescribeLocalImageVirusListResponse DescribeLocalImageVirusListSync(DescribeLocalImageVirusListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusListResponse>(req, "DescribeLocalImageVirusList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the trojan allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageVirusWhitelistResponse> DescribeLocalImageVirusWhitelist(DescribeLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusWhitelistResponse>(req, "DescribeLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to query the trojan allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusWhitelistResponse"/></returns>
+        public DescribeLocalImageVirusWhitelistResponse DescribeLocalImageVirusWhitelistSync(DescribeLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusWhitelistResponse>(req, "DescribeLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the list of vulnerabilities in local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulListResponse"/></returns>
+        public Task<DescribeLocalImageVulListResponse> DescribeLocalImageVulList(DescribeLocalImageVulListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulListResponse>(req, "DescribeLocalImageVulList");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of vulnerabilities in local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulListResponse"/></returns>
+        public DescribeLocalImageVulListResponse DescribeLocalImageVulListSync(DescribeLocalImageVulListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulListResponse>(req, "DescribeLocalImageVulList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the vulnerability overview list of local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulSummaryListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulSummaryListResponse"/></returns>
+        public Task<DescribeLocalImageVulSummaryListResponse> DescribeLocalImageVulSummaryList(DescribeLocalImageVulSummaryListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulSummaryListResponse>(req, "DescribeLocalImageVulSummaryList");
+        }
+
+        /// <summary>
+        /// This API is used to query the vulnerability overview list of local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulSummaryListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulSummaryListResponse"/></returns>
+        public DescribeLocalImageVulSummaryListResponse DescribeLocalImageVulSummaryListSync(DescribeLocalImageVulSummaryListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulSummaryListResponse>(req, "DescribeLocalImageVulSummaryList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the vulnerability allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageVulWhitelistResponse> DescribeLocalImageVulWhitelist(DescribeLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulWhitelistResponse>(req, "DescribeLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to query the vulnerability allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulWhitelistResponse"/></returns>
+        public DescribeLocalImageVulWhitelistResponse DescribeLocalImageVulWhitelistSync(DescribeLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulWhitelistResponse>(req, "DescribeLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12463,6 +13177,31 @@ namespace TencentCloud.Csip.V20221121
         public DescribePortScanTaskCountResponse DescribePortScanTaskCountSync(DescribePortScanTaskCountRequest req)
         {
             return InternalRequestAsync<DescribePortScanTaskCountResponse>(req, "DescribePortScanTaskCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the resource status of each postpaid module under the current account in batches. It only queries the current account, does not use the member selector, and does not query prepaid quotas, business switches, or usage.
+        /// 
+        /// Each module returns the latest normal or isolated resources, and destroyed resources are considered not activated. Duplicate modules in the request are automatically deduplicated, and the return order is consistent with the order of first appearance.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePostPayStatusRequest"/></param>
+        /// <returns><see cref="DescribePostPayStatusResponse"/></returns>
+        public Task<DescribePostPayStatusResponse> DescribePostPayStatus(DescribePostPayStatusRequest req)
+        {
+            return InternalRequestAsync<DescribePostPayStatusResponse>(req, "DescribePostPayStatus");
+        }
+
+        /// <summary>
+        /// This API is used to query the resource status of each postpaid module under the current account in batches. It only queries the current account, does not use the member selector, and does not query prepaid quotas, business switches, or usage.
+        /// 
+        /// Each module returns the latest normal or isolated resources, and destroyed resources are considered not activated. Duplicate modules in the request are automatically deduplicated, and the return order is consistent with the order of first appearance.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePostPayStatusRequest"/></param>
+        /// <returns><see cref="DescribePostPayStatusResponse"/></returns>
+        public DescribePostPayStatusResponse DescribePostPayStatusSync(DescribePostPayStatusRequest req)
+        {
+            return InternalRequestAsync<DescribePostPayStatusResponse>(req, "DescribePostPayStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -13808,6 +14547,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to get the total usage of Skill scan tasks during specified time periods, and return the total consumption count, prepaid consumption count, and postpaid consumption count. Data of this month is used for statistics by default, and you can specify a time range through StartTime and EndTime.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSkillScanUsageStatRequest"/></param>
+        /// <returns><see cref="DescribeSkillScanUsageStatResponse"/></returns>
+        public Task<DescribeSkillScanUsageStatResponse> DescribeSkillScanUsageStat(DescribeSkillScanUsageStatRequest req)
+        {
+            return InternalRequestAsync<DescribeSkillScanUsageStatResponse>(req, "DescribeSkillScanUsageStat");
+        }
+
+        /// <summary>
+        /// This API is used to get the total usage of Skill scan tasks during specified time periods, and return the total consumption count, prepaid consumption count, and postpaid consumption count. Data of this month is used for statistics by default, and you can specify a time range through StartTime and EndTime.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSkillScanUsageStatRequest"/></param>
+        /// <returns><see cref="DescribeSkillScanUsageStatResponse"/></returns>
+        public DescribeSkillScanUsageStatResponse DescribeSkillScanUsageStatSync(DescribeSkillScanUsageStatRequest req)
+        {
+            return InternalRequestAsync<DescribeSkillScanUsageStatResponse>(req, "DescribeSkillScanUsageStat")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Retrieve the user access key asset list from an IP perspective.
         /// </summary>
         /// <param name="req"><see cref="DescribeSourceIPAssetRequest"/></param>
@@ -14165,6 +14925,47 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query the container image scan quota information of group member accounts for displaying the multi-account quota list.
+        /// 
+        /// This API is used to return the quota source (self-purchased or shared), quota and usage of the corresponding order, and account information for each account.
+        /// 
+        /// Additional notes:
+        /// 1. The target account is the group member account converted from the common parameter MemberId. If MemberId is not passed, the current logged-in account is used. Duplicate members are deduplicated, and results are returned in ascending order by AppID;
+        /// 2. If an account has purchased container image scanning itself (including orders in active, isolated, or trial status), the quota source is returned as self-purchased. If the account has not purchased it but has been shared by another account, the quota source is returned as shared. If neither applies, the quota fields are 0;
+        /// 3. The container image scan quota is calculated uniformly by order, not split by account: ImageScanNum and UsedCount are both values of the order to which the account belongs. Shared accounts return the values of the shared source order, and accounts under the same order return the same values;
+        /// 4. The remaining scan count of an order = ImageScanNum - UsedCount. Trial orders are calculated in the same way as active orders;
+        /// 5. TrialStatus indicates whether the order to which the account belongs is in trial: 0 means not in trial (active, isolated, or no order), and 1 means in trial. The quota fields of trial orders are calculated in the same way as active orders, and the frontend distinguishes accounts in trial based on this field;
+        /// 6. If account information fails to be obtained, Uin, NickName, Role, and Department return empty strings, CloudType returns 0, and quota information is still returned normally.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserImageScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserImageScanInfoListResponse"/></returns>
+        public Task<DescribeUserImageScanInfoListResponse> DescribeUserImageScanInfoList(DescribeUserImageScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserImageScanInfoListResponse>(req, "DescribeUserImageScanInfoList");
+        }
+
+        /// <summary>
+        /// This API is used to query the container image scan quota information of group member accounts for displaying the multi-account quota list.
+        /// 
+        /// This API is used to return the quota source (self-purchased or shared), quota and usage of the corresponding order, and account information for each account.
+        /// 
+        /// Additional notes:
+        /// 1. The target account is the group member account converted from the common parameter MemberId. If MemberId is not passed, the current logged-in account is used. Duplicate members are deduplicated, and results are returned in ascending order by AppID;
+        /// 2. If an account has purchased container image scanning itself (including orders in active, isolated, or trial status), the quota source is returned as self-purchased. If the account has not purchased it but has been shared by another account, the quota source is returned as shared. If neither applies, the quota fields are 0;
+        /// 3. The container image scan quota is calculated uniformly by order, not split by account: ImageScanNum and UsedCount are both values of the order to which the account belongs. Shared accounts return the values of the shared source order, and accounts under the same order return the same values;
+        /// 4. The remaining scan count of an order = ImageScanNum - UsedCount. Trial orders are calculated in the same way as active orders;
+        /// 5. TrialStatus indicates whether the order to which the account belongs is in trial: 0 means not in trial (active, isolated, or no order), and 1 means in trial. The quota fields of trial orders are calculated in the same way as active orders, and the frontend distinguishes accounts in trial based on this field;
+        /// 6. If account information fails to be obtained, Uin, NickName, Role, and Department return empty strings, CloudType returns 0, and quota information is still returned normally.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserImageScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserImageScanInfoListResponse"/></returns>
+        public DescribeUserImageScanInfoListResponse DescribeUserImageScanInfoListSync(DescribeUserImageScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserImageScanInfoListResponse>(req, "DescribeUserImageScanInfoList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// CSPM quota information of a user
         /// </summary>
         /// <param name="req"><see cref="DescribeUserInfoRequest"/></param>
@@ -14182,6 +14983,45 @@ namespace TencentCloud.Csip.V20221121
         public DescribeUserInfoResponse DescribeUserInfoSync(DescribeUserInfoRequest req)
         {
             return InternalRequestAsync<DescribeUserInfoResponse>(req, "DescribeUserInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the network risk scan quota information of group member accounts for displaying the multi-account quota list.
+        /// 
+        /// This API is used to return the quota source of each account (self-purchased or shared), the quota of the associated order, the used amount in the current cycle, and the account information.
+        /// 
+        /// Additional notes:
+        /// 1. The target account is the group member account converted from the public parameter MemberId. If MemberId is not passed, the current logged-in account itself is used. Duplicate members are deduplicated, and results are returned in ascending order by AppID.
+        /// 2. If an account has purchased network risk scan itself (including orders in active, isolated, or trial status), the quota is returned as self-purchased. If the account has not purchased it but has been shared by another account, the quota is returned as shared. If neither applies, the quota fields are 0.
+        /// 3. The network risk scan quota is calculated uniformly by order, not split by account: NetScanNum and UsedCount are both the values of the order to which the account belongs. A shared account returns the values of the sharing source order, and accounts under the same order return the same values.
+        /// 4. The trial quota of a trial order is also returned through NetScanNum. The remaining scan count of the order = NetScanNum - UsedCount.
+        /// 5. If account information fails to be obtained, Uin, NickName, Role, and Department return empty strings, CloudType returns 0, and quota information is still returned normally.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserNetScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserNetScanInfoListResponse"/></returns>
+        public Task<DescribeUserNetScanInfoListResponse> DescribeUserNetScanInfoList(DescribeUserNetScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserNetScanInfoListResponse>(req, "DescribeUserNetScanInfoList");
+        }
+
+        /// <summary>
+        /// This API is used to query the network risk scan quota information of group member accounts for displaying the multi-account quota list.
+        /// 
+        /// This API is used to return the quota source of each account (self-purchased or shared), the quota of the associated order, the used amount in the current cycle, and the account information.
+        /// 
+        /// Additional notes:
+        /// 1. The target account is the group member account converted from the public parameter MemberId. If MemberId is not passed, the current logged-in account itself is used. Duplicate members are deduplicated, and results are returned in ascending order by AppID.
+        /// 2. If an account has purchased network risk scan itself (including orders in active, isolated, or trial status), the quota is returned as self-purchased. If the account has not purchased it but has been shared by another account, the quota is returned as shared. If neither applies, the quota fields are 0.
+        /// 3. The network risk scan quota is calculated uniformly by order, not split by account: NetScanNum and UsedCount are both the values of the order to which the account belongs. A shared account returns the values of the sharing source order, and accounts under the same order return the same values.
+        /// 4. The trial quota of a trial order is also returned through NetScanNum. The remaining scan count of the order = NetScanNum - UsedCount.
+        /// 5. If account information fails to be obtained, Uin, NickName, Role, and Department return empty strings, CloudType returns 0, and quota information is still returned normally.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserNetScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserNetScanInfoListResponse"/></returns>
+        public DescribeUserNetScanInfoListResponse DescribeUserNetScanInfoListSync(DescribeUserNetScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserNetScanInfoListResponse>(req, "DescribeUserNetScanInfoList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -16667,6 +17507,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify the risk allowlist for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageBuildRiskWhitelistResponse"/></returns>
+        public Task<ModifyImageBuildRiskWhitelistResponse> ModifyImageBuildRiskWhitelist(ModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageBuildRiskWhitelistResponse>(req, "ModifyImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the risk allowlist for container image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageBuildRiskWhitelistResponse"/></returns>
+        public ModifyImageBuildRiskWhitelistResponse ModifyImageBuildRiskWhitelistSync(ModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageBuildRiskWhitelistResponse>(req, "ModifyImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to modify the CICD access Token for image scanning.
         /// </summary>
         /// <param name="req"><see cref="ModifyImageCICDAccessTokenRequest"/></param>
@@ -16726,6 +17587,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageRegistryTimedScanTaskConfigResponse ModifyImageRegistryTimedScanTaskConfigSync(ModifyImageRegistryTimedScanTaskConfigRequest req)
         {
             return InternalRequestAsync<ModifyImageRegistryTimedScanTaskConfigResponse>(req, "ModifyImageRegistryTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<ModifyImageSensitiveFileWhitelistResponse> ModifyImageSensitiveFileWhitelist(ModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageSensitiveFileWhitelistResponse>(req, "ModifyImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the sensitive file allowlist for container images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public ModifyImageSensitiveFileWhitelistResponse ModifyImageSensitiveFileWhitelistSync(ModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageSensitiveFileWhitelistResponse>(req, "ModifyImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -16793,6 +17675,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify the risk allowlist for local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageBuildRiskWhitelistResponse> ModifyLocalImageBuildRiskWhitelist(ModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageBuildRiskWhitelistResponse>(req, "ModifyLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the risk allowlist for local image build instructions.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public ModifyLocalImageBuildRiskWhitelistResponse ModifyLocalImageBuildRiskWhitelistSync(ModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageBuildRiskWhitelistResponse>(req, "ModifyLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to modify the sensitive file allowlist for local images.
         /// </summary>
         /// <param name="req"><see cref="ModifyLocalImageSensitiveFileWhitelistRequest"/></param>
@@ -16810,6 +17713,69 @@ namespace TencentCloud.Csip.V20221121
         public ModifyLocalImageSensitiveFileWhitelistResponse ModifyLocalImageSensitiveFileWhitelistSync(ModifyLocalImageSensitiveFileWhitelistRequest req)
         {
             return InternalRequestAsync<ModifyLocalImageSensitiveFileWhitelistResponse>(req, "ModifyLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the scheduled scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<ModifyLocalImageTimedScanTaskConfigResponse> ModifyLocalImageTimedScanTaskConfig(ModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageTimedScanTaskConfigResponse>(req, "ModifyLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// This API is used to modify the scheduled scan task configuration for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public ModifyLocalImageTimedScanTaskConfigResponse ModifyLocalImageTimedScanTaskConfigSync(ModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageTimedScanTaskConfigResponse>(req, "ModifyLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the trojan allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVirusWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageVirusWhitelistResponse> ModifyLocalImageVirusWhitelist(ModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVirusWhitelistResponse>(req, "ModifyLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the trojan allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVirusWhitelistResponse"/></returns>
+        public ModifyLocalImageVirusWhitelistResponse ModifyLocalImageVirusWhitelistSync(ModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVirusWhitelistResponse>(req, "ModifyLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the vulnerability allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVulWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageVulWhitelistResponse> ModifyLocalImageVulWhitelist(ModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVulWhitelistResponse>(req, "ModifyLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// This API is used to modify the vulnerability allowlist for local images.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVulWhitelistResponse"/></returns>
+        public ModifyLocalImageVulWhitelistResponse ModifyLocalImageVulWhitelistSync(ModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVulWhitelistResponse>(req, "ModifyLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -17885,6 +18851,55 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to modify the shared account list of each billing module for the current account. It is used to submit the "Edit Shared Quota" dialog box.
+        /// 
+        /// This API is used to fully replace the shared account set by module: pass in the final shared account list of a module, and accounts not in the list will be unshared; pass in an empty array to disable sharing for the module.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a parameter error is returned;
+        /// 2. Shared accounts must be within the organization member scope and manageable by the order account. They are not required to be in the list selected by MemberId this time. Duplicate accounts are automatically deduplicated, and the same account cannot be passed in repeatedly for the same module;
+        /// 3. Unmanageable accounts and conflicting accounts are automatically removed without blocking the request. The removal reasons are as follows:
+        /// SELF: The shared account includes the operator itself
+        /// NOT_MANAGED: The account is not within the manageable scope of the current order account
+        /// SELF_BOUGHT: The account has already purchased the quota for this module on its own
+        /// SHARED_BY_OTHER: The account has already been shared the quota for this module by another account
+        /// 4. Each module is processed independently. The failure of a single module does not affect other modules. You can determine the result of each module through the Status and Msg of ModuleResults;
+        /// 5. When all passed-in accounts are removed, the full replacement is still performed (the shared list will be emptied), and the Msg of the corresponding item in ModuleResults returns "all shared appids skipped";
+        /// 6. Only the unified sharing modules mentioned above are supported. If the request contains COS_AUDIT or other unsupported modules, a parameter error is returned for the entire request, and no module is written. To share COS auditing, use the ModifyCosAuditMonitorAccount API.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyShareQuotaRequest"/></param>
+        /// <returns><see cref="ModifyShareQuotaResponse"/></returns>
+        public Task<ModifyShareQuotaResponse> ModifyShareQuota(ModifyShareQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyShareQuotaResponse>(req, "ModifyShareQuota");
+        }
+
+        /// <summary>
+        /// This API is used to modify the shared account list of each billing module for the current account. It is used to submit the "Edit Shared Quota" dialog box.
+        /// 
+        /// This API is used to fully replace the shared account set by module: pass in the final shared account list of a module, and accounts not in the list will be unshared; pass in an empty array to disable sharing for the module.
+        /// 
+        /// Additional notes:
+        /// 1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a parameter error is returned;
+        /// 2. Shared accounts must be within the organization member scope and manageable by the order account. They are not required to be in the list selected by MemberId this time. Duplicate accounts are automatically deduplicated, and the same account cannot be passed in repeatedly for the same module;
+        /// 3. Unmanageable accounts and conflicting accounts are automatically removed without blocking the request. The removal reasons are as follows:
+        /// SELF: The shared account includes the operator itself
+        /// NOT_MANAGED: The account is not within the manageable scope of the current order account
+        /// SELF_BOUGHT: The account has already purchased the quota for this module on its own
+        /// SHARED_BY_OTHER: The account has already been shared the quota for this module by another account
+        /// 4. Each module is processed independently. The failure of a single module does not affect other modules. You can determine the result of each module through the Status and Msg of ModuleResults;
+        /// 5. When all passed-in accounts are removed, the full replacement is still performed (the shared list will be emptied), and the Msg of the corresponding item in ModuleResults returns "all shared appids skipped";
+        /// 6. Only the unified sharing modules mentioned above are supported. If the request contains COS_AUDIT or other unsupported modules, a parameter error is returned for the entire request, and no module is written. To share COS auditing, use the ModifyCosAuditMonitorAccount API.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyShareQuotaRequest"/></param>
+        /// <returns><see cref="ModifyShareQuotaResponse"/></returns>
+        public ModifyShareQuotaResponse ModifyShareQuotaSync(ModifyShareQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyShareQuotaResponse>(req, "ModifyShareQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Edit the ak monitoring account.
         /// </summary>
         /// <param name="req"><see cref="ModifyShareUserAKRequest"/></param>
@@ -18511,6 +19526,27 @@ namespace TencentCloud.Csip.V20221121
         public StopImageRegistryScanTaskResponse StopImageRegistryScanTaskSync(StopImageRegistryScanTaskRequest req)
         {
             return InternalRequestAsync<StopImageRegistryScanTaskResponse>(req, "StopImageRegistryScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to stop a local image scan task.
+        /// </summary>
+        /// <param name="req"><see cref="StopLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="StopLocalImageScanTaskResponse"/></returns>
+        public Task<StopLocalImageScanTaskResponse> StopLocalImageScanTask(StopLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<StopLocalImageScanTaskResponse>(req, "StopLocalImageScanTask");
+        }
+
+        /// <summary>
+        /// This API is used to stop a local image scan task.
+        /// </summary>
+        /// <param name="req"><see cref="StopLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="StopLocalImageScanTaskResponse"/></returns>
+        public StopLocalImageScanTaskResponse StopLocalImageScanTaskSync(StopLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<StopLocalImageScanTaskResponse>(req, "StopLocalImageScanTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

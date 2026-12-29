@@ -25,7 +25,7 @@ namespace TencentCloud.Sms.V20190711
 
        private const string endpoint = "sms.intl.tencentcloudapi.com";
        private const string version = "2019-07-11";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1455";
 
         /// <summary>
         /// Client constructor.

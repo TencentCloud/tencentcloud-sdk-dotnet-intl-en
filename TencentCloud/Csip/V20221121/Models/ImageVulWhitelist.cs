@@ -23,37 +23,37 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Vulnerability allowlist id</p>
+        /// <p>Vulnerability allowlist id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
-        /// <p>Account name of the allowlist</p>
+        /// <p>Account name to which the allowlist belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
-        /// <p>uin of the account to which the allowlist belongs</p>
+        /// <p>uin of the account to which the allowlist belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
-        /// <p>appid of the associated account with the allowlist</p>
+        /// <p>appid of the account to which the allowlist belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
-        /// <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+        /// <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
-        /// <p>Allowlist effective mirror id</p>
+        /// <p>id of the image for which the allowlist takes effect.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageIds")]
         public ulong?[] ImageIds{ get; set; }
@@ -65,25 +65,25 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Remark{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability id</p>
+        /// <p>Vulnerability id.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PocId")]
         public string PocId{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability allowlist name</p>
+        /// <p>Vulnerability allowlist name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
-        /// <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
+        /// <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+        /// <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }

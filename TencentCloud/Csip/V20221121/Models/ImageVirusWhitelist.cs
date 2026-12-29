@@ -29,31 +29,31 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? RuleId{ get; set; }
 
         /// <summary>
-        /// <p>Allowlist associated account name</p>
+        /// <p>Account name to which the allowlist belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
-        /// <p>Account uin of the allowlist</p>
+        /// <p>uin of the account to which the allowlist belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
-        /// <p>appid of the account associated with the allowlist</p>
+        /// <p>appid of the account to which the allowlist belongs.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
-        /// <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected image</li><li>1: All images</li></ul>
+        /// <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
-        /// <p>Allowlist effective mirror id</p>
+        /// <p>id of the image on which the allowlist takes effect.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageIds")]
         public ulong? ImageIds{ get; set; }
@@ -65,22 +65,28 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Remark{ get; set; }
 
         /// <summary>
-        /// <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+        /// <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+        /// <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// <p>Trojan whitelist name</p>
+        /// <p>Trojan allowlist name.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
+
+        /// <summary>
+        /// <p>Allowlist Md5.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Md5")]
+        public string Md5{ get; set; }
 
 
         /// <summary>
@@ -98,6 +104,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "Name", this.Name);
+            this.SetParamSimple(map, prefix + "Md5", this.Md5);
         }
     }
 }

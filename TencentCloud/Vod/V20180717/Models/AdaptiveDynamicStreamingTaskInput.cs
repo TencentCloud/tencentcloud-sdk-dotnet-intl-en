@@ -35,7 +35,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public WatermarkInput[] WatermarkSet{ get; set; }
 
         /// <summary>
-        /// <p>Traceable watermark.</p>
+        /// <p>Traceability watermark.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TraceWatermark")]
         public TraceWatermarkInput TraceWatermark{ get; set; }
@@ -53,26 +53,25 @@ namespace TencentCloud.Vod.V20180717.Models
         public BlindWatermarkInput BlindWatermark{ get; set; }
 
         /// <summary>
-        /// <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+        /// <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public string[] SubtitleSet{ get; set; }
 
         /// <summary>
-        /// <p>Subtitle suppression information list. Up to 2 supported.</p>
+        /// <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubtitleInfoSet")]
         public SubtitleInfoInput[] SubtitleInfoSet{ get; set; }
 
         /// <summary>
-        /// <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+        /// <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DrmInfo")]
         public ThirdPartyDrmInfo DrmInfo{ get; set; }
 
         /// <summary>
-        /// <p>The save path of the output file.</p>
-        /// <p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+        /// <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }

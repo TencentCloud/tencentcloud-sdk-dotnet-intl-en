@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>Affected component information</p>
+        /// <p>Information of affected components</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AffectedComponents")]
         public VulAffectedComponent[] AffectedComponents{ get; set; }
@@ -35,7 +35,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability CVEID</p>
+        /// <p>Vulnerability CVE ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
@@ -59,7 +59,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string CheckMethod{ get; set; }
 
         /// <summary>
-        /// <p>Whether the defense is supported</p><p>Enumeration value:</p><ul><li>ENABLED: support defense</li><li>NOT_ENABLED: defense not supported</li></ul>
+        /// <p>Whether defense is supported</p><p>Valid values:</p><ul><li>ENABLED: Defense supported</li><li>NOT_ENABLED: Defense not supported</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
@@ -77,7 +77,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string CvssScore{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability severity description</p>
+        /// <p>Vulnerability impact description</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
@@ -95,13 +95,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string CVSSLevel{ get; set; }
 
         /// <summary>
-        /// <p>Primary impact type</p>
+        /// <p>Major impact type</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulAffect")]
         public string VulAffect{ get; set; }
 
         /// <summary>
-        /// <p>Existence of exploitation in the wild</p>
+        /// <p>Whether exploited in the wild</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KVERecord")]
         public bool? KVERecord{ get; set; }
@@ -113,13 +113,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public float? EPSSScore{ get; set; }
 
         /// <summary>
-        /// <p>Impacted manufacturer</p>
+        /// <p>Affected vendor</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AffectVendor")]
         public string AffectVendor{ get; set; }
 
         /// <summary>
-        /// <p>Impact on the target product</p>
+        /// <p>Affected target product</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AffectProduct")]
         public string AffectProduct{ get; set; }
@@ -131,7 +131,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Mechanism{ get; set; }
 
         /// <summary>
-        /// <p>Prerequisites for an attack</p>
+        /// <p>Attack prerequisites</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Precondition")]
         public string Precondition{ get; set; }
@@ -143,7 +143,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string FixSolution{ get; set; }
 
         /// <summary>
-        /// <p>Vulnerability-related link</p>
+        /// <p>Vulnerability-related links</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RefLink")]
         public string RefLink{ get; set; }
