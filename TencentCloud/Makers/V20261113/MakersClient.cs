@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.intl.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1454";
+       private const string sdkVersion = "SDK_NET_3.0.1456";
 
         /// <summary>
         /// Client constructor.
@@ -912,6 +912,48 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to query the list of environment variables of the platform request middleware in a specified workspace (site), in reverse chronological order by creation time. For encrypted variables, the Value is always returned as an empty string. Environment variables are injected into the env of fetch(request, env, ctx), with a maximum of 64 variables.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareEnvsResponse"/></returns>
+        public Task<DescribePlatformMiddlewareEnvsResponse> DescribePlatformMiddlewareEnvs(DescribePlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareEnvsResponse>(req, "DescribePlatformMiddlewareEnvs");
+        }
+
+        /// <summary>
+        /// This API is used to query the list of environment variables of the platform request middleware in a specified workspace (site), in reverse chronological order by creation time. For encrypted variables, the Value is always returned as an empty string. Environment variables are injected into the env of fetch(request, env, ctx), with a maximum of 64 variables.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareEnvsResponse"/></returns>
+        public DescribePlatformMiddlewareEnvsResponse DescribePlatformMiddlewareEnvsSync(DescribePlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareEnvsResponse>(req, "DescribePlatformMiddlewareEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the KV namespace binding list of the platform request middleware in a specified workspace (site). The bound variable names are injected into the runtime as global variables with the js_binding prefix for middleware scripts to call KV methods. The NamespaceId is the OeKvNsId used in other KV APIs.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareKvBindsResponse"/></returns>
+        public Task<DescribePlatformMiddlewareKvBindsResponse> DescribePlatformMiddlewareKvBinds(DescribePlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareKvBindsResponse>(req, "DescribePlatformMiddlewareKvBinds");
+        }
+
+        /// <summary>
+        /// This API is used to query the KV namespace binding list of the platform request middleware in a specified workspace (site). The bound variable names are injected into the runtime as global variables with the js_binding prefix for middleware scripts to call KV methods. The NamespaceId is the OeKvNsId used in other KV APIs.
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareKvBindsResponse"/></returns>
+        public DescribePlatformMiddlewareKvBindsResponse DescribePlatformMiddlewareKvBindsSync(DescribePlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareKvBindsResponse>(req, "DescribePlatformMiddlewareKvBinds")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query the upload Token for platform middleware.
         /// </summary>
         /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
@@ -1237,6 +1279,48 @@ namespace TencentCloud.Makers.V20261113
         public ModifyPlatformMiddlewareResponse ModifyPlatformMiddlewareSync(ModifyPlatformMiddlewareRequest req)
         {
             return InternalRequestAsync<ModifyPlatformMiddlewareResponse>(req, "ModifyPlatformMiddleware")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to fully overwrite the environment variables of the platform request middleware for the site based on the complete target list, with a maximum of 64 items. Variables that are not passed in will be deleted. After a successful save, if the middleware has been published, the original text will be re-read from COS and the js_mod will be recompiled and delivered, without refreshing the wildcard domain. On success, the same Envs structure as the query API is returned.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareEnvsResponse"/></returns>
+        public Task<ModifyPlatformMiddlewareEnvsResponse> ModifyPlatformMiddlewareEnvs(ModifyPlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareEnvsResponse>(req, "ModifyPlatformMiddlewareEnvs");
+        }
+
+        /// <summary>
+        /// This API is used to fully overwrite the environment variables of the platform request middleware for the site based on the complete target list, with a maximum of 64 items. Variables that are not passed in will be deleted. After a successful save, if the middleware has been published, the original text will be re-read from COS and the js_mod will be recompiled and delivered, without refreshing the wildcard domain. On success, the same Envs structure as the query API is returned.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareEnvsResponse"/></returns>
+        public ModifyPlatformMiddlewareEnvsResponse ModifyPlatformMiddlewareEnvsSync(ModifyPlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareEnvsResponse>(req, "ModifyPlatformMiddlewareEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to fully overwrite the KV bindings of the platform request middleware for the site based on the complete target list, and refresh all platform wildcard domains of the site. Pass an empty array to clear all bindings. A namespace can be bound only once in the same site, and variable names cannot be duplicated.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareKvBindsResponse"/></returns>
+        public Task<ModifyPlatformMiddlewareKvBindsResponse> ModifyPlatformMiddlewareKvBinds(ModifyPlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareKvBindsResponse>(req, "ModifyPlatformMiddlewareKvBinds");
+        }
+
+        /// <summary>
+        /// This API is used to fully overwrite the KV bindings of the platform request middleware for the site based on the complete target list, and refresh all platform wildcard domains of the site. Pass an empty array to clear all bindings. A namespace can be bound only once in the same site, and variable names cannot be duplicated.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareKvBindsResponse"/></returns>
+        public ModifyPlatformMiddlewareKvBindsResponse ModifyPlatformMiddlewareKvBindsSync(ModifyPlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareKvBindsResponse>(req, "ModifyPlatformMiddlewareKvBinds")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
