@@ -25,7 +25,7 @@ namespace TencentCloud.Tke.V20180525
 
        private const string endpoint = "tke.intl.tencentcloudapi.com";
        private const string version = "2018-05-25";
-       private const string sdkVersion = "SDK_NET_3.0.1444";
+       private const string sdkVersion = "SDK_NET_3.0.1457";
 
         /// <summary>
         /// Client constructor.
